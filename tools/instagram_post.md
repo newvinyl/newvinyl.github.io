@@ -28,6 +28,11 @@ Edits, Remixe und Bootlegs bekannter Hits → Rechteinhaber des Originals suchen
 beim Karussell neu rendern) und den Fall in `rights_block.json` ergänzen. Meldet der Nutzer eine Sperre, den Release
 dort sofort eintragen.
 
+**NUR 29.11.–2.12.26: Syncrophone pausieren (Nutzer, 29.11.26).** Wir hatten am 28.11. einen Austausch mit Syncrophone;
+4 Tage lang Syncrophone weder zeigen noch erwähnen noch markieren (Digs, Karussells, Snack, Wochenrückblick, Stories). Steht eine
+Syncrophone-Platte im Digs: vor dem Vorlegen per `92h6fy/reel_request.json` durch eine Platte eines anderen Shops ersetzen
+(gleiches Genre, z. B. House) und `digs.yml` mit `force: true` neu starten. Ab 3.12.26 wieder normal.
+
 ## 1. Ist das Video von heute fertig?
 
 - Repo `newvinyl/newvinyl.github.io` (Branch `main`) holen bzw. `git pull`.
