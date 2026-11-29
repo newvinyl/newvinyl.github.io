@@ -32,6 +32,9 @@ dort sofort eintragen.
 4 Tage lang Syncrophone weder zeigen noch erwähnen noch markieren (Digs, Karussells, Snack, Wochenrückblick, Stories). Steht eine
 Syncrophone-Platte im Digs: vor dem Vorlegen per `92h6fy/reel_request.json` durch eine Platte eines anderen Shops ersetzen
 (gleiches Genre, z. B. House) und `digs.yml` mit `force: true` neu starten. Ab 3.12.26 wieder normal.
+**Allgemein (Nutzer, 29.11.26):** Ist ein Shop pausiert und steht eine seiner Platten im Digs, die Platte ohne Rückfrage
+selbst durch eine frische Platte desselben Genres aus einem anderen Shop ersetzen (Reihenfolge sonst beibehalten), neu
+rendern und erst dann die Vorschau schicken; den Ersatz in der Vorschau nennen.
 
 ## 1. Ist das Video von heute fertig?
 
