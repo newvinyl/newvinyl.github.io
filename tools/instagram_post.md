@@ -322,8 +322,13 @@ Erster Rückblick: KW 45, gepostet 8.11.26 um 16:55.
 1. Insights der Woche holen (`INSTAGRAM_GET_IG_USER_MEDIA` ab Montag 00:00, dann `INSTAGRAM_GET_IG_MEDIA_INSIGHTS`
    mit views, reach, likes, comments, saved, shares, total_interactions, ig_reels_avg_watch_time) und kurz auswerten
    (Tabelle pro Tag: Digs-Reel und Karussell).
-2. Pro Wochentag eine Platte aus dem Digs des Tages wählen (`92h6fy/history.json`): stärkste/bekannteste, **echtes
-   Cover in guter Auflösung** (kein Mockup, keine schwarze Hülle, kein kleines Label-Foto), noch in `releases.json`.
+2. **Pro Wochentag die Platte des am besten performenden Beitrags (Nutzer, 29.11.26: «nimm immer diese als recap»):**
+   alle Beiträge des Tages (Digs-Reel, Platte des Tages, Shop-Karussell, Snack) nach Reichweite, Views und Interaktionen
+   vergleichen (Mehrheit der drei entscheidet). Sieger = Digs-Reel → dessen erste Platte; Platte des Tages → diese Platte;
+   Karussell mit mehreren Platten → Slide 1. Verstösst die Platte gegen eine Grundregel (Nachpressung, Sony, pausierter
+   Shop, nicht mehr in `releases.json`, kein brauchbares Cover): nächste Platte desselben Beitrags, sonst der
+   zweitbeste Beitrag des Tages. Die Rangliste pro Tag in der Vorschau zeigen. Cover-Ansprüche bleiben: **echtes Cover in
+   guter Auflösung** (kein Mockup, keine schwarze Hülle, kein kleines Label-Foto).
 3. `tools/weekly_recap.json` schreiben (`week`, `range`, `seg`, `picks` mit day/artist/title/show_artist/show_title),
    committen und pushen → Action «Weekly recap» rendert (`tools/weekly_recap.py`, nur dort sind die Shops erreichbar)
    und lädt `weekly-recap-week-NN.mp4/.jpg` + `recap.json` ins Release `recap`. `recap.json` zeigt Cover-Quelle und
