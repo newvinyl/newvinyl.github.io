@@ -21767,9 +21767,19 @@
      "cover": "https://gfx9.decks.de/decks/gfx/co_mid/front/end_4/[cr3-4j].jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/192970.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/192970b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/192970c.mp3"
       }
      ],
      "d": "09.10.26",
@@ -52475,24 +52485,29 @@
      "cover": "https://clone.nl/platen/artwork/large/plaatimage84545.jpg",
      "tr": [
       {
-       "s": "01",
+       "s": "A1",
        "n": "Disaster Flip",
-       "u": "https://clone.nl/platen/mp3/85475/1%20Disaster%20Flip.mp3"
+       "u": "https://www.juno.co.uk/MP3/SF1189676-01-01-01.mp3"
       },
       {
-       "s": "02",
+       "s": "A2",
        "n": "Expanded",
-       "u": "https://clone.nl/platen/mp3/85475/2%20Expanded.mp3"
+       "u": "https://www.juno.co.uk/MP3/SF1189676-01-01-02.mp3"
       },
       {
-       "s": "03",
+       "s": "A3",
        "n": "Freeze Frame",
-       "u": "https://clone.nl/platen/mp3/85475/3%20Freeze%20Frame.mp3"
+       "u": "https://www.juno.co.uk/MP3/SF1189676-01-01-03.mp3"
       },
       {
-       "s": "04",
-       "n": "DES (ft Louis Marlo)",
-       "u": "https://clone.nl/platen/mp3/85475/4%20DES%20%28ft%20Louis%20Marlo%29.mp3"
+       "s": "B1",
+       "n": "Des (feat Louis Marlo)",
+       "u": "https://www.juno.co.uk/MP3/SF1189676-01-02-01.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Cns Restart",
+       "u": "https://www.juno.co.uk/MP3/SF1189676-01-02-02.mp3"
       }
      ],
      "f": "12\"",
@@ -61544,9 +61559,24 @@
      "cover": "https://d1c4rk9le5opln.cloudfront.net/0782d497afd8752c07710484496f8b59.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "El Ritmo De Verdad (Original Mix)",
-       "yt": "cJNWNLontnQ"
+       "s": "A",
+       "n": "Clip A",
+       "u": "https://sounds.redeyerecords.co.uk/191160.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/191160b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/191160c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/191160d.mp3"
       }
      ]
     },
@@ -94916,7 +94946,29 @@
      "st": "in",
      "d": "Exp. 14 Nov",
      "m": "2026-10",
-     "first_seen": "2026-10-15"
+     "first_seen": "2026-10-15",
+     "tl": [
+      {
+       "s": "",
+       "n": "Leisure"
+      },
+      {
+       "s": "",
+       "n": "Elements"
+      },
+      {
+       "s": "",
+       "n": "Stay"
+      },
+      {
+       "s": "",
+       "n": "Playya"
+      },
+      {
+       "s": "",
+       "n": "Don't Care"
+      }
+     ]
     },
     {
      "a": "Baldo & Revivis / Manuel Darquart / Daisybelle & Medlar / Etienne B / Strath / Regularfantasy",
@@ -96670,15 +96722,47 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/192970-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/192970.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/192970b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/192970c.mp3"
       }
      ],
      "st": "pre",
      "d": "Exp. 16 Oct",
      "m": "2026-10",
-     "first_seen": "2026-10-15"
+     "first_seen": "2026-10-15",
+     "tl": [
+      {
+       "s": "",
+       "n": "Uusikylä - Hämy"
+      },
+      {
+       "s": "",
+       "n": "Uusikylä & Takapaju - Intered"
+      },
+      {
+       "s": "",
+       "n": "Tssrct Dubs - Urim And Thummin"
+      },
+      {
+       "s": "",
+       "n": "Tssrct Dubs - Long Gone"
+      },
+      {
+       "s": "",
+       "n": "Tssrct Dubs - Paradox"
+      }
+     ]
     },
     {
      "a": "Vardae",
@@ -99273,7 +99357,45 @@
       }
      ],
      "st": "pre",
-     "d": "Exp. 15 Nov"
+     "d": "Exp. 15 Nov",
+     "tl": [
+      {
+       "s": "",
+       "n": "Duna"
+      },
+      {
+       "s": "",
+       "n": "Tombo"
+      },
+      {
+       "s": "",
+       "n": "Septologia"
+      },
+      {
+       "s": "",
+       "n": "Partida"
+      },
+      {
+       "s": "",
+       "n": "Corrida"
+      },
+      {
+       "s": "",
+       "n": "Tbilisi 10am"
+      },
+      {
+       "s": "",
+       "n": "Transforma"
+      },
+      {
+       "s": "",
+       "n": "Progresso"
+      },
+      {
+       "s": "",
+       "n": "A Violent Act Of Kindness"
+      }
+     ]
     },
     {
      "a": "Robert Babicz / Stanny Abram / Demetae / Diego Infanzon",
@@ -100471,14 +100593,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "And If - Beyond Senses (Silicone Soul's Hypno House Dub)",
        "u": "https://sounds.redeyerecords.co.uk/193052.mp3"
+      },
+      {
+       "s": "",
+       "n": "Luciano & Michel Cleis Pres. Los Ninos – Star Odyssey (John Ciafone Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/193052b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Federico Baracco – Tribute",
+       "u": "https://sounds.redeyerecords.co.uk/193052c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Blue Mondays Feat. Javonntte - Something About You (Unreleased Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/193052d.mp3"
       }
      ],
      "st": "pre",
      "d": "Exp. 16 Nov",
      "m": "2026-10",
-     "first_seen": "2026-10-17"
+     "first_seen": "2026-10-17",
+     "tl": [
+      {
+       "s": "",
+       "n": "And If - Beyond Senses (Silicone Soul's Hypno House Dub)"
+      },
+      {
+       "s": "",
+       "n": "Luciano & Michel Cleis Pres. Los Ninos – Star Odyssey (John Ciafone Remix)"
+      },
+      {
+       "s": "",
+       "n": "Federico Baracco – Tribute"
+      },
+      {
+       "s": "",
+       "n": "Blue Mondays Feat. Javonntte - Something About You (Unreleased Mix)"
+      }
+     ]
     },
     {
      "a": "Ariel Rodz, Jorge Savoretti, Franco Cinelli, Ronan Portela",
@@ -101139,15 +101294,66 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/181042-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "01",
+       "n": "The Worm",
        "u": "https://sounds.redeyerecords.co.uk/181042.mp3"
+      },
+      {
+       "s": "02",
+       "n": "Psycho",
+       "u": "https://sounds.redeyerecords.co.uk/181042b.mp3"
+      },
+      {
+       "s": "03",
+       "n": "Kick Some",
+       "u": "https://sounds.redeyerecords.co.uk/181042c.mp3"
+      },
+      {
+       "s": "04",
+       "n": "Loudner (Silencer)",
+       "u": "https://sounds.redeyerecords.co.uk/181042d.mp3"
+      },
+      {
+       "s": "05",
+       "n": "Ruffneck",
+       "u": "https://sounds.redeyerecords.co.uk/181042e.mp3"
+      },
+      {
+       "s": "06",
+       "n": "Jolly Motto",
+       "u": "https://sounds.redeyerecords.co.uk/181042f.mp3"
       }
      ],
      "st": "in",
      "d": "Exp. 30 Oct",
      "m": "2026-10",
-     "first_seen": "2026-10-17"
+     "first_seen": "2026-10-17",
+     "tl": [
+      {
+       "s": "01",
+       "n": "The Worm"
+      },
+      {
+       "s": "02",
+       "n": "Psycho"
+      },
+      {
+       "s": "03",
+       "n": "Kick Some"
+      },
+      {
+       "s": "04",
+       "n": "Loudner (Silencer)"
+      },
+      {
+       "s": "05",
+       "n": "Ruffneck"
+      },
+      {
+       "s": "06",
+       "n": "Jolly Motto"
+      }
+     ]
     },
     {
      "a": "Gaskin / X-Coast / L.P. Rhythm / Renceau",
@@ -101323,7 +101529,29 @@
      "st": "pre",
      "d": "Exp. 6 Nov",
      "m": "2026-10",
-     "first_seen": "2026-10-17"
+     "first_seen": "2026-10-17",
+     "tl": [
+      {
+       "s": "",
+       "n": "Ire Gbo Gbo (Feat. Dele Sosimi & Lizzy Dosunmu) - Kiko Navarro"
+      },
+      {
+       "s": "",
+       "n": "Ijó Yá (Cosmic Dub) [feat. Dele Sosimi & Lizzy Dosunmu] - Kiko Navarro"
+      },
+      {
+       "s": "",
+       "n": "Ire Gbo Gbo (El Dragón Criollo Remix) [feat. Dele Sosimi & Lizzy Dosunmu] - Kiko Navarro"
+      },
+      {
+       "s": "",
+       "n": "Ire Gbo Gbo (Jkriv Remix) [feat. Dele Sosimi & Lizzy Dosunmu] - Kiko Navarro"
+      },
+      {
+       "s": "",
+       "n": "Ire Gbo Gbo (Vocal Dub) [feat. Dele Sosimi & Lizzy Dosunmu] - Kiko Navarro"
+      }
+     ]
     },
     {
      "a": "Lavan, Dana Ruh",
@@ -103792,7 +104020,69 @@
      ],
      "st": "out",
      "m": "2026-10",
-     "first_seen": "2026-10-18"
+     "first_seen": "2026-10-18",
+     "tl": [
+      {
+       "s": "",
+       "n": "Side E"
+      },
+      {
+       "s": "",
+       "n": "e1. Dope On Plastic – Wave Dub"
+      },
+      {
+       "s": "",
+       "n": "e2. Drum Club – Sound System (Underworld Mix)"
+      },
+      {
+       "s": "",
+       "n": "e3. Castle Trancelott – The Gloom"
+      },
+      {
+       "s": "",
+       "n": "side F"
+      },
+      {
+       "s": "",
+       "n": "f1. Pete Lazonby – Wave Speech (Ne Edit)"
+      },
+      {
+       "s": "",
+       "n": "f2. Evolution – Phoenix"
+      },
+      {
+       "s": "",
+       "n": "f3. The Light – Dusk"
+      },
+      {
+       "s": "",
+       "n": "side G"
+      },
+      {
+       "s": "",
+       "n": "g1. X-Tracks – Plan ‘94 (The Voyage)"
+      },
+      {
+       "s": "",
+       "n": "g2. Mellow Mellow – I Can’t Stop (Parrot Trance)"
+      },
+      {
+       "s": "",
+       "n": "g3. Banco De Gaia – Heliopolis (Eedupolis Dog Mix)"
+      },
+      {
+       "s": "",
+       "n": "side H"
+      },
+      {
+       "s": "",
+       "n": "h1. Humate & Rabbit In The Moon – East (Opium Den Mix)"
+      },
+      {
+       "s": "",
+       "n": "h2. Darren Emerson – Dark And Long (Dark Train)"
+      }
+     ]
     },
     {
      "a": "Pete Blaker",
@@ -104649,7 +104939,37 @@
      "st": "pre",
      "d": "Exp. 20 Nov",
      "m": "2026-10",
-     "first_seen": "2026-10-18"
+     "first_seen": "2026-10-18",
+     "tl": [
+      {
+       "s": "",
+       "n": "Alburostre"
+      },
+      {
+       "s": "",
+       "n": "Feel Like Hope"
+      },
+      {
+       "s": "",
+       "n": "Un Saut Mort"
+      },
+      {
+       "s": "",
+       "n": "Ghostproduit (Ft.hyas)"
+      },
+      {
+       "s": "",
+       "n": "Put Me Down (Ft.mad Rey)"
+      },
+      {
+       "s": "",
+       "n": "From Anyouairse (Ft.mad Rey)"
+      },
+      {
+       "s": "",
+       "n": "Big Pardon J'ai Pas De Ké"
+      }
+     ]
     },
     {
      "a": "SIL",
@@ -105092,7 +105412,29 @@
      "st": "pre",
      "d": "Exp. 6 Nov",
      "m": "2026-10",
-     "first_seen": "2026-10-19"
+     "first_seen": "2026-10-19",
+     "tl": [
+      {
+       "s": "",
+       "n": "36,6 °c"
+      },
+      {
+       "s": "",
+       "n": "Subfebrilia"
+      },
+      {
+       "s": "",
+       "n": "Omamy"
+      },
+      {
+       "s": "",
+       "n": "41 °c"
+      },
+      {
+       "s": "",
+       "n": "Hipertermia"
+      }
+     ]
     },
     {
      "a": "Gramrcy & John Loveless",
@@ -105997,15 +106339,97 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/193095-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/193095.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/193095b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/193095c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/193095d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/193095e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/193095f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/193095g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/193095h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/193095i.mp3"
       }
      ],
      "st": "pre",
      "d": "Exp. 19 Nov",
      "m": "2026-10",
-     "first_seen": "2026-10-20"
+     "first_seen": "2026-10-20",
+     "tl": [
+      {
+       "s": "",
+       "n": "Falling Feat. Yota"
+      },
+      {
+       "s": "",
+       "n": "Beautiful Stranger Feat. Little Boot"
+      },
+      {
+       "s": "",
+       "n": "Fakesnow Feat. R. Missing"
+      },
+      {
+       "s": "",
+       "n": "Substitute For Love Feat. Ellen Andrea Wang"
+      },
+      {
+       "s": "",
+       "n": "My Only One Feat. Fred Ventura"
+      },
+      {
+       "s": "",
+       "n": "Hush Hush Baby Feat. Nina"
+      },
+      {
+       "s": "",
+       "n": "Have You Ever Been In Love Feat. Tom Hooker (2026 Mix)"
+      },
+      {
+       "s": "",
+       "n": "Love On Ice Feat. Ryan Paris & Sally Shapiro"
+      },
+      {
+       "s": "",
+       "n": "Filled Me Up Feat. Bunny X"
+      },
+      {
+       "s": "",
+       "n": "Nightbows Feat. R. Missing"
+      }
+     ]
     },
     {
      "a": "Lee Burton",
@@ -106448,7 +106872,37 @@
      "st": "in",
      "d": "Exp. 30 Oct",
      "m": "2026-10",
-     "first_seen": "2026-10-20"
+     "first_seen": "2026-10-20",
+     "tl": [
+      {
+       "s": "",
+       "n": "Estação E Torres"
+      },
+      {
+       "s": "",
+       "n": "C 00"
+      },
+      {
+       "s": "",
+       "n": "Springfield, Ma"
+      },
+      {
+       "s": "",
+       "n": "Novo Século"
+      },
+      {
+       "s": "",
+       "n": "Lua"
+      },
+      {
+       "s": "",
+       "n": "Gaivotas"
+      },
+      {
+       "s": "",
+       "n": "Rua Do Século"
+      }
+     ]
     },
     {
      "a": "Nils",
@@ -106856,7 +107310,25 @@
      "st": "in",
      "d": "Exp. 30 Oct",
      "m": "2026-10",
-     "first_seen": "2026-10-20"
+     "first_seen": "2026-10-20",
+     "tl": [
+      {
+       "s": "",
+       "n": "Afterlife"
+      },
+      {
+       "s": "",
+       "n": "Internal Affairs"
+      },
+      {
+       "s": "",
+       "n": "Dromen"
+      },
+      {
+       "s": "",
+       "n": "Wait For Me"
+      }
+     ]
     },
     {
      "a": "Cailín",
@@ -106893,7 +107365,25 @@
      "st": "in",
      "d": "Exp. 23 Oct",
      "m": "2026-10",
-     "first_seen": "2026-10-20"
+     "first_seen": "2026-10-20",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Aftermath"
+      },
+      {
+       "s": "A2",
+       "n": "The Endless Journey"
+      },
+      {
+       "s": "B1",
+       "n": "Gealach Fola"
+      },
+      {
+       "s": "B2",
+       "n": "Nectar Of The Gods"
+      }
+     ]
     },
     {
      "a": "Chris McCormack",
@@ -109922,7 +110412,25 @@
      ],
      "st": "out",
      "m": "2026-10",
-     "first_seen": "2026-10-21"
+     "first_seen": "2026-10-21",
+     "tl": [
+      {
+       "s": "",
+       "n": "Arkan The Groove Weapon"
+      },
+      {
+       "s": "",
+       "n": "Arkan Ø Shape"
+      },
+      {
+       "s": "",
+       "n": "Arkan Broken Neck"
+      },
+      {
+       "s": "",
+       "n": "Arkan Trouble"
+      }
+     ]
     },
     {
      "a": "Chaz Moloney",
@@ -109991,14 +110499,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Exoskeleton",
        "u": "https://sounds.redeyerecords.co.uk/177241.mp3"
+      },
+      {
+       "s": "",
+       "n": "Sauve Moi",
+       "u": "https://sounds.redeyerecords.co.uk/177241b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Lick Your Soul",
+       "u": "https://sounds.redeyerecords.co.uk/177241c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Body Whispers",
+       "u": "https://sounds.redeyerecords.co.uk/177241d.mp3"
       }
      ],
      "st": "pre",
      "d": "Exp. 4 Dec",
      "m": "2026-10",
-     "first_seen": "2026-10-21"
+     "first_seen": "2026-10-21",
+     "tl": [
+      {
+       "s": "",
+       "n": "Exoskeleton"
+      },
+      {
+       "s": "",
+       "n": "Sauve Moi"
+      },
+      {
+       "s": "",
+       "n": "Lick Your Soul"
+      },
+      {
+       "s": "",
+       "n": "Body Whispers"
+      }
+     ]
     },
     {
      "a": "Chris Doria",
@@ -110767,7 +111308,33 @@
      ],
      "st": "in",
      "m": "2026-10",
-     "first_seen": "2026-10-21"
+     "first_seen": "2026-10-21",
+     "tl": [
+      {
+       "s": "1",
+       "n": "Source Of Thought"
+      },
+      {
+       "s": "2",
+       "n": "In A Nutshell"
+      },
+      {
+       "s": "3",
+       "n": "Tulpa Nine"
+      },
+      {
+       "s": "4",
+       "n": "Sunrise On The Lips"
+      },
+      {
+       "s": "5",
+       "n": "Zoom It Out"
+      },
+      {
+       "s": "6",
+       "n": "Some Air"
+      }
+     ]
     },
     {
      "a": "VA",
@@ -112374,15 +112941,39 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/190563-2.jpg",
      "tr": [
       {
-       "s": "",
+       "s": "A",
        "n": "Schöneberg (Marmion Remix)",
-       "u": "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3temp/6a300726101db-6a32c4e0cffb5-mp3-temp.mp3"
+       "u": "https://sounds.redeyerecords.co.uk/190563.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Schöneberg",
+       "u": "https://sounds.redeyerecords.co.uk/190563b.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Schöneberg (DJ T. From Mitte To Schöneberg Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/190563c.mp3"
       }
      ],
      "st": "out",
      "g": "Techno",
      "m": "2026-10",
-     "first_seen": "2026-10-22"
+     "first_seen": "2026-10-22",
+     "tl": [
+      {
+       "s": "A",
+       "n": "Schöneberg (Marmion Remix)"
+      },
+      {
+       "s": "B1",
+       "n": "Schöneberg"
+      },
+      {
+       "s": "B2",
+       "n": "Schöneberg (DJ T. From Mitte To Schöneberg Remix)"
+      }
+     ]
     },
     {
      "a": "Millsart",
@@ -112947,15 +113538,153 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/190716-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/190716.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/190716b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/190716c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/190716d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/190716e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/190716f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/190716g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/190716h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/190716i.mp3"
       }
      ],
      "st": "pre",
      "g": "Techno · Reissue",
      "m": "2026-10",
-     "first_seen": "2026-10-22"
+     "first_seen": "2026-10-22",
+     "tl": [
+      {
+       "s": "",
+       "n": "New Scene - Out Of Control (Belgium Mix)"
+      },
+      {
+       "s": "",
+       "n": "Time Modem - Dj's Nightmare (... We Call You Back)"
+      },
+      {
+       "s": "",
+       "n": "Absurd - Akt (Original Mix)"
+      },
+      {
+       "s": "",
+       "n": "New Scene - F 16 Margorpidim"
+      },
+      {
+       "s": "",
+       "n": "Sonic System - Terror Pop (Raf-Mix)"
+      },
+      {
+       "s": "",
+       "n": "Time Modem - Der Mantel Der Nacht"
+      },
+      {
+       "s": "",
+       "n": "Eco - Geld (Dub Edit)"
+      },
+      {
+       "s": "",
+       "n": "Time Modem - Suono Elettrico"
+      },
+      {
+       "s": "",
+       "n": "Paracult - Second Fight (Space Dreamix)"
+      },
+      {
+       "s": "",
+       "n": "\"o\" - Panic! (Blackout Version)"
+      },
+      {
+       "s": "",
+       "n": "Cybex Factor - Experiment (Scared To Death Remix)"
+      },
+      {
+       "s": "",
+       "n": "Decade V - Nosferatu (Sucker's Mix Ii)"
+      },
+      {
+       "s": "",
+       "n": "Hypnopedia - Cario"
+      },
+      {
+       "s": "",
+       "n": "\"o\" - Stratosphere (Remix)"
+      },
+      {
+       "s": "",
+       "n": "Absurd - Pure Tribal (Space Lake Mix)"
+      },
+      {
+       "s": "",
+       "n": "Secret Society - Terminate Automatic"
+      },
+      {
+       "s": "",
+       "n": "Cybex Factor - Lost In Space"
+      },
+      {
+       "s": "",
+       "n": "Absurd - 5 Minutes"
+      },
+      {
+       "s": "",
+       "n": "Structure - Emergency"
+      },
+      {
+       "s": "",
+       "n": "Secret Society - Supernatural (Dub Version)"
+      },
+      {
+       "s": "",
+       "n": "\"o\" - Braineater"
+      },
+      {
+       "s": "",
+       "n": "Dark A.t.8 - Open Your Ears"
+      },
+      {
+       "s": "",
+       "n": "E-Generation - Re-Energize"
+      },
+      {
+       "s": "",
+       "n": "Dark A.t.8 - Was Guckst Du Lan?"
+      }
+     ]
     },
     {
      "a": "Various Artists",
@@ -113359,15 +114088,93 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Yoro Nemabwe",
        "u": "https://sounds.redeyerecords.co.uk/800802.mp3"
+      },
+      {
+       "s": "",
+       "n": "Myhaka Mousso",
+       "u": "https://sounds.redeyerecords.co.uk/800802b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Doununia",
+       "u": "https://sounds.redeyerecords.co.uk/800802c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Wotorotara",
+       "u": "https://sounds.redeyerecords.co.uk/800802d.mp3"
+      },
+      {
+       "s": "",
+       "n": "Astral Beach",
+       "u": "https://sounds.redeyerecords.co.uk/800802e.mp3"
+      },
+      {
+       "s": "",
+       "n": "Boubebwa",
+       "u": "https://sounds.redeyerecords.co.uk/800802f.mp3"
+      },
+      {
+       "s": "",
+       "n": "Djarabi",
+       "u": "https://sounds.redeyerecords.co.uk/800802g.mp3"
+      },
+      {
+       "s": "",
+       "n": "Sirante Sayassa",
+       "u": "https://sounds.redeyerecords.co.uk/800802h.mp3"
+      },
+      {
+       "s": "",
+       "n": "Cocorico Maryba Yassa",
+       "u": "https://sounds.redeyerecords.co.uk/800802i.mp3"
       }
      ],
      "st": "pre",
      "g": "Balearic / Downtempo",
      "m": "2026-10",
      "first_seen": "2026-10-22",
-     "d": "Exp. 20 Nov"
+     "d": "Exp. 20 Nov",
+     "tl": [
+      {
+       "s": "",
+       "n": "Yoro Nemabwe"
+      },
+      {
+       "s": "",
+       "n": "Myhaka Mousso"
+      },
+      {
+       "s": "",
+       "n": "Doununia"
+      },
+      {
+       "s": "",
+       "n": "Wotorotara"
+      },
+      {
+       "s": "",
+       "n": "Astral Beach"
+      },
+      {
+       "s": "",
+       "n": "Boubebwa"
+      },
+      {
+       "s": "",
+       "n": "Djarabi"
+      },
+      {
+       "s": "",
+       "n": "Sirante Sayassa"
+      },
+      {
+       "s": "",
+       "n": "Cocorico Maryba Yassa"
+      }
+     ]
     },
     {
      "a": "Adiciatz",
@@ -113970,12 +114777,90 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "In The Water",
        "u": "https://sounds.redeyerecords.co.uk/800808.mp3"
+      },
+      {
+       "s": "",
+       "n": "Transfiguration",
+       "u": "https://sounds.redeyerecords.co.uk/800808b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Donuts",
+       "u": "https://sounds.redeyerecords.co.uk/800808c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Your Eyes Are Wet Again (Feat. Voiles)",
+       "u": "https://sounds.redeyerecords.co.uk/800808d.mp3"
+      },
+      {
+       "s": "",
+       "n": "Géodésique",
+       "u": "https://sounds.redeyerecords.co.uk/800808e.mp3"
+      },
+      {
+       "s": "",
+       "n": "It's Not Bliss By Looking At The Sky",
+       "u": "https://sounds.redeyerecords.co.uk/800808f.mp3"
+      },
+      {
+       "s": "",
+       "n": "Before & After (Feat. Voiles)",
+       "u": "https://sounds.redeyerecords.co.uk/800808g.mp3"
+      },
+      {
+       "s": "",
+       "n": "Gnaw'd",
+       "u": "https://sounds.redeyerecords.co.uk/800808h.mp3"
+      },
+      {
+       "s": "",
+       "n": "Highly Of You",
+       "u": "https://sounds.redeyerecords.co.uk/800808i.mp3"
       }
      ],
      "d": "Exp. 11 Dec",
-     "st": "pre"
+     "st": "pre",
+     "tl": [
+      {
+       "s": "",
+       "n": "In The Water"
+      },
+      {
+       "s": "",
+       "n": "Transfiguration"
+      },
+      {
+       "s": "",
+       "n": "Donuts"
+      },
+      {
+       "s": "",
+       "n": "Your Eyes Are Wet Again (Feat. Voiles)"
+      },
+      {
+       "s": "",
+       "n": "Géodésique"
+      },
+      {
+       "s": "",
+       "n": "It's Not Bliss By Looking At The Sky"
+      },
+      {
+       "s": "",
+       "n": "Before & After (Feat. Voiles)"
+      },
+      {
+       "s": "",
+       "n": "Gnaw'd"
+      },
+      {
+       "s": "",
+       "n": "Highly Of You"
+      }
+     ]
     },
     {
      "a": "Fila Brazillia",
@@ -119029,7 +119914,29 @@
      ],
      "st": "in",
      "m": "2026-10",
-     "first_seen": "2026-10-25"
+     "first_seen": "2026-10-25",
+     "tl": [
+      {
+       "s": "",
+       "n": "Music Is So Special (Hypno Dub)"
+      },
+      {
+       "s": "",
+       "n": "Logica Eversiva"
+      },
+      {
+       "s": "",
+       "n": "The Absence (909 Live Mix)"
+      },
+      {
+       "s": "",
+       "n": "Sidewalk Tales"
+      },
+      {
+       "s": "",
+       "n": "Octacid (Cosmiic Version)"
+      }
+     ]
     },
     {
      "a": "Andy Kas",
@@ -120305,7 +121212,25 @@
      ],
      "st": "in",
      "m": "2026-10",
-     "first_seen": "2026-10-25"
+     "first_seen": "2026-10-25",
+     "tl": [
+      {
+       "s": "",
+       "n": "Lio (Feat. Renn Loop)"
+      },
+      {
+       "s": "",
+       "n": "Ricotta (Feat. Brava & Fedra)"
+      },
+      {
+       "s": "",
+       "n": "De; Dioses Y Pantallas"
+      },
+      {
+       "s": "",
+       "n": "Ricotta (Soos' Alebrije 2000 Mix)"
+      }
+     ]
     },
     {
      "a": "Sound Dome",
@@ -125434,7 +126359,25 @@
      "st": "pre",
      "d": "Exp. 13 Nov",
      "m": "2026-10",
-     "first_seen": "2026-10-28"
+     "first_seen": "2026-10-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "D,acord"
+      },
+      {
+       "s": "",
+       "n": "Nocturbio"
+      },
+      {
+       "s": "",
+       "n": "Fear Doesn't Exist"
+      },
+      {
+       "s": "",
+       "n": "Fear Doesn't Exist (Carmelo Ponente Remix)"
+      }
+     ]
     },
     {
      "a": "Peach",
@@ -125791,7 +126734,33 @@
      "st": "pre",
      "d": "Exp. 27 Nov",
      "m": "2026-10",
-     "first_seen": "2026-10-29"
+     "first_seen": "2026-10-29",
+     "tl": [
+      {
+       "s": "1",
+       "n": "Breathing (Original Mix)"
+      },
+      {
+       "s": "2",
+       "n": "Breathing (Cri Remix)"
+      },
+      {
+       "s": "3",
+       "n": "Breathing (Orbit Remix)"
+      },
+      {
+       "s": "4",
+       "n": "Breathing (Dominik Eulberg Remix)"
+      },
+      {
+       "s": "5",
+       "n": "Breathing (Extended Mix)"
+      },
+      {
+       "s": "6",
+       "n": "Breathing (Boris Brejcha Remix)"
+      }
+     ]
     },
     {
      "a": "BOSS PRIESTER",
@@ -125913,7 +126882,49 @@
      "st": "pre",
      "d": "Exp. 6 Nov",
      "m": "2026-10",
-     "first_seen": "2026-10-29"
+     "first_seen": "2026-10-29",
+     "tl": [
+      {
+       "s": "",
+       "n": "Espuma"
+      },
+      {
+       "s": "",
+       "n": "Enigma"
+      },
+      {
+       "s": "",
+       "n": "Blue Velvet"
+      },
+      {
+       "s": "",
+       "n": "Horas"
+      },
+      {
+       "s": "",
+       "n": "Cara O Cruz"
+      },
+      {
+       "s": "",
+       "n": "La Noche"
+      },
+      {
+       "s": "",
+       "n": "Humo"
+      },
+      {
+       "s": "",
+       "n": "385"
+      },
+      {
+       "s": "",
+       "n": "Coconae"
+      },
+      {
+       "s": "",
+       "n": "Sefiní"
+      }
+     ]
     },
     {
      "a": "Chaos In The CBD",
@@ -128589,15 +129600,40 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/191160-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "El Ritmo De Verdad (Original Mix)",
-       "yt": "cJNWNLontnQ"
+       "s": "A",
+       "n": "Clip A",
+       "u": "https://sounds.redeyerecords.co.uk/191160.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/191160b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/191160c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/191160d.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-10",
-     "first_seen": "2026-10-30"
+     "first_seen": "2026-10-30",
+     "tl": [
+      {
+       "s": "A",
+       "n": "El Ritmo De Verdad (Extended Mix)"
+      },
+      {
+       "s": "B",
+       "n": "El Ritmo De Verdad (Swag's Machacado Dub)"
+      }
+     ]
     },
     {
      "a": "Make It Disco / Bustin' Loose / MGR Mike / Ayce & Spirit Of House / Lefti / La Felix",
@@ -135986,15 +137022,48 @@
      "g": "House",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A1",
+       "n": "Slide Back (Gu Edit)",
        "u": "https://sounds.redeyerecords.co.uk/189715.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "The Feeling (Dez Andrés Flip)",
+       "u": "https://sounds.redeyerecords.co.uk/189715b.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Feeelin’ Freeakkky (Ge-Ology Edit)",
+       "u": "https://sounds.redeyerecords.co.uk/189715c.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Gottawoman (Jkriv Retweak)",
+       "u": "https://sounds.redeyerecords.co.uk/189715d.mp3"
       }
      ],
      "st": "in",
      "d": "13 Nov",
      "m": "2026-11",
-     "first_seen": "2026-11-05"
+     "first_seen": "2026-11-05",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Slide Back (Gu Edit)"
+      },
+      {
+       "s": "A2",
+       "n": "The Feeling (Dez Andrés Flip)"
+      },
+      {
+       "s": "B1",
+       "n": "Feeelin’ Freeakkky (Ge-Ology Edit)"
+      },
+      {
+       "s": "B2",
+       "n": "Gottawoman (Jkriv Retweak)"
+      }
+     ]
     },
     {
      "a": "Jay Tripwire",
@@ -136551,7 +137620,25 @@
      "st": "in",
      "d": "20 Nov",
      "m": "2026-11",
-     "first_seen": "2026-11-06"
+     "first_seen": "2026-11-06",
+     "tl": [
+      {
+       "s": "1",
+       "n": "Natural Oscillation"
+      },
+      {
+       "s": "2",
+       "n": "A Breeze Of Mistral"
+      },
+      {
+       "s": "3",
+       "n": "Natural Oscillation (Audrey Danza Remix)"
+      },
+      {
+       "s": "4",
+       "n": "Discernible Rhythms"
+      }
+     ]
     },
     {
      "a": "ALTINBAS",
@@ -137323,7 +138410,41 @@
      ],
      "st": "in",
      "m": "2026-11",
-     "first_seen": "2026-11-06"
+     "first_seen": "2026-11-06",
+     "tl": [
+      {
+       "s": "1",
+       "n": "Strinne Ett"
+      },
+      {
+       "s": "2",
+       "n": "Strinne Två"
+      },
+      {
+       "s": "3",
+       "n": "Strinne Tre (Ft. Soccer Committee)"
+      },
+      {
+       "s": "4",
+       "n": "Strinne Fyra (Ft. Carrier)"
+      },
+      {
+       "s": "5",
+       "n": "Bjärtrå Ett"
+      },
+      {
+       "s": "6",
+       "n": "Bjärtrå Två"
+      },
+      {
+       "s": "7",
+       "n": "Bjärtrå Tre"
+      },
+      {
+       "s": "8",
+       "n": "Bjärtrå Fyra (Ft. Guest)"
+      }
+     ]
     },
     {
      "a": "Gigi Masin",
@@ -138056,7 +139177,25 @@
        "u": "https://clone.nl/platen/mp3/84968/4%20Trix.mp3"
       }
      ],
-     "st": "in"
+     "st": "in",
+     "tl": [
+      {
+       "s": "",
+       "n": "Haunted City"
+      },
+      {
+       "s": "",
+       "n": "Knopfmond"
+      },
+      {
+       "s": "",
+       "n": "Pinch Hitter"
+      },
+      {
+       "s": "",
+       "n": "Trix"
+      }
+     ]
     },
     {
      "a": "Nathan Homan",
@@ -139772,7 +140911,61 @@
      "st": "out",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-11"
+     "first_seen": "2026-11-11",
+     "tl": [
+      {
+       "s": "",
+       "n": "Wasted Time - Intro"
+      },
+      {
+       "s": "",
+       "n": "Don't Waste My Time Feat. Trikk, Jens Kuross"
+      },
+      {
+       "s": "",
+       "n": "Cold Feat. Jeannel"
+      },
+      {
+       "s": "",
+       "n": "Factor It Feat. Trikk, Henrik Schwarz"
+      },
+      {
+       "s": "",
+       "n": "Pha - Intro Feat. Busiswa"
+      },
+      {
+       "s": "",
+       "n": "Pha Na Pha Feat. Busiswa"
+      },
+      {
+       "s": "",
+       "n": "Water Be My Crown Feat. Meredi"
+      },
+      {
+       "s": "",
+       "n": "Topanga"
+      },
+      {
+       "s": "",
+       "n": "Love Is The Dance Feat. Ry X"
+      },
+      {
+       "s": "",
+       "n": "Shadow Of Love Feat. Curses"
+      },
+      {
+       "s": "",
+       "n": "Raw Feat. Rhye"
+      },
+      {
+       "s": "",
+       "n": "Asa"
+      },
+      {
+       "s": "",
+       "n": "Of Courage Feat. Káryyn"
+      }
+     ]
     },
     {
      "a": "ANOTR",
@@ -139957,15 +141150,48 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/182249-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A1",
+       "n": "Flesh To Flesh",
        "u": "https://sounds.redeyerecords.co.uk/182249.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Kiss Kiss",
+       "u": "https://sounds.redeyerecords.co.uk/182249b.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Set Me Free",
+       "u": "https://sounds.redeyerecords.co.uk/182249c.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "You Like It We Love It",
+       "u": "https://sounds.redeyerecords.co.uk/182249d.mp3"
       }
      ],
      "st": "out",
      "g": "Disco",
      "m": "2026-11",
-     "first_seen": "2026-11-11"
+     "first_seen": "2026-11-11",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Flesh To Flesh"
+      },
+      {
+       "s": "A2",
+       "n": "Kiss Kiss"
+      },
+      {
+       "s": "B1",
+       "n": "Set Me Free"
+      },
+      {
+       "s": "B2",
+       "n": "You Like It We Love It"
+      }
+     ]
     },
     {
      "a": "Desert Island Disco",
@@ -140552,16 +141778,106 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/181671-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/181671.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/181671b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/181671c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/181671d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/181671e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/181671f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/181671g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/181671h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/181671i.mp3"
       }
      ],
      "st": "in",
      "d": "Exp. 20 Nov",
      "g": "Techno",
      "m": "2026-11",
-     "first_seen": "2026-11-11"
+     "first_seen": "2026-11-11",
+     "tl": [
+      {
+       "s": "01",
+       "n": "Ilikeyourfaceheadshoesanddick"
+      },
+      {
+       "s": "02",
+       "n": "Übérgründé"
+      },
+      {
+       "s": "03",
+       "n": "Memorising The Names Of The Famous As Conversation Ammunition"
+      },
+      {
+       "s": "04",
+       "n": "Insideyourfacedubstepbeanstalktoheavenfortheatheist"
+      },
+      {
+       "s": "05",
+       "n": "Mönk Wün"
+      },
+      {
+       "s": "06",
+       "n": "Your Host Is Your Preset"
+      },
+      {
+       "s": "07",
+       "n": "Fucking The 'wild'"
+      },
+      {
+       "s": "08",
+       "n": "Icky Wicky Lollie Pop (New Fan Dangle)"
+      },
+      {
+       "s": "09",
+       "n": "Speek You Little Re-Facéé"
+      },
+      {
+       "s": "10",
+       "n": "You Never Let Steve And Welcome To My Repetition"
+      },
+      {
+       "s": "11",
+       "n": "Mammalian-Baby Falcors Flight To Rejuvenation"
+      },
+      {
+       "s": "12",
+       "n": "E=facé-C²"
+      }
+     ]
     },
     {
      "a": "Chloé",
@@ -140576,7 +141892,69 @@
      "st": "in",
      "g": "Techno",
      "m": "2026-11",
-     "first_seen": "2026-11-11"
+     "first_seen": "2026-11-11",
+     "tl": [
+      {
+       "s": "",
+       "n": "Undertow —"
+      },
+      {
+       "s": "",
+       "n": "Half Gravity —"
+      },
+      {
+       "s": "",
+       "n": "Shapeshifter —"
+      },
+      {
+       "s": "",
+       "n": "As If —"
+      },
+      {
+       "s": "",
+       "n": "Bright On —"
+      },
+      {
+       "s": "",
+       "n": "More Than Just One Feeling Feat. Ben Shemie —"
+      },
+      {
+       "s": "",
+       "n": "Inner Bass —"
+      },
+      {
+       "s": "",
+       "n": "Silent Drive —"
+      },
+      {
+       "s": "",
+       "n": "Twyr Feat. Olivia Merilahti —"
+      },
+      {
+       "s": "",
+       "n": "Drifter —"
+      },
+      {
+       "s": "",
+       "n": "Same Kind Feat. Kittin —"
+      },
+      {
+       "s": "",
+       "n": "Repeating The Obvious —"
+      },
+      {
+       "s": "",
+       "n": "Falling Beyond —"
+      },
+      {
+       "s": "",
+       "n": "Heights —"
+      },
+      {
+       "s": "",
+       "n": "Infinite Curve —"
+      }
+     ]
     },
     {
      "a": "Chris Liebing",
@@ -141573,7 +142951,31 @@
       },
       {
        "s": "",
-       "n": "1.phi*1700 [u/v]..."
+       "n": "1.phi*1700 [u/v] (Extended)"
+      },
+      {
+       "s": "",
+       "n": "2.paco"
+      },
+      {
+       "s": "",
+       "n": "3.crosstown Traffic"
+      },
+      {
+       "s": "",
+       "n": "d:"
+      },
+      {
+       "s": "",
+       "n": "1.xolbe 2"
+      },
+      {
+       "s": "",
+       "n": "2.rainforest"
+      },
+      {
+       "s": "",
+       "n": "3.glink"
       }
      ],
      "g": "Techno",
@@ -141882,27 +143284,42 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Airborn",
        "u": "https://sounds.redeyerecords.co.uk/193587.mp3"
+      },
+      {
+       "s": "",
+       "n": "The Lake",
+       "u": "https://sounds.redeyerecords.co.uk/193587b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Smokin",
+       "u": "https://sounds.redeyerecords.co.uk/193587c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Sum Of Everything",
+       "u": "https://sounds.redeyerecords.co.uk/193587d.mp3"
       }
      ],
      "st": "pre",
      "tl": [
       {
        "s": "",
-       "n": "Böhm - Airborn"
+       "n": "Airborn"
       },
       {
        "s": "",
-       "n": "Böhm - The Lake"
+       "n": "The Lake"
       },
       {
        "s": "",
-       "n": "Böhm - Smokin"
+       "n": "Smokin"
       },
       {
        "s": "",
-       "n": "Böhm - Sum Of Everything"
+       "n": "Sum Of Everything"
       }
      ],
      "d": "Exp. 27 Nov",
@@ -142948,8 +144365,23 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Por Que´? (Extended Mix)",
        "u": "https://sounds.redeyerecords.co.uk/180073.mp3"
+      },
+      {
+       "s": "",
+       "n": "Don't Leave Me (Extended Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/180073b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Por Qué? (Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/180073c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Por Qué? (Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/180073d.mp3"
       }
      ],
      "st": "in",
@@ -142957,19 +144389,19 @@
      "tl": [
       {
        "s": "",
-       "n": "Cetu Javu - Por Que´? (Extended Mix)"
+       "n": "Por Que´? (Extended Mix)"
       },
       {
        "s": "",
-       "n": "Cetu Javu - Don't Leave Me (Extended Mix)"
+       "n": "Don't Leave Me (Extended Mix)"
       },
       {
        "s": "",
-       "n": "Cetu Javu - Por Qué? (Remix)"
+       "n": "Por Qué? (Remix)"
       },
       {
        "s": "",
-       "n": "Cetu Javu - Por Qué? (Remix)"
+       "n": "Por Qué? (Remix)"
       }
      ],
      "m": "2026-11",
@@ -145486,8 +146918,13 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Café Del Mar (DJ Kid Paul Mix - 30 Years Anniversary Vinyl Remaster)",
        "u": "https://sounds.redeyerecords.co.uk/163364.mp3"
+      },
+      {
+       "s": "",
+       "n": "Café Del Mar (Three ’n One Remix - 30 Years Anniversary Vinyl Remaster)",
+       "u": "https://sounds.redeyerecords.co.uk/163364b.mp3"
       }
      ],
      "tl": [
@@ -147973,8 +149410,23 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "DJ Deep - Come Get It",
        "u": "https://sounds.redeyerecords.co.uk/191721.mp3"
+      },
+      {
+       "s": "",
+       "n": "Traumer - Come Get It",
+       "u": "https://sounds.redeyerecords.co.uk/191721b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Traumer - Le Coton",
+       "u": "https://sounds.redeyerecords.co.uk/191721c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Come Get It (Tool)",
+       "u": "https://sounds.redeyerecords.co.uk/191721d.mp3"
       }
      ],
      "st": "out",
@@ -147993,7 +149445,7 @@
       },
       {
        "s": "",
-       "n": "DJ Deep & Traumer - Come Get It (Tool)"
+       "n": "Come Get It (Tool)"
       }
      ],
      "m": "2026-11",
@@ -152299,13 +153751,28 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Acompañado",
        "u": "https://sounds.redeyerecords.co.uk/153667.mp3"
+      },
+      {
+       "s": "",
+       "n": "Grizzly",
+       "u": "https://sounds.redeyerecords.co.uk/153667b.mp3"
       }
      ],
      "st": "pre",
      "m": "2026-11",
-     "first_seen": "2026-11-02"
+     "first_seen": "2026-11-02",
+     "tl": [
+      {
+       "s": "",
+       "n": "Acompañado"
+      },
+      {
+       "s": "",
+       "n": "Grizzly"
+      }
+     ]
     },
     {
      "a": "Heritage",
@@ -155183,14 +156650,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Biesmans - Its Time To",
        "u": "https://sounds.redeyerecords.co.uk/193492.mp3"
+      },
+      {
+       "s": "",
+       "n": "Rosa Red - Turn On",
+       "u": "https://sounds.redeyerecords.co.uk/193492b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Halfpint - Wanna Be 303",
+       "u": "https://sounds.redeyerecords.co.uk/193492c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Ben Evers, Najeh - Cant You See",
+       "u": "https://sounds.redeyerecords.co.uk/193492d.mp3"
       }
      ],
      "st": "pre",
      "d": "27 Nov",
      "m": "2026-11",
-     "first_seen": "2026-11-06"
+     "first_seen": "2026-11-06",
+     "tl": [
+      {
+       "s": "",
+       "n": "Biesmans - Its Time To"
+      },
+      {
+       "s": "",
+       "n": "Rosa Red - Turn On"
+      },
+      {
+       "s": "",
+       "n": "Halfpint - Wanna Be 303"
+      },
+      {
+       "s": "",
+       "n": "Ben Evers, Najeh - Cant You See"
+      }
+     ]
     },
     {
      "a": "Bruno Pronsato",
@@ -155560,7 +157060,25 @@
      "st": "pre",
      "d": "4 Dec",
      "m": "2026-11",
-     "first_seen": "2026-11-06"
+     "first_seen": "2026-11-06",
+     "tl": [
+      {
+       "s": "1",
+       "n": "Gary Loves Garage"
+      },
+      {
+       "s": "2",
+       "n": "Garage Visit Nyc (Ba Premium Economy)"
+      },
+      {
+       "s": "3",
+       "n": "Gary??s Sp1200 (Doesn???t Have One Yet)"
+      },
+      {
+       "s": "4",
+       "n": "Gary??s Pad Patterns"
+      }
+     ]
     },
     {
      "a": "Gianni Cerri",
@@ -156638,14 +158156,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Space Mathematics",
        "u": "https://sounds.redeyerecords.co.uk/193489.mp3"
+      },
+      {
+       "s": "",
+       "n": "Cosmic Fugitives",
+       "u": "https://sounds.redeyerecords.co.uk/193489b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Gradient Loop",
+       "u": "https://sounds.redeyerecords.co.uk/193489c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Corrugated",
+       "u": "https://sounds.redeyerecords.co.uk/193489d.mp3"
       }
      ],
      "st": "pre",
      "d": "18 Dec",
      "m": "2026-11",
-     "first_seen": "2026-11-06"
+     "first_seen": "2026-11-06",
+     "tl": [
+      {
+       "s": "",
+       "n": "Space Mathematics"
+      },
+      {
+       "s": "",
+       "n": "Cosmic Fugitives"
+      },
+      {
+       "s": "",
+       "n": "Gradient Loop"
+      },
+      {
+       "s": "",
+       "n": "Corrugated"
+      }
+     ]
     },
     {
      "a": "Infiniti",
@@ -159359,13 +160910,28 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Rings Of Light",
        "u": "https://sounds.redeyerecords.co.uk/193526.mp3"
+      },
+      {
+       "s": "",
+       "n": "Rings Of Light (Knarz Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/193526b.mp3"
       }
      ],
      "st": "pre",
      "m": "2026-11",
-     "first_seen": "2026-11-08"
+     "first_seen": "2026-11-08",
+     "tl": [
+      {
+       "s": "",
+       "n": "Rings Of Light"
+      },
+      {
+       "s": "",
+       "n": "Rings Of Light (Knarz Mix)"
+      }
+     ]
     },
     {
      "a": "V/A (OFF/GRID, Utroit & K.O.S, Jesica Falaschi, Gockel)",
@@ -160414,15 +161980,48 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Forelle - Technologic",
        "u": "https://sounds.redeyerecords.co.uk/193569.mp3"
+      },
+      {
+       "s": "",
+       "n": "Unknown - Get On The Floor",
+       "u": "https://sounds.redeyerecords.co.uk/193569b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Jkriv - Zamunda Boogie",
+       "u": "https://sounds.redeyerecords.co.uk/193569c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Chloe Caillet - Do Bay",
+       "u": "https://sounds.redeyerecords.co.uk/193569d.mp3"
       }
      ],
      "st": "pre",
      "d": "Exp. 11 Dec",
      "g": "Disco / Edits",
      "m": "2026-11",
-     "first_seen": "2026-11-11"
+     "first_seen": "2026-11-11",
+     "tl": [
+      {
+       "s": "",
+       "n": "Forelle - Technologic"
+      },
+      {
+       "s": "",
+       "n": "Unknown - Get On The Floor"
+      },
+      {
+       "s": "",
+       "n": "Jkriv - Zamunda Boogie"
+      },
+      {
+       "s": "",
+       "n": "Chloe Caillet - Do Bay"
+      }
+     ]
     },
     {
      "a": "Andre Kronert",
@@ -160902,16 +162501,106 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/703577-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/703577.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/703577b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/703577c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/703577d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/703577e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/703577f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/703577g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/703577h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/703577i.mp3"
       }
      ],
      "st": "pre",
      "d": "Exp. 10 Dec",
      "g": "Ambient",
      "m": "2026-11",
-     "first_seen": "2026-11-11"
+     "first_seen": "2026-11-11",
+     "tl": [
+      {
+       "s": "",
+       "n": "Dead Objects"
+      },
+      {
+       "s": "",
+       "n": "Objects Of The Dead"
+      },
+      {
+       "s": "",
+       "n": "Brudd Og Knekk"
+      },
+      {
+       "s": "",
+       "n": "Web"
+      },
+      {
+       "s": "",
+       "n": "Weaving"
+      },
+      {
+       "s": "",
+       "n": "Small Pond [feat. Pauline Hogstrand & Carolyn Goodwin]"
+      },
+      {
+       "s": "",
+       "n": "Snapshot Of Reclaiming Magical Thinking"
+      },
+      {
+       "s": "",
+       "n": "Flashlight"
+      },
+      {
+       "s": "",
+       "n": "Lamp Post"
+      },
+      {
+       "s": "",
+       "n": "Playmo"
+      },
+      {
+       "s": "",
+       "n": "Final Days"
+      },
+      {
+       "s": "",
+       "n": "Wee Objects"
+      }
+     ]
     },
     {
      "a": "Nineties Techno Redux",
@@ -161105,15 +162794,75 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Mare Suebicum Circulus",
        "u": "https://sounds.redeyerecords.co.uk/703581.mp3"
+      },
+      {
+       "s": "",
+       "n": "Dweller On Two Planets",
+       "u": "https://sounds.redeyerecords.co.uk/703581b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Neo Astral Navigations",
+       "u": "https://sounds.redeyerecords.co.uk/703581c.mp3"
+      },
+      {
+       "s": "",
+       "n": "I Am Without Equal",
+       "u": "https://sounds.redeyerecords.co.uk/703581d.mp3"
+      },
+      {
+       "s": "",
+       "n": "Polyphony Of Phylos",
+       "u": "https://sounds.redeyerecords.co.uk/703581e.mp3"
+      },
+      {
+       "s": "",
+       "n": "Entombment In Mount Shasta",
+       "u": "https://sounds.redeyerecords.co.uk/703581f.mp3"
+      },
+      {
+       "s": "",
+       "n": "Subterranean Ocean Floor",
+       "u": "https://sounds.redeyerecords.co.uk/703581g.mp3"
       }
      ],
      "st": "pre",
      "d": "Exp. 27 Nov",
      "g": "Ambient",
      "m": "2026-11",
-     "first_seen": "2026-11-11"
+     "first_seen": "2026-11-11",
+     "tl": [
+      {
+       "s": "",
+       "n": "Mare Suebicum Circulus"
+      },
+      {
+       "s": "",
+       "n": "Dweller On Two Planets"
+      },
+      {
+       "s": "",
+       "n": "Neo Astral Navigations"
+      },
+      {
+       "s": "",
+       "n": "I Am Without Equal"
+      },
+      {
+       "s": "",
+       "n": "Polyphony Of Phylos"
+      },
+      {
+       "s": "",
+       "n": "Entombment In Mount Shasta"
+      },
+      {
+       "s": "",
+       "n": "Subterranean Ocean Floor"
+      }
+     ]
     },
     {
      "a": "Funcionário",
@@ -161126,16 +162875,106 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/703569-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/703569.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/703569b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/703569c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/703569d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/703569e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/703569f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/703569g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/703569h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/703569i.mp3"
       }
      ],
      "st": "pre",
      "d": "Exp. 4 Dec",
      "g": "Ambient",
      "m": "2026-11",
-     "first_seen": "2026-11-11"
+     "first_seen": "2026-11-11",
+     "tl": [
+      {
+       "s": "",
+       "n": "Cor"
+      },
+      {
+       "s": "",
+       "n": "Moda"
+      },
+      {
+       "s": "",
+       "n": "O Sonho Das Panteras"
+      },
+      {
+       "s": "",
+       "n": "Acordar"
+      },
+      {
+       "s": "",
+       "n": "Lotus"
+      },
+      {
+       "s": "",
+       "n": "Puzzle"
+      },
+      {
+       "s": "",
+       "n": "E&"
+      },
+      {
+       "s": "",
+       "n": "Azul Mistério"
+      },
+      {
+       "s": "",
+       "n": "Saber De Cor"
+      },
+      {
+       "s": "",
+       "n": "A Cor No Fundo Do Mar"
+      },
+      {
+       "s": "",
+       "n": "O Menino Do Reino"
+      },
+      {
+       "s": "",
+       "n": "Ecos"
+      }
+     ]
     },
     {
      "a": "Somfay",
@@ -162005,8 +163844,23 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Rig Thrall - Dead Hype",
        "u": "https://sounds.redeyerecords.co.uk/193589.mp3"
+      },
+      {
+       "s": "",
+       "n": "Rig Thrall - Ruins Kontrol",
+       "u": "https://sounds.redeyerecords.co.uk/193589b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Rig Thrall - Ocean Mathematics (Ft. Brio Aji, Mathieu Deschênes & Marie Laplante)",
+       "u": "https://sounds.redeyerecords.co.uk/193589c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Rig Thrall - Ruins Kontrol (X Agency 5am Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/193589d.mp3"
       }
      ],
      "st": "pre",
@@ -163207,8 +165061,23 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Sinister (1st Mix)",
        "u": "https://sounds.redeyerecords.co.uk/99100.mp3"
+      },
+      {
+       "s": "",
+       "n": "Sinister (The Undisputed Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/99100b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Wiggin (Master Reese Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/99100c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Freestyle (Bongo Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/99100d.mp3"
       }
      ],
      "st": "pre",
@@ -163227,7 +165096,7 @@
       },
       {
        "s": "",
-       "n": "Freestyle (Bongo Mix) : Pheerce Citi,"
+       "n": "Freestyle (Bongo Mix)"
       }
      ],
      "d": "Exp. 20 Nov",
@@ -163991,8 +165860,28 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Early Morning Acceleration",
        "u": "https://sounds.redeyerecords.co.uk/163309.mp3"
+      },
+      {
+       "s": "",
+       "n": "Maximum Performance",
+       "u": "https://sounds.redeyerecords.co.uk/163309b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Love Blaster",
+       "u": "https://sounds.redeyerecords.co.uk/163309c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Night Genesis",
+       "u": "https://sounds.redeyerecords.co.uk/163309d.mp3"
+      },
+      {
+       "s": "",
+       "n": "Spirit Enhancer",
+       "u": "https://sounds.redeyerecords.co.uk/163309e.mp3"
       }
      ],
      "st": "pre",
@@ -165364,9 +167253,24 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/193639-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/193639.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/193639b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/193639c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/193639d.mp3"
       }
      ],
      "st": "pre",
@@ -166741,9 +168645,24 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/187713-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/184847.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/184847b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/184847c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/184847d.mp3"
       }
      ],
      "st": "pre",
@@ -167733,8 +169652,23 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Glare",
        "u": "https://sounds.redeyerecords.co.uk/179104.mp3"
+      },
+      {
+       "s": "",
+       "n": "Stand",
+       "u": "https://sounds.redeyerecords.co.uk/179104b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Spin",
+       "u": "https://sounds.redeyerecords.co.uk/179104c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Red Night",
+       "u": "https://sounds.redeyerecords.co.uk/179104d.mp3"
       }
      ],
      "tl": [
@@ -171545,8 +173479,28 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Lontano",
        "u": "https://sounds.redeyerecords.co.uk/703632.mp3"
+      },
+      {
+       "s": "",
+       "n": "Xtensa",
+       "u": "https://sounds.redeyerecords.co.uk/703632b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Phosphene",
+       "u": "https://sounds.redeyerecords.co.uk/703632c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Oneiron",
+       "u": "https://sounds.redeyerecords.co.uk/703632d.mp3"
+      },
+      {
+       "s": "",
+       "n": "Petrichor",
+       "u": "https://sounds.redeyerecords.co.uk/703632e.mp3"
       }
      ],
      "d": "Exp. 18 Dec",
@@ -172646,8 +174600,28 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Déclaration Préalable À L'embauche",
        "u": "https://sounds.redeyerecords.co.uk/193781.mp3"
+      },
+      {
+       "s": "",
+       "n": "Thank You My Friends",
+       "u": "https://sounds.redeyerecords.co.uk/193781b.mp3"
+      },
+      {
+       "s": "",
+       "n": "If You Can",
+       "u": "https://sounds.redeyerecords.co.uk/193781c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Spleen",
+       "u": "https://sounds.redeyerecords.co.uk/193781d.mp3"
+      },
+      {
+       "s": "",
+       "n": "La Plainte D'aurore",
+       "u": "https://sounds.redeyerecords.co.uk/193781e.mp3"
       }
      ],
      "d": "Exp. 21 Dec",
@@ -172935,8 +174909,13 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Agani",
        "u": "https://sounds.redeyerecords.co.uk/193784.mp3"
+      },
+      {
+       "s": "",
+       "n": "Velet",
+       "u": "https://sounds.redeyerecords.co.uk/193784b.mp3"
       }
      ],
      "d": "Exp. 21 Dec",
@@ -175341,17 +177320,35 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/187818-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A1",
+       "n": "Giv Me Luv (Sébastien Léger Remix)",
        "u": "https://sounds.redeyerecords.co.uk/187818.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Giv Me Luv (Isma-Ae Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/187818b.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Giv Me Luv (Original Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/187818c.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "tl": [
       {
-       "s": "",
-       "n": "A1: Giv Me Luv (Sébastien Léger Remix) / a2: Giv Me Luv (Isma-Ae Remix) / b1: Giv Me Luv (Original Mix) : Yoshitoshi Recordings,"
+       "s": "A1",
+       "n": "Giv Me Luv (Sébastien Léger Remix)"
+      },
+      {
+       "s": "A2",
+       "n": "Giv Me Luv (Isma-Ae Remix)"
+      },
+      {
+       "s": "B1",
+       "n": "Giv Me Luv (Original Mix)"
       }
      ],
      "m": "2026-11",
@@ -177039,17 +179036,57 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/185894-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/185894.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/185894b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/185894c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/185894d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/185894e.mp3"
       }
      ],
      "st": "pre",
      "g": "Techno",
      "tl": [
       {
-       "s": "",
-       "n": "A1 Up Too Late / a2 Don’t Keep Me In Suspense / a3 Tricky One / b1 Exit Plan / b2 Up Too Late (Konduku Remix) / b3 Tricky One (Niks Remix)"
+       "s": "A1",
+       "n": "Up Too Late"
+      },
+      {
+       "s": "A2",
+       "n": "Don’t Keep Me In Suspense"
+      },
+      {
+       "s": "A3",
+       "n": "Tricky One"
+      },
+      {
+       "s": "B1",
+       "n": "Exit Plan"
+      },
+      {
+       "s": "B2",
+       "n": "Up Too Late (Konduku Remix)"
+      },
+      {
+       "s": "B3",
+       "n": "Tricky One (Niks Remix)"
       }
      ],
      "m": "2026-11",
@@ -178272,9 +180309,49 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/800829-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/800829.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/800829b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/800829c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/800829d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/800829e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/800829f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/800829g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/800829h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/800829i.mp3"
       }
      ],
      "st": "pre",
@@ -178282,7 +180359,19 @@
      "tl": [
       {
        "s": "",
-       "n": "Spiritual Colors / Light At 10th Floor / Sculpture / Synchronisation"
+       "n": "Spiritual Colors"
+      },
+      {
+       "s": "",
+       "n": "Light At 10th Floor"
+      },
+      {
+       "s": "",
+       "n": "Sculpture"
+      },
+      {
+       "s": "",
+       "n": "Synchronisation"
       }
      ],
      "m": "2026-11",
@@ -178958,15 +181047,105 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/189236-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/189236.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/189236b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/189236c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/189236d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/189236e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/189236f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/189236g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/189236h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/189236i.mp3"
       }
      ],
      "st": "pre",
      "g": "Balearic / Downtempo",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Family Of God - Beautiful People"
+      },
+      {
+       "s": "A2",
+       "n": "Carolyn - I Can’t Get In (Mosque Mix)"
+      },
+      {
+       "s": "A3",
+       "n": "Polygamy Boys - Black Flower"
+      },
+      {
+       "s": "B1",
+       "n": "Chris & Cosey - Fantastique (Carl Craig Remix)"
+      },
+      {
+       "s": "B2",
+       "n": "Thee Majesty & Cotton Ferox - Searching For Substance"
+      },
+      {
+       "s": "B3",
+       "n": "Prinz Ezo - Outside House"
+      },
+      {
+       "s": "C1",
+       "n": "Rave 2001 Feat. Gina - Seduce Me"
+      },
+      {
+       "s": "C2",
+       "n": "Mat101 - Sintesi"
+      },
+      {
+       "s": "C3",
+       "n": "Leigh Dickson - Praise (Baby Ford's Heavenly Circuit Remix)"
+      },
+      {
+       "s": "D1",
+       "n": "Aquarius Heaven - Universe"
+      },
+      {
+       "s": "D2",
+       "n": "John Spring - Strange"
+      },
+      {
+       "s": "D3",
+       "n": "White Car - Statues In Mist"
+      }
+     ]
     },
     {
      "a": "Aidan Baker",
@@ -178977,17 +181156,21 @@
      "p": 29.93,
      "url": "https://www.redeyerecords.co.uk/vinyl/203533-gt086lp-aidan-baker-perpet-ual-becoming-unalterable-being-translucent-ice-blue-vinyl/",
      "cover": "https://www.redeyerecords.co.uk/imagery/703669-2.jpg",
-     "tr": [
-      {
-       "s": "",
-       "n": "Preview",
-       "u": "https://sounds.redeyerecords.co.uk/703669.mp3"
-      }
-     ],
+     "tr": [],
      "st": "pre",
      "g": "Ambient",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Perpetual Becoming"
+      },
+      {
+       "s": "",
+       "n": "Unalterable Being"
+      }
+     ]
     },
     {
      "a": "Fennesz",
@@ -179000,15 +181183,105 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/158211-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/158211.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/158211b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/158211c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/158211d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/158211e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/158211f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/158211g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/158211h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/158211i.mp3"
       }
      ],
      "st": "pre",
      "g": "Ambient · Reissue",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Made In Hong Kong"
+      },
+      {
+       "s": "",
+       "n": "Endless Summer"
+      },
+      {
+       "s": "",
+       "n": "Ohne Sonne"
+      },
+      {
+       "s": "",
+       "n": "A Year In A Minute"
+      },
+      {
+       "s": "",
+       "n": "Caecilia"
+      },
+      {
+       "s": "",
+       "n": "Got To Move On"
+      },
+      {
+       "s": "",
+       "n": "Endless"
+      },
+      {
+       "s": "",
+       "n": "Shisheido"
+      },
+      {
+       "s": "",
+       "n": "Before I Leave"
+      },
+      {
+       "s": "",
+       "n": "Badminton Girl"
+      },
+      {
+       "s": "",
+       "n": "47 Blues"
+      },
+      {
+       "s": "",
+       "n": "Happy Audio (Forever)"
+      }
+     ]
     },
     {
      "a": "Ford Proco",
@@ -179022,14 +181295,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Esquirla (Original Version)",
        "u": "https://sounds.redeyerecords.co.uk/800864.mp3"
+      },
+      {
+       "s": "",
+       "n": "Dreamless",
+       "u": "https://sounds.redeyerecords.co.uk/800864b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Del Fin (Benedikt Frey Cloud Drifter Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/800864c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Del Fin (Tom Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/800864d.mp3"
       }
      ],
      "st": "pre",
      "g": "Ambient",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Esquirla (Original Version)"
+      },
+      {
+       "s": "",
+       "n": "Dreamless"
+      },
+      {
+       "s": "",
+       "n": "Del Fin (Benedikt Frey Cloud Drifter Remix)"
+      },
+      {
+       "s": "",
+       "n": "Del Fin (Tom Mix)"
+      }
+     ]
     },
     {
      "a": "Ólafur Arnalds & Nils Frahm",
@@ -179040,17 +181346,21 @@
      "p": 13.08,
      "url": "https://www.redeyerecords.co.uk/vinyl/203511-eratp188sp-ólafur-arnalds-and-nils-frahm-time-flies-so-what?/",
      "cover": "https://www.redeyerecords.co.uk/imagery/703665-2.jpg",
-     "tr": [
-      {
-       "s": "",
-       "n": "Preview",
-       "u": "https://sounds.redeyerecords.co.uk/703665.mp3"
-      }
-     ],
+     "tr": [],
      "st": "pre",
      "g": "Ambient",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Time Flies"
+      },
+      {
+       "s": "",
+       "n": "So What?"
+      }
+     ]
     },
     {
      "a": "Main",
@@ -179061,17 +181371,65 @@
      "p": 37.44,
      "url": "https://www.redeyerecords.co.uk/vinyl/203486-woe019lp-main-motion-pool-redux/",
      "cover": "https://www.redeyerecords.co.uk/imagery/800860-2.jpg",
-     "tr": [
-      {
-       "s": "",
-       "n": "Preview",
-       "u": "https://sounds.redeyerecords.co.uk/800860.mp3"
-      }
-     ],
+     "tr": [],
      "st": "pre",
      "g": "Ambient",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Vii"
+      },
+      {
+       "s": "",
+       "n": "Rail"
+      },
+      {
+       "s": "",
+       "n": "Crater Scar"
+      },
+      {
+       "s": "",
+       "n": "Core"
+      },
+      {
+       "s": "",
+       "n": "Spectra Decay"
+      },
+      {
+       "s": "",
+       "n": "Rotary Eclipse"
+      },
+      {
+       "s": "",
+       "n": "Reformation"
+      },
+      {
+       "s": "",
+       "n": "Heat Realm"
+      },
+      {
+       "s": "",
+       "n": "Viii"
+      },
+      {
+       "s": "",
+       "n": "Liquid Reflective"
+      },
+      {
+       "s": "",
+       "n": "Core (Organic)"
+      },
+      {
+       "s": "",
+       "n": "Liquid Reflective (Kling Klang)"
+      },
+      {
+       "s": "",
+       "n": "Reformation (Expansive)"
+      }
+     ]
     },
     {
      "a": "OCHRE",
@@ -179084,15 +181442,97 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/703348-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/703348.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/703348b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/703348c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/703348d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/703348e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/703348f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/703348g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/703348h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/703348i.mp3"
       }
      ],
      "st": "pre",
      "g": "Ambient · Repress",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Side 1: Skyway"
+      },
+      {
+       "s": "",
+       "n": "Side 1: High Wire"
+      },
+      {
+       "s": "",
+       "n": "Side 1: Casadastra"
+      },
+      {
+       "s": "",
+       "n": "Side 1: Root Bridge"
+      },
+      {
+       "s": "",
+       "n": "Side 1: Poire Noire"
+      },
+      {
+       "s": "",
+       "n": "Side 2: Gentle Decay"
+      },
+      {
+       "s": "",
+       "n": "Side 2: Slow Blink"
+      },
+      {
+       "s": "",
+       "n": "Side 2: Meristem"
+      },
+      {
+       "s": "",
+       "n": "Side 2: Bristlecone"
+      },
+      {
+       "s": "",
+       "n": "Side 2: Canthropa"
+      }
+     ]
     },
     {
      "a": "Boys' Shorts",
@@ -179106,14 +181546,56 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Disco Romantico (Zombies In Miami Remix)",
        "u": "https://sounds.redeyerecords.co.uk/193891.mp3"
+      },
+      {
+       "s": "",
+       "n": "Going Out Hoping To See You (The Juan Maclean Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/193891b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Let's Fall In Love (Shubostar Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/193891c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Short Life (Theus Mago Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/193891d.mp3"
+      },
+      {
+       "s": "",
+       "n": "Going Out Hoping To See You (DJ Subaru Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/193891e.mp3"
       }
      ],
      "st": "pre",
      "g": "Disco",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Disco Romantico (Zombies In Miami Remix)"
+      },
+      {
+       "s": "",
+       "n": "Going Out Hoping To See You (The Juan Maclean Remix)"
+      },
+      {
+       "s": "",
+       "n": "Let's Fall In Love (Shubostar Remix)"
+      },
+      {
+       "s": "",
+       "n": "Short Life (Theus Mago Remix)"
+      },
+      {
+       "s": "",
+       "n": "Going Out Hoping To See You (DJ Subaru Remix)"
+      }
+     ]
     },
     {
      "a": "Buzz Compass",
@@ -179127,14 +181609,65 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Romantic Dreams",
        "u": "https://sounds.redeyerecords.co.uk/193908.mp3"
+      },
+      {
+       "s": "",
+       "n": "Feeling (Vinyl Only)",
+       "u": "https://sounds.redeyerecords.co.uk/193908b.mp3"
+      },
+      {
+       "s": "",
+       "n": "I Got To Love It (Vinyl Only)",
+       "u": "https://sounds.redeyerecords.co.uk/193908c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Get To Heaven (Vinyl Only)",
+       "u": "https://sounds.redeyerecords.co.uk/193908d.mp3"
+      },
+      {
+       "s": "",
+       "n": "You & I (Gene Hunt Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/193908e.mp3"
+      },
+      {
+       "s": "",
+       "n": "Jasmine Flavoure",
+       "u": "https://sounds.redeyerecords.co.uk/193908f.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Romantic Dreams"
+      },
+      {
+       "s": "",
+       "n": "Feeling (Vinyl Only)"
+      },
+      {
+       "s": "",
+       "n": "I Got To Love It (Vinyl Only)"
+      },
+      {
+       "s": "",
+       "n": "Get To Heaven (Vinyl Only)"
+      },
+      {
+       "s": "",
+       "n": "You & I (Gene Hunt Remix)"
+      },
+      {
+       "s": "",
+       "n": "Jasmine Flavoure"
+      }
+     ]
     },
     {
      "a": "Christian Linder, SMG",
@@ -179148,14 +181681,29 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Hypnothoughts",
        "u": "https://sounds.redeyerecords.co.uk/193913.mp3"
+      },
+      {
+       "s": "",
+       "n": "Yes Come On",
+       "u": "https://sounds.redeyerecords.co.uk/193913b.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Hypnothoughts"
+      },
+      {
+       "s": "",
+       "n": "Yes Come On"
+      }
+     ]
     },
     {
      "a": "Cornucopia",
@@ -179169,14 +181717,38 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "He Never Lose",
        "u": "https://sounds.redeyerecords.co.uk/193893.mp3"
+      },
+      {
+       "s": "",
+       "n": "Island Of My Dream",
+       "u": "https://sounds.redeyerecords.co.uk/193893b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Fields Of Gold",
+       "u": "https://sounds.redeyerecords.co.uk/193893c.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "He Never Lose"
+      },
+      {
+       "s": "",
+       "n": "Island Of My Dream"
+      },
+      {
+       "s": "",
+       "n": "Fields Of Gold"
+      }
+     ]
     },
     {
      "a": "CRYME",
@@ -179212,7 +181784,25 @@
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Cryme Laser Beam Dancer"
+      },
+      {
+       "s": "",
+       "n": "Cryme Pinky Paradise"
+      },
+      {
+       "s": "",
+       "n": "Cryme Lovender"
+      },
+      {
+       "s": "",
+       "n": "Cryme Saiph Altar"
+      }
+     ]
     },
     {
      "a": "Dani Labb / DOTT",
@@ -179226,14 +181816,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Dani Labb - Come Closer",
        "u": "https://sounds.redeyerecords.co.uk/193904.mp3"
+      },
+      {
+       "s": "",
+       "n": "Dani Labb - Cuerpo D",
+       "u": "https://sounds.redeyerecords.co.uk/193904b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Dott - But It Feels Good",
+       "u": "https://sounds.redeyerecords.co.uk/193904c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Dott - Forget Everything That Is Real",
+       "u": "https://sounds.redeyerecords.co.uk/193904d.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Dani Labb - Come Closer"
+      },
+      {
+       "s": "",
+       "n": "Dani Labb - Cuerpo D"
+      },
+      {
+       "s": "",
+       "n": "Dott - But It Feels Good"
+      },
+      {
+       "s": "",
+       "n": "Dott - Forget Everything That Is Real"
+      }
+     ]
     },
     {
      "a": "Dav",
@@ -179246,15 +181869,48 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/185884-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A1",
+       "n": "Bad Dreams",
        "u": "https://sounds.redeyerecords.co.uk/185884.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Well Tailored",
+       "u": "https://sounds.redeyerecords.co.uk/185884b.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Knowing You",
+       "u": "https://sounds.redeyerecords.co.uk/185884c.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Modesty Night",
+       "u": "https://sounds.redeyerecords.co.uk/185884d.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Bad Dreams"
+      },
+      {
+       "s": "A2",
+       "n": "Well Tailored"
+      },
+      {
+       "s": "B1",
+       "n": "Knowing You"
+      },
+      {
+       "s": "B2",
+       "n": "Modesty Night"
+      }
+     ]
     },
     {
      "a": "Fort Romeau",
@@ -179285,7 +181941,21 @@
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Every Man Has Your Voice"
+      },
+      {
+       "s": "",
+       "n": "Melody Dub"
+      },
+      {
+       "s": "",
+       "n": "Be With U"
+      }
+     ]
     },
     {
      "a": "Frankie Knuckles Pres. Director's Cut Featuring Jamie Principle",
@@ -179298,15 +181968,39 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/186455-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A1",
+       "n": "Your Love (Darius Syrossian Remix)",
        "u": "https://sounds.redeyerecords.co.uk/186455.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Your Love (Alan Dixon ‘love Attack’ Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/186455b.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Your Love (Director’s Cut Signature Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/186455c.mp3"
       }
      ],
      "st": "pre",
      "g": "Chicago House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Your Love (Darius Syrossian Remix)"
+      },
+      {
+       "s": "A2",
+       "n": "Your Love (Alan Dixon ‘love Attack’ Remix)"
+      },
+      {
+       "s": "B1",
+       "n": "Your Love (Director’s Cut Signature Mix)"
+      }
+     ]
     },
     {
      "a": "Il Bosco",
@@ -179320,14 +182014,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Amadeus",
        "u": "https://sounds.redeyerecords.co.uk/193906.mp3"
+      },
+      {
+       "s": "",
+       "n": "You Cannot Be Programmed",
+       "u": "https://sounds.redeyerecords.co.uk/193906b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Amadeus (Sesto Senso Remix) (Instrumental)",
+       "u": "https://sounds.redeyerecords.co.uk/193906c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Zen Arcade",
+       "u": "https://sounds.redeyerecords.co.uk/193906d.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Amadeus"
+      },
+      {
+       "s": "",
+       "n": "You Cannot Be Programmed"
+      },
+      {
+       "s": "",
+       "n": "Amadeus (Sesto Senso Remix) (Instrumental)"
+      },
+      {
+       "s": "",
+       "n": "Zen Arcade"
+      }
+     ]
     },
     {
      "a": "Joint4Nine",
@@ -179341,14 +182068,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Awesome 84",
        "u": "https://sounds.redeyerecords.co.uk/193905.mp3"
+      },
+      {
+       "s": "",
+       "n": "Saturno 86",
+       "u": "https://sounds.redeyerecords.co.uk/193905b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Phreaks Like Us",
+       "u": "https://sounds.redeyerecords.co.uk/193905c.mp3"
+      },
+      {
+       "s": "",
+       "n": "To Make A Difference",
+       "u": "https://sounds.redeyerecords.co.uk/193905d.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Awesome 84"
+      },
+      {
+       "s": "",
+       "n": "Saturno 86"
+      },
+      {
+       "s": "",
+       "n": "Phreaks Like Us"
+      },
+      {
+       "s": "",
+       "n": "To Make A Difference"
+      }
+     ]
     },
     {
      "a": "KENNY DICKENSON FT. CATE KENNAN",
@@ -179362,14 +182122,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Rubber Bandit",
        "u": "https://sounds.redeyerecords.co.uk/193894.mp3"
+      },
+      {
+       "s": "",
+       "n": "Peaking Lights Suncooked Dub",
+       "u": "https://sounds.redeyerecords.co.uk/193894b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Redken Juju Rework",
+       "u": "https://sounds.redeyerecords.co.uk/193894c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Instrumental",
+       "u": "https://sounds.redeyerecords.co.uk/193894d.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Rubber Bandit"
+      },
+      {
+       "s": "",
+       "n": "Peaking Lights Suncooked Dub"
+      },
+      {
+       "s": "",
+       "n": "Redken Juju Rework"
+      },
+      {
+       "s": "",
+       "n": "Instrumental"
+      }
+     ]
     },
     {
      "a": "Larry Heard",
@@ -179383,14 +182176,29 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Night Images (Swayzak Early Mid Afternoon Mix)",
        "u": "https://sounds.redeyerecords.co.uk/193900.mp3"
+      },
+      {
+       "s": "",
+       "n": "Night Images (Swayzak Late Mid Afternoon Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/193900b.mp3"
       }
      ],
      "st": "pre",
      "g": "Deep House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Night Images (Swayzak Early Mid Afternoon Mix)"
+      },
+      {
+       "s": "",
+       "n": "Night Images (Swayzak Late Mid Afternoon Mix)"
+      }
+     ]
     },
     {
      "a": "Marian Tone & Arcadehead",
@@ -179404,14 +182212,38 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Rare Birds (Club Edit)",
        "u": "https://sounds.redeyerecords.co.uk/193909.mp3"
+      },
+      {
+       "s": "",
+       "n": "Rare Birds (Shahrokh Dini & Splesh Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/193909b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Rare Birds (Original Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/193909c.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Rare Birds (Club Edit)"
+      },
+      {
+       "s": "",
+       "n": "Rare Birds (Shahrokh Dini & Splesh Remix)"
+      },
+      {
+       "s": "",
+       "n": "Rare Birds (Original Mix)"
+      }
+     ]
     },
     {
      "a": "Melchior Sultana",
@@ -179424,15 +182256,109 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/193907-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/193907.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/193907b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/193907c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/193907d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/193907e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/193907f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/193907g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/193907h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/193907i.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Mediterraneo"
+      },
+      {
+       "s": "",
+       "n": "Only One Way"
+      },
+      {
+       "s": "",
+       "n": "Space Chord"
+      },
+      {
+       "s": "",
+       "n": "Planet"
+      },
+      {
+       "s": "",
+       "n": "Get Low"
+      },
+      {
+       "s": "",
+       "n": "It's All Smoke"
+      },
+      {
+       "s": "",
+       "n": "Resist"
+      },
+      {
+       "s": "",
+       "n": "Control"
+      },
+      {
+       "s": "",
+       "n": "Steel Sharps Steel"
+      },
+      {
+       "s": "",
+       "n": "Magical Flight"
+      },
+      {
+       "s": "",
+       "n": "Datça To Valletta"
+      },
+      {
+       "s": "",
+       "n": "Never Again"
+      },
+      {
+       "s": "",
+       "n": "Repeat"
+      }
+     ]
     },
     {
      "a": "OVERMONO",
@@ -179445,15 +182371,70 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/3200485-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/3200485.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/3200485b.mp3"
       }
      ],
      "st": "pre",
      "g": "House / Breakbeat",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Feelings Plain"
+      },
+      {
+       "s": "",
+       "n": "Arla Fearn"
+      },
+      {
+       "s": "",
+       "n": "Good Lies"
+      },
+      {
+       "s": "",
+       "n": "Walk Thru Water"
+      },
+      {
+       "s": "",
+       "n": "Cold Blooded"
+      },
+      {
+       "s": "",
+       "n": "Skulled"
+      },
+      {
+       "s": "",
+       "n": "Sugarushhh"
+      },
+      {
+       "s": "",
+       "n": "Calon"
+      },
+      {
+       "s": "",
+       "n": "Is U"
+      },
+      {
+       "s": "",
+       "n": "Vermonly"
+      },
+      {
+       "s": "",
+       "n": "1so U Kno"
+      },
+      {
+       "s": "",
+       "n": "1calling Out"
+      }
+     ]
     },
     {
      "a": "Pierre Marty, Hustache",
@@ -179467,14 +182448,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Pierre Marty - Panic Garage",
        "u": "https://sounds.redeyerecords.co.uk/193889.mp3"
+      },
+      {
+       "s": "",
+       "n": "Pierre Marty - Floating",
+       "u": "https://sounds.redeyerecords.co.uk/193889b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Hustache - Godphazer",
+       "u": "https://sounds.redeyerecords.co.uk/193889c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Hustache - Dreamin With You",
+       "u": "https://sounds.redeyerecords.co.uk/193889d.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Pierre Marty - Panic Garage"
+      },
+      {
+       "s": "",
+       "n": "Pierre Marty - Floating"
+      },
+      {
+       "s": "",
+       "n": "Hustache - Godphazer"
+      },
+      {
+       "s": "",
+       "n": "Hustache - Dreamin With You"
+      }
+     ]
     },
     {
      "a": "Rodrigue Darbon",
@@ -179488,14 +182502,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Future Pop",
        "u": "https://sounds.redeyerecords.co.uk/193890.mp3"
+      },
+      {
+       "s": "",
+       "n": "Rainbow Ice",
+       "u": "https://sounds.redeyerecords.co.uk/193890b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Sweet Dreams",
+       "u": "https://sounds.redeyerecords.co.uk/193890c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Crystal Clear",
+       "u": "https://sounds.redeyerecords.co.uk/193890d.mp3"
       }
      ],
      "st": "pre",
      "g": "House",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Future Pop"
+      },
+      {
+       "s": "",
+       "n": "Rainbow Ice"
+      },
+      {
+       "s": "",
+       "n": "Sweet Dreams"
+      },
+      {
+       "s": "",
+       "n": "Crystal Clear"
+      }
+     ]
     },
     {
      "a": "The CJP Band",
@@ -179509,14 +182556,29 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Pushing Up - The Cjp Band",
        "u": "https://sounds.redeyerecords.co.uk/193912.mp3"
+      },
+      {
+       "s": "",
+       "n": "We Must Believe (Psychemagick 'disco's Theme' Remix) - The Cjp Band",
+       "u": "https://sounds.redeyerecords.co.uk/193912b.mp3"
       }
      ],
      "st": "pre",
      "g": "Disco",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Pushing Up - The Cjp Band"
+      },
+      {
+       "s": "",
+       "n": "We Must Believe (Psychemagick 'disco's Theme' Remix) - The Cjp Band"
+      }
+     ]
     },
     {
      "a": "A.b.u.303",
@@ -179529,15 +182591,57 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/156430-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A1",
+       "n": "Habibi",
        "u": "https://sounds.redeyerecords.co.uk/156430.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Cinema Asia",
+       "u": "https://sounds.redeyerecords.co.uk/156430b.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Space Trybez",
+       "u": "https://sounds.redeyerecords.co.uk/156430c.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Sayokan",
+       "u": "https://sounds.redeyerecords.co.uk/156430d.mp3"
+      },
+      {
+       "s": "B3",
+       "n": "Anatolism",
+       "u": "https://sounds.redeyerecords.co.uk/156430e.mp3"
       }
      ],
      "st": "pre",
      "g": "Techno",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Habibi"
+      },
+      {
+       "s": "A2",
+       "n": "Cinema Asia"
+      },
+      {
+       "s": "B1",
+       "n": "Space Trybez"
+      },
+      {
+       "s": "B2",
+       "n": "Sayokan"
+      },
+      {
+       "s": "B3",
+       "n": "Anatolism"
+      }
+     ]
     },
     {
      "a": "Alan Fitzpatrick / Reset Robot / HYBRD",
@@ -179551,14 +182655,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "This Is Hybrd",
        "u": "https://sounds.redeyerecords.co.uk/193897.mp3"
+      },
+      {
+       "s": "",
+       "n": "Nightwaves",
+       "u": "https://sounds.redeyerecords.co.uk/193897b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Perception Drift",
+       "u": "https://sounds.redeyerecords.co.uk/193897c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Sassy Acid",
+       "u": "https://sounds.redeyerecords.co.uk/193897d.mp3"
       }
      ],
      "st": "pre",
      "g": "Techno",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "This Is Hybrd"
+      },
+      {
+       "s": "",
+       "n": "Nightwaves"
+      },
+      {
+       "s": "",
+       "n": "Perception Drift"
+      },
+      {
+       "s": "",
+       "n": "Sassy Acid"
+      }
+     ]
     },
     {
      "a": "Claudio Mate",
@@ -179572,14 +182709,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "? - Ocean Blue Path",
        "u": "https://sounds.redeyerecords.co.uk/193903.mp3"
+      },
+      {
+       "s": "",
+       "n": "? - Ii.i Version",
+       "u": "https://sounds.redeyerecords.co.uk/193903b.mp3"
+      },
+      {
+       "s": "",
+       "n": "? - I.i Version",
+       "u": "https://sounds.redeyerecords.co.uk/193903c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Atarashi Hi (A New Day)",
+       "u": "https://sounds.redeyerecords.co.uk/193903d.mp3"
       }
      ],
      "st": "pre",
      "g": "Techno",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "? - Ocean Blue Path"
+      },
+      {
+       "s": "",
+       "n": "? - Ii.i Version"
+      },
+      {
+       "s": "",
+       "n": "? - I.i Version"
+      },
+      {
+       "s": "",
+       "n": "Atarashi Hi (A New Day)"
+      }
+     ]
     },
     {
      "a": "Deadmau5",
@@ -179592,15 +182762,101 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/193896-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/193896.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/193896b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/193896c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/193896d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/193896e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/193896f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/193896g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/193896h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/193896i.mp3"
       }
      ],
      "st": "pre",
      "g": "Techno",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Faxing Berlin"
+      },
+      {
+       "s": "",
+       "n": "I Like Your Music"
+      },
+      {
+       "s": "",
+       "n": "Cocktail Queen"
+      },
+      {
+       "s": "",
+       "n": "Attention Whore"
+      },
+      {
+       "s": "",
+       "n": "Sex Slave"
+      },
+      {
+       "s": "",
+       "n": "All U Ever Want"
+      },
+      {
+       "s": "",
+       "n": "This Is The Hook"
+      },
+      {
+       "s": "",
+       "n": "Afterhours"
+      },
+      {
+       "s": "",
+       "n": "Dr Funkenstein"
+      },
+      {
+       "s": "",
+       "n": "Hey Baby"
+      },
+      {
+       "s": "",
+       "n": "Faxing Berlin (Scored)"
+      }
+     ]
     },
     {
      "a": "DHÆÜR",
@@ -179614,14 +182870,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Binary Code (Original Mix)",
        "u": "https://sounds.redeyerecords.co.uk/193911.mp3"
+      },
+      {
+       "s": "",
+       "n": "Cyberswing (Original Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/193911b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Stepmoon (Original Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/193911c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Stepmoon (Rene Wise Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/193911d.mp3"
       }
      ],
      "st": "pre",
      "g": "Techno",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Binary Code (Original Mix)"
+      },
+      {
+       "s": "",
+       "n": "Cyberswing (Original Mix)"
+      },
+      {
+       "s": "",
+       "n": "Stepmoon (Original Mix)"
+      },
+      {
+       "s": "",
+       "n": "Stepmoon (Rene Wise Remix)"
+      }
+     ]
     },
     {
      "a": "Donato Dozzy & Nuel",
@@ -179635,14 +182924,83 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Aqua 1",
        "u": "https://sounds.redeyerecords.co.uk/193902.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 2",
+       "u": "https://sounds.redeyerecords.co.uk/193902b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 3",
+       "u": "https://sounds.redeyerecords.co.uk/193902c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 4",
+       "u": "https://sounds.redeyerecords.co.uk/193902d.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 5",
+       "u": "https://sounds.redeyerecords.co.uk/193902e.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 6",
+       "u": "https://sounds.redeyerecords.co.uk/193902f.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 7",
+       "u": "https://sounds.redeyerecords.co.uk/193902g.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 8",
+       "u": "https://sounds.redeyerecords.co.uk/193902h.mp3"
       }
      ],
      "st": "pre",
      "g": "Ambient / Techno",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Aqua 1"
+      },
+      {
+       "s": "",
+       "n": "Aqua 2"
+      },
+      {
+       "s": "",
+       "n": "Aqua 3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 4"
+      },
+      {
+       "s": "",
+       "n": "Aqua 5"
+      },
+      {
+       "s": "",
+       "n": "Aqua 6"
+      },
+      {
+       "s": "",
+       "n": "Aqua 7"
+      },
+      {
+       "s": "",
+       "n": "Aqua 8"
+      }
+     ]
     },
     {
      "a": "Donato Dozzy & Nuel",
@@ -179656,15 +183014,84 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Aqua 1",
        "u": "https://sounds.redeyerecords.co.uk/193901.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 2",
+       "u": "https://sounds.redeyerecords.co.uk/193901b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 3",
+       "u": "https://sounds.redeyerecords.co.uk/193901c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 4",
+       "u": "https://sounds.redeyerecords.co.uk/193901d.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 5",
+       "u": "https://sounds.redeyerecords.co.uk/193901e.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 6",
+       "u": "https://sounds.redeyerecords.co.uk/193901f.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 7",
+       "u": "https://sounds.redeyerecords.co.uk/193901g.mp3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 8",
+       "u": "https://sounds.redeyerecords.co.uk/193901h.mp3"
       }
      ],
      "st": "pre",
      "g": "Ambient / Techno",
      "m": "2026-11",
      "first_seen": "2026-11-28",
-     "gk": "donatodozzynuel|theaquaplanosessionsblackvinylgatefoldsleeve"
+     "gk": "donatodozzynuel|theaquaplanosessionsblackvinylgatefoldsleeve",
+     "tl": [
+      {
+       "s": "",
+       "n": "Aqua 1"
+      },
+      {
+       "s": "",
+       "n": "Aqua 2"
+      },
+      {
+       "s": "",
+       "n": "Aqua 3"
+      },
+      {
+       "s": "",
+       "n": "Aqua 4"
+      },
+      {
+       "s": "",
+       "n": "Aqua 5"
+      },
+      {
+       "s": "",
+       "n": "Aqua 6"
+      },
+      {
+       "s": "",
+       "n": "Aqua 7"
+      },
+      {
+       "s": "",
+       "n": "Aqua 8"
+      }
+     ]
     },
     {
      "a": "Feudo",
@@ -179678,14 +183105,47 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Euphoria",
        "u": "https://sounds.redeyerecords.co.uk/193895.mp3"
+      },
+      {
+       "s": "",
+       "n": "Quaerere",
+       "u": "https://sounds.redeyerecords.co.uk/193895b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Fluere",
+       "u": "https://sounds.redeyerecords.co.uk/193895c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Deerrare",
+       "u": "https://sounds.redeyerecords.co.uk/193895d.mp3"
       }
      ],
      "st": "pre",
      "g": "Techno",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Euphoria"
+      },
+      {
+       "s": "",
+       "n": "Quaerere"
+      },
+      {
+       "s": "",
+       "n": "Fluere"
+      },
+      {
+       "s": "",
+       "n": "Deerrare"
+      }
+     ]
     },
     {
      "a": "Marsh",
@@ -179699,14 +183159,38 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Joris Voorn Remix",
        "u": "https://sounds.redeyerecords.co.uk/193898.mp3"
+      },
+      {
+       "s": "",
+       "n": "Polymod Remix",
+       "u": "https://sounds.redeyerecords.co.uk/193898b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Original Mix",
+       "u": "https://sounds.redeyerecords.co.uk/193898c.mp3"
       }
      ],
      "st": "pre",
      "g": "Techno",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Joris Voorn Remix"
+      },
+      {
+       "s": "",
+       "n": "Polymod Remix"
+      },
+      {
+       "s": "",
+       "n": "Original Mix"
+      }
+     ]
     },
     {
      "a": "OXIA",
@@ -179732,7 +183216,17 @@
      "st": "pre",
      "g": "Techno · Repress",
      "m": "2026-11",
-     "first_seen": "2026-11-28"
+     "first_seen": "2026-11-28",
+     "tl": [
+      {
+       "s": "",
+       "n": "Domino (20 Year Remaster)"
+      },
+      {
+       "s": "",
+       "n": "Domino (Space 92 Extended Remix)"
+      }
+     ]
     }
    ],
    "country": "UK"
@@ -199492,14 +202986,9 @@
      "cover": "https://s3.amazonaws.com/media.kompakt.fm/01/assets/releases/fitted/6a708b4720a62-6a708ec985d9f-fitted.jpg?v=2",
      "tr": [
       {
-       "s": "1",
        "n": "Black Swords",
-       "u": "https://clone.nl/platen/mp3/84260/1%20Black%20Swords.mp3"
-      },
-      {
-       "s": "2",
-       "n": "Timeless Time",
-       "u": "https://clone.nl/platen/mp3/84260/2%20Timeless%20Time.mp3"
+       "s": "",
+       "u": ""
       }
      ],
      "st": "in"
@@ -204710,9 +208199,19 @@
      "cover": "https://s3.amazonaws.com/media.kompakt.fm/01/assets/releases/fitted/6a3006f6e220a-6a32c4c6bdd76-fitted.jpg?v=2",
      "tr": [
       {
-       "s": "",
+       "s": "A",
        "n": "Schöneberg (Marmion Remix)",
-       "u": "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3temp/6a300726101db-6a32c4e0cffb5-mp3-temp.mp3"
+       "u": "https://sounds.redeyerecords.co.uk/190563.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Schöneberg",
+       "u": "https://sounds.redeyerecords.co.uk/190563b.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Schöneberg (DJ T. From Mitte To Schöneberg Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/190563c.mp3"
       }
      ],
      "st": "in",
@@ -205712,8 +209211,8 @@
      "cover": "https://s3.amazonaws.com/media.kompakt.fm/01/assets/releases/fitted/6a9ec77753476-6a9ec8e103476-fitted.png?v=2",
      "tr": [
       {
-       "n": "Akufriend",
        "s": "",
+       "n": "Akufriend",
        "u": ""
       }
      ],

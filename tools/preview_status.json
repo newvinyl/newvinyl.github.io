@@ -1,10 +1,10 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "total": {
-  "records": 6200,
-  "tracks": 5968,
-  "clip": 41,
-  "none": 191
+  "records": 7296,
+  "tracks": 7044,
+  "clip": 29,
+  "none": 223
  },
  "shops": {
   "Hardwax": {
@@ -20,14 +20,14 @@
    "none": 2
   },
   "Decks.de": {
-   "records": 32,
-   "tracks": 25,
-   "clip": 1,
+   "records": 33,
+   "tracks": 27,
+   "clip": 0,
    "none": 6
   },
   "Clone": {
-   "records": 546,
-   "tracks": 544,
+   "records": 558,
+   "tracks": 556,
    "clip": 0,
    "none": 2
   },
@@ -38,40 +38,40 @@
    "none": 30
   },
   "Redeye Records": {
-   "records": 1392,
-   "tracks": 1339,
-   "clip": 23,
-   "none": 30
+   "records": 1914,
+   "tracks": 1858,
+   "clip": 12,
+   "none": 44
   },
   "Yoyaku": {
-   "records": 434,
-   "tracks": 431,
+   "records": 460,
+   "tracks": 457,
    "clip": 0,
    "none": 3
   },
   "Kompakt": {
-   "records": 180,
-   "tracks": 172,
+   "records": 182,
+   "tracks": 174,
    "clip": 0,
    "none": 8
   },
   "Juno Records": {
-   "records": 1112,
-   "tracks": 1102,
+   "records": 1248,
+   "tracks": 1231,
    "clip": 0,
-   "none": 10
+   "none": 17
   },
   "Deejay.de": {
-   "records": 499,
-   "tracks": 427,
+   "records": 502,
+   "tracks": 431,
    "clip": 10,
-   "none": 62
+   "none": 61
   },
   "Vinyl Underground": {
-   "records": 348,
-   "tracks": 343,
+   "records": 561,
+   "tracks": 550,
    "clip": 0,
-   "none": 5
+   "none": 11
   },
   "Sound Metaphors": {
    "records": 18,
@@ -86,8 +86,8 @@
    "none": 5
   },
   "Syncrophone": {
-   "records": 132,
-   "tracks": 132,
+   "records": 133,
+   "tracks": 133,
    "clip": 0,
    "none": 0
   },
@@ -98,16 +98,16 @@
    "none": 0
   },
   "Bordello A Parigi": {
-   "records": 149,
-   "tracks": 148,
+   "records": 157,
+   "tracks": 156,
    "clip": 0,
    "none": 1
   },
   "Diggers.fr": {
-   "records": 134,
-   "tracks": 134,
+   "records": 241,
+   "tracks": 236,
    "clip": 0,
-   "none": 0
+   "none": 5
   },
   "Carpet & Snares": {
    "records": 23,
@@ -128,10 +128,10 @@
    "none": 9
   },
   "SoundGround": {
-   "records": 128,
-   "tracks": 122,
+   "records": 135,
+   "tracks": 128,
    "clip": 0,
-   "none": 6
+   "none": 7
   },
   "Divert Records": {
    "records": 5,
@@ -140,42 +140,44 @@
    "none": 1
   },
   "Ultrasuoni": {
-   "records": 81,
-   "tracks": 81,
+   "records": 89,
+   "tracks": 89,
    "clip": 0,
    "none": 0
   },
   "Rubadub": {
-   "records": 99,
-   "tracks": 95,
+   "records": 149,
+   "tracks": 145,
    "clip": 0,
    "none": 4
   }
  },
- "pages_checked": 175,
- "new_from_shop_pages": 85,
- "copied_from_other_shop": 25,
- "broken_clips_removed": 34,
- "clips_verified": 22168,
- "not_reachable": {},
+ "pages_checked": 235,
+ "new_from_shop_pages": 67,
+ "copied_from_other_shop": 5,
+ "broken_clips_removed": 39,
+ "clips_verified": 25732,
+ "not_reachable": {
+  "Phonica: http307": 19
+ },
  "clip_hosts": {
   "DL.dropbox.com": {
-   "clips": 30,
+   "clips": 48,
    "failed": 0,
    "sample": []
   },
   "bordelloaparigi.com": {
-   "clips": 708,
+   "clips": 747,
    "failed": 0,
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 1710,
+   "clips": 2344,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1748,
+   "clips": 1772,
    "failed": 1,
    "sample": [
     "https://clone.nl/platen/mp3/84004/06%20Graves%20Qui%3Fmicos%20%28Breaks%29.mp3"
@@ -187,22 +189,22 @@
    "sample": []
   },
   "diggers.fr": {
-   "clips": 646,
+   "clips": 1165,
    "failed": 0,
    "sample": []
   },
   "dl.dropbox.com": {
-   "clips": 383,
+   "clips": 585,
    "failed": 0,
    "sample": []
   },
   "imvbzrbcpbpwuwjizeyo.supabase.co": {
-   "clips": 434,
+   "clips": 417,
    "failed": 0,
    "sample": []
   },
   "media.hardwax.com": {
-   "clips": 1691,
+   "clips": 1695,
    "failed": 0,
    "sample": []
   },
@@ -216,12 +218,12 @@
    ]
   },
   "play.syncrophone.fr": {
-   "clips": 577,
+   "clips": 585,
    "failed": 0,
    "sample": []
   },
   "s3.amazonaws.com": {
-   "clips": 56,
+   "clips": 53,
    "failed": 6,
    "sample": [
     "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3short/eg03-stardiving_mit_joerg_burger-01-10_minutes_of_stardiving_91.mp3",
@@ -230,7 +232,7 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 3424,
+   "clips": 5101,
    "failed": 2,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3",
@@ -257,8 +259,8 @@
    "sample": []
   },
   "www.juno.co.uk": {
-   "clips": 6907,
-   "failed": 6907,
+   "clips": 7288,
+   "failed": 7288,
    "sample": [
     "https://www.juno.co.uk/MP3/SF1009968-01-01-01.mp3",
     "https://www.juno.co.uk/MP3/SF1009968-01-01-02.mp3",
@@ -271,12 +273,12 @@
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 339,
+   "clips": 369,
    "failed": 0,
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 1512,
+   "clips": 1560,
    "failed": 2,
    "sample": [
     "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/YTCWVYL08_3.mp3",
