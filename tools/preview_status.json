@@ -1,165 +1,139 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "total": {
-  "records": 7322,
-  "tracks": 7071,
-  "clip": 29,
-  "none": 222
+  "records": 3235,
+  "tracks": 3135,
+  "clip": 12,
+  "none": 88
  },
  "shops": {
   "Hardwax": {
-   "records": 346,
-   "tracks": 346,
+   "records": 181,
+   "tracks": 181,
    "clip": 0,
    "none": 0
   },
   "Rush Hour": {
-   "records": 73,
-   "tracks": 71,
+   "records": 14,
+   "tracks": 14,
    "clip": 0,
-   "none": 2
+   "none": 0
   },
   "Decks.de": {
-   "records": 33,
-   "tracks": 27,
-   "clip": 0,
-   "none": 6
-  },
-  "Clone": {
-   "records": 558,
-   "tracks": 556,
-   "clip": 0,
-   "none": 2
-  },
-  "Phonica": {
-   "records": 173,
-   "tracks": 137,
-   "clip": 6,
-   "none": 30
-  },
-  "Redeye Records": {
-   "records": 1915,
-   "tracks": 1859,
-   "clip": 12,
-   "none": 44
-  },
-  "Yoyaku": {
-   "records": 461,
-   "tracks": 458,
+   "records": 14,
+   "tracks": 11,
    "clip": 0,
    "none": 3
   },
-  "Kompakt": {
-   "records": 188,
-   "tracks": 180,
+  "Clone": {
+   "records": 332,
+   "tracks": 332,
    "clip": 0,
-   "none": 8
+   "none": 0
+  },
+  "Redeye Records": {
+   "records": 825,
+   "tracks": 800,
+   "clip": 5,
+   "none": 20
+  },
+  "Yoyaku": {
+   "records": 154,
+   "tracks": 152,
+   "clip": 0,
+   "none": 2
+  },
+  "Kompakt": {
+   "records": 76,
+   "tracks": 74,
+   "clip": 0,
+   "none": 2
   },
   "Juno Records": {
-   "records": 1248,
-   "tracks": 1231,
+   "records": 456,
+   "tracks": 447,
    "clip": 0,
-   "none": 17
+   "none": 9
   },
   "Deejay.de": {
-   "records": 502,
-   "tracks": 432,
-   "clip": 10,
-   "none": 60
+   "records": 188,
+   "tracks": 153,
+   "clip": 7,
+   "none": 28
   },
   "Vinyl Underground": {
-   "records": 562,
-   "tracks": 551,
+   "records": 327,
+   "tracks": 321,
    "clip": 0,
-   "none": 11
-  },
-  "Sound Metaphors": {
-   "records": 18,
-   "tracks": 17,
-   "clip": 0,
-   "none": 1
-  },
-  "Discos Paradiso": {
-   "records": 35,
-   "tracks": 29,
-   "clip": 1,
-   "none": 5
+   "none": 6
   },
   "Syncrophone": {
-   "records": 133,
-   "tracks": 133,
+   "records": 77,
+   "tracks": 77,
    "clip": 0,
    "none": 0
   },
   "Betino's": {
-   "records": 44,
-   "tracks": 44,
+   "records": 19,
+   "tracks": 19,
    "clip": 0,
    "none": 0
   },
   "Bordello A Parigi": {
-   "records": 172,
-   "tracks": 171,
+   "records": 92,
+   "tracks": 90,
    "clip": 0,
-   "none": 1
+   "none": 2
   },
   "Diggers.fr": {
-   "records": 241,
-   "tracks": 236,
+   "records": 151,
+   "tracks": 146,
    "clip": 0,
    "none": 5
   },
-  "Carpet & Snares": {
-   "records": 23,
-   "tracks": 17,
-   "clip": 0,
-   "none": 6
-  },
   "KMA60": {
-   "records": 37,
-   "tracks": 37,
+   "records": 1,
+   "tracks": 1,
    "clip": 0,
    "none": 0
   },
   "Side One": {
-   "records": 182,
-   "tracks": 173,
-   "clip": 0,
-   "none": 9
-  },
-  "SoundGround": {
-   "records": 135,
-   "tracks": 128,
+   "records": 134,
+   "tracks": 127,
    "clip": 0,
    "none": 7
   },
-  "Divert Records": {
-   "records": 5,
-   "tracks": 4,
+  "SoundGround": {
+   "records": 11,
+   "tracks": 10,
    "clip": 0,
    "none": 1
   },
+  "Divert Records": {
+   "records": 2,
+   "tracks": 2,
+   "clip": 0,
+   "none": 0
+  },
   "Ultrasuoni": {
-   "records": 89,
-   "tracks": 89,
+   "records": 46,
+   "tracks": 46,
    "clip": 0,
    "none": 0
   },
   "Rubadub": {
-   "records": 149,
-   "tracks": 145,
+   "records": 135,
+   "tracks": 132,
    "clip": 0,
-   "none": 4
+   "none": 3
   }
  },
- "pages_checked": 156,
- "new_from_shop_pages": 5,
- "copied_from_other_shop": 5,
- "broken_clips_removed": 53,
- "clips_verified": 25824,
- "not_reachable": {
-  "Phonica: http307": 18
- },
+ "pages_checked": 76,
+ "new_from_shop_pages": 3,
+ "copied_from_other_shop": 0,
+ "broken_clips_removed": 2,
+ "clips_verified": 12683,
+ "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
    "clips": 48,
@@ -167,131 +141,115 @@
    "sample": []
   },
   "bordelloaparigi.com": {
-   "clips": 828,
+   "clips": 476,
    "failed": 0,
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 2346,
+   "clips": 1486,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1768,
-   "failed": 1,
-   "sample": [
-    "https://clone.nl/platen/mp3/84004/06%20Graves%20Qui%3Fmicos%20%28Breaks%29.mp3"
-   ]
+   "clips": 1042,
+   "failed": 0,
+   "sample": []
   },
   "creators-audio-snippets-production.fra1.cdn.digitaloceanspaces.com": {
-   "clips": 325,
+   "clips": 12,
    "failed": 0,
    "sample": []
   },
   "diggers.fr": {
-   "clips": 1165,
+   "clips": 769,
    "failed": 0,
    "sample": []
   },
   "dl.dropbox.com": {
-   "clips": 585,
+   "clips": 529,
    "failed": 0,
    "sample": []
   },
   "imvbzrbcpbpwuwjizeyo.supabase.co": {
-   "clips": 417,
+   "clips": 83,
    "failed": 0,
    "sample": []
   },
   "media.hardwax.com": {
-   "clips": 1702,
+   "clips": 1008,
    "failed": 0,
    "sample": []
   },
   "objectstore.true.nl": {
-   "clips": 481,
-   "failed": 6,
-   "sample": [
-    "https://objectstore.true.nl/rushhourrecords:files/tracks/s/sps26127_mtms2/01-luca_formentini-what_if.mp3",
-    "https://objectstore.true.nl/rushhourrecords:files/tracks/s/sps26127_mtms2/02-luca_formentini-have_bridges_find_rivers.mp3",
-    "https://objectstore.true.nl/rushhourrecords:files/tracks/s/sps26127_mtms2/03-luca_formentini-traced.mp3"
-   ]
+   "clips": 215,
+   "failed": 0,
+   "sample": []
   },
   "play.syncrophone.fr": {
-   "clips": 585,
+   "clips": 374,
    "failed": 0,
    "sample": []
   },
   "s3.amazonaws.com": {
-   "clips": 56,
-   "failed": 6,
+   "clips": 15,
+   "failed": 1,
    "sample": [
-    "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3short/eg03-stardiving_mit_joerg_burger-01-10_minutes_of_stardiving_91.mp3",
-    "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3short/mop031-blue_hour_fantasy-01-blue_hour_fantasy.mp3",
-    "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3short/soundtrek003-soundtrek_3-01-glockenspiel_in_gebaeude_2.mp3"
+    "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3short/mop031-blue_hour_fantasy-01-blue_hour_fantasy.mp3"
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 5108,
-   "failed": 2,
+   "clips": 2558,
+   "failed": 1,
    "sample": [
-    "https://sounds.redeyerecords.co.uk/190747.mp3",
-    "https://sounds.redeyerecords.co.uk/193166.mp3"
+    "https://sounds.redeyerecords.co.uk/190747.mp3"
    ]
   },
-  "srv8.beanet-hosting.eu": {
-   "clips": 39,
-   "failed": 0,
-   "sample": []
-  },
   "www.betinos.com": {
-   "clips": 86,
-   "failed": 59,
+   "clips": 28,
+   "failed": 26,
    "sample": [
-    "https://www.betinos.com/sites/default/files/1Blob 1Blob 1.mp3",
     "https://www.betinos.com/sites/default/files/1_1_C.A.R. - Sunshine.mp3",
-    "https://www.betinos.com/sites/default/files/1_2_C.A.R. - Step Outside.mp3"
+    "https://www.betinos.com/sites/default/files/1_2_C.A.R. - Step Outside.mp3",
+    "https://www.betinos.com/sites/default/files/1_3_C.A.R. - All My Love.mp3"
    ]
   },
   "www.divertrecords.sk": {
-   "clips": 11,
+   "clips": 6,
    "failed": 0,
    "sample": []
   },
   "www.juno.co.uk": {
-   "clips": 7274,
-   "failed": 0,
-   "sample": []
+   "clips": 2613,
+   "failed": 2613,
+   "sample": [
+    "https://www.juno.co.uk/MP3/SF1009968-01-01-01.mp3",
+    "https://www.juno.co.uk/MP3/SF1009968-01-01-02.mp3",
+    "https://www.juno.co.uk/MP3/SF1009968-01-02-01.mp3"
+   ]
   },
   "www.sideone.pl": {
-   "clips": 1024,
+   "clips": 768,
    "failed": 0,
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 369,
+   "clips": 216,
    "failed": 0,
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 1560,
-   "failed": 2,
-   "sample": [
-    "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/YTCWVYL08_3.mp3",
-    "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/YTCWVYL08_4.mp3"
-   ]
+   "clips": 422,
+   "failed": 0,
+   "sample": []
   },
   "yydistribution.ams3.digitaloceanspaces.com": {
-   "clips": 47,
-   "failed": 17,
-   "sample": [
-    "https://yydistribution.ams3.digitaloceanspaces.com/yyplayer/mp3/SPEC08_1.mp3",
-    "https://yydistribution.ams3.digitaloceanspaces.com/yyplayer/mp3/SPEC08_10.mp3",
-    "https://yydistribution.ams3.digitaloceanspaces.com/yyplayer/mp3/SPEC08_11.mp3"
-   ]
+   "clips": 15,
+   "failed": 0,
+   "sample": []
   }
  },
  "unverifiable_hosts": [
-  "www.betinos.com"
+  "www.betinos.com",
+  "www.juno.co.uk"
  ]
 }
