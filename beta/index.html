@@ -534,7 +534,10 @@ function build(data){
   }
   ALL.sort((a,b)=>b.first.localeCompare(a.first));
   const days=[...new Set(ALL.map(r=>r.first))].sort().reverse(),today=days[0];
-  const week=ALL.filter(r=>days.slice(0,7).includes(r.first));
+  // This week = Kalenderwoche Mo bis heute (Zürcher Kalender), wie Classic
+  const tz=new Date(new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Zurich"})+"T12:00:00");tz.setDate(tz.getDate()-((tz.getDay()+6)%7));
+  const mon=tz.toISOString().slice(0,10);
+  const week=ALL.filter(r=>r.first>=mon);
   CRATES.push({id:"today",name:"Fresh today",recs:ALL.filter(r=>r.first===today)});
   CRATES.push({id:"week",name:"This week",recs:week});
   // Kalendermonate, ausgehend vom neusten Datum in den Daten
