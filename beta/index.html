@@ -367,6 +367,14 @@ main{flex:1;overflow-x:clip;display:grid;grid-template-columns:1fr minmax(320px,
   .rec img{transition:filter .35s}
   .stage:has(.gh.on) .rec.k0 img{filter:brightness(.42) saturate(.45)}
 }
+/* Handy (User 30.11.): freier Platz unten geht an die Trackliste (je nach Höhe 1 bis 8 Tracks sichtbar),
+   Abstand zwischen Fortschrittsbalken und nächstem Track. */
+@media (max-width:860px){
+  main{--cv:min(calc(100cqw / 1.34),calc((100cqh - 190px) / 1.2),440px)}
+  .tl{height:clamp(42px,calc((100cqh - var(--cv) * 1.2 - 160px) * .8),260px)!important;max-height:none!important;
+    -webkit-mask-image:linear-gradient(#000 calc(100% - 26px),transparent 100%)!important;mask-image:linear-gradient(#000 calc(100% - 26px),transparent 100%)!important}
+  .tl li.on{margin-bottom:10px}
+}
 </style>
 </head>
 <body>
