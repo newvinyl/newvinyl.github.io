@@ -24,8 +24,8 @@ this repo (GitHub Actions "Today's Digs" and "Preview check"); always pull/rebas
 
 ## 1. Data sources to start from
 
-Read the artifact with the Artifact tool (action "read", url above) so the publish is allowed and you
-get the saved page file. Then read its data file: Artifact action "read" with the same url and path
+Read the artifact with the Artifact tool (action "read", url above) so the publish is allowed (its page
+is replaced in step 9 by the current index.html; do not reuse the saved page). Then read its data file: Artifact action "read" with the same url and path
 "releases.json". Load it as JSON. Also load <dir>/releases.json from the repo. Merge both (union by
 shop + url) so no item is lost; for shop-level fields (where, country, cur, blocked, note) the repo
 version wins. Use the newer "fx".
@@ -237,10 +237,15 @@ Do not wait for the render. Mention in the final message whether the Action was 
 
 ## 9. Republish the preview artifact
 
-Artifact publish with url https://claude.ai/artifact/MYi1YSiJFww9TC4v8payVT, file_path = the saved
-page file from step 1 (unchanged), and files = {"releases.json": "<path to your updated
-releases.json>"}. Do not pass capabilities. If the publish reports a conflict, re-read and merge,
-then publish again.
+The artifact shows the CURRENT start page of the website (user decision 30.11.26), never an old saved copy.
+After step 8 (and after the last pull), build the page file from the repo's index.html:
+`sed -e 's#fetch("/releases.json"#fetch("releases.json"#' -e 's#fetch("/genre_rank.json"#fetch("genre_rank.json"#' <dir>/index.html`
+and delete the one long line that holds `<details class="seo">` (crawler-only list, its /r/ links do not
+work in the artifact). Save the result in the scratchpad as preview/index.html and read it completely before
+publishing. Artifact publish with url https://claude.ai/artifact/MYi1YSiJFww9TC4v8payVT, file_path =
+that preview/index.html, files = {"releases.json": "<dir>/releases.json", "genre_rank.json":
+"<dir>/genre_rank.json"}. Do not pass favicon/icon files or capabilities. If the publish reports a
+conflict, re-read and merge, then publish again.
 
 ## 10. Final message (German)
 
