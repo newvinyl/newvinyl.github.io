@@ -1,5 +1,62 @@
 [
  {
+  "date": "2026-12-01",
+  "keys": [
+   "ruiz osc1|crowd013: western ballroom",
+   "massive attack|protection",
+   "moodymann|black mahogani"
+  ],
+  "titles": [
+   "RUIZ OSC1 – CROWD013: Western Ballroom",
+   "Massive Attack – Protection",
+   "Moodymann – Black Mahogani"
+  ],
+  "shops": [
+   "Clone",
+   "Side One",
+   "Ultrasuoni"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261201.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 9,
+  "reels": [
+   {
+    "key": "boards of canada|music has the right to children",
+    "title": "Boards Of Canada – Music Has The Right To Children",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261201-1.mp4",
+    "look": "poster916 119 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261201-1.jpg"
+   },
+   {
+    "key": "polygon window|surfing on sinewaves",
+    "title": "Polygon Window – Surfing On Sinewaves",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261201-2.mp4",
+    "look": "poster916 133 bpm · colours only",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261201-2.jpg"
+   },
+   {
+    "key": "sa pa / picture|happy christmas from short span",
+    "title": "Sa Pa / Picture – Happy Christmas From Short Span",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261201-3.mp4",
+    "look": "poster916 120 bpm · colours only",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261201-3.jpg"
+   }
+  ],
+  "reel": {
+   "key": "boards of canada|music has the right to children",
+   "title": "Boards Of Canada – Music Has The Right To Children",
+   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261201-1.mp4",
+   "look": "poster916 119 bpm",
+   "v": 23,
+   "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261201-1.jpg"
+  }
+ },
+ {
   "date": "2026-11-30",
   "keys": [
    "wax|11110",
