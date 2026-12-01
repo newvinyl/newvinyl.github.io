@@ -37,8 +37,8 @@ selbst durch eine frische Platte desselben Genres aus einem anderen Shop ersetze
 rendern und erst dann die Vorschau schicken; den Ersatz in der Vorschau nennen.
 
 **Bilder ohne URL (Nutzer, 01.12.26):** In keinem Bild und Video steht mehr «monthlyvinyl.net» (Instagram mag keine Werbung).
-Digs: oben links TODAY'S DIGS, rechts das Datum; «Available at <Shop>» gleich gross wie das Datum. Karussell: nur der Shop unten.
-Wochenrückblick: Shop statt URL. Stories: Datum oben rechts. Typo wie die Website: Artist Archivo Black versal, Titel Libre
+Digs: oben links TODAY'S DIGS, rechts das Datum; «Available at <Shop>» gleich gross wie das Datum. Karussell: unten «Available at <Shop>».
+Wochenrückblick: «Available at <Shop>» statt URL. Stories: Datum oben rechts, unten «Available at <Shop>». Immer «Available at», nie «Sold by» (Nutzer, 01.12.26). Typo wie die Website: Artist Archivo Black versal, Titel Libre
 Baskerville kursiv, Kleintexte Hanken Grotesk.
 **Karussell-Regel (Nutzer, 01.12.26):** nie weisser Hintergrund, Schrift immer gelb (`yellow_ground()` in genre_carousel.py).
 

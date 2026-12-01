@@ -98,7 +98,7 @@ def base_frame(day, artist, title, shop=""):
     for ln in wrap(title, ft, CW, 2):
         d.text((X0, y + 4), ln, font=ft, fill=INK, anchor="ls"); y += int(ft.size * 1.15)
     if shop:                                                  # Shop statt URL (Nutzer, 01.12.26)
-        d.text((X0 + CW, 1650), shop, font=F(30, "strong"), fill=INK, anchor="rs")
+        d.text((X0 + CW, 1650), "Available at " + shop, font=F(30, "strong"), fill=INK, anchor="rs")
     return img
 
 COV_Y = 470

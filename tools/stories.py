@@ -79,7 +79,7 @@ def records(day, work):
         it = (by.get(k) or [{}])[0]
         shop = next((x["shop"] for x in by.get(k, []) if x["shop"].startswith(e["shops"][i].split()[0])), it.get("shop", ""))
         a, ti = t.split(" – ", 1)
-        recs.append(dict(kick="TODAY'S DIGS", a=a, t=ti, cover=cov, src=vid, ss=i * seg + .9, dur=min(10, seg - 1),
+        recs.append(dict(kick="TODAY'S DIGS", a=a, t=ti, cover=cov, shop=shop, src=vid, ss=i * seg + .9, dur=min(10, seg - 1),
                          tags=handles(a, it.get("l", ""), shop)))
     try:
         c = json.load(open(get(REL + "carousel/carousel.json", os.path.join(work, "carousel.json"))))
@@ -90,7 +90,7 @@ def records(day, work):
             mp4 = get(REL + "carousel/" + s["video"], os.path.join(work, s["video"]))
             jpg = get(REL + "carousel/" + s["video"].replace(".mp4", ".jpg"), os.path.join(work, s["video"].replace(".mp4", ".jpg")))
             cov = Image.open(jpg).convert("RGB").crop((100, 60, 980, 940))      # cover position in genre_carousel slides
-            recs.append(dict(kick="FRESH TODAY", a=s["a"], t=s["t"], cover=cov, src=mp4, ss=0, dur=15,
+            recs.append(dict(kick="FRESH TODAY", a=s["a"], t=s["t"], cover=cov, shop=s["shop"], src=mp4, ss=0, dur=15,
                              tags=handles(s["a"], s.get("l", ""), s["shop"])))
     return recs
 
@@ -114,6 +114,8 @@ def render(recs, day, out):
         else:
             d.text((X0, yb), a, font=fa, fill=Y, anchor="ls")
         d.text((X0, yb + 68), r["t"], font=fit(r["t"], S, 50, FR), fill=Y, anchor="ls")
+        if r.get("shop"):                                       # «Available at» statt URL (Nutzer, 01.12.26)
+            d.text((X0, 1680), "Available at " + r["shop"], font=fit("Available at " + r["shop"], S, 34, FK), fill=Y, anchor="ls")
         rng = random.Random(day + str(k)); boxes, cs = [], []
         for h in r["tags"]:
             best = None
