@@ -12,18 +12,17 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://wsrv.nl">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preload" href="/fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/libre-baskerville.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="56d072fe-6ab0-4180-9a6f-e9926985275c" data-domains="monthlyvinyl.net"></script>
 <style>
 /* Beta: Experimente, die (noch) nicht auf der Startseite sind. Erstes Experiment: Plattenkiste (27.11.26). */
 :root{
   --bg:#0d0d0d; --deep:#1a1a1a; --fg:#ecebe7; --muted:#a0a4a9; --line:#3c4046;
   --neon:#8fd3b0; --pink:#ef7a6d; --yellow:#fbed4f; --white:#ffffff; --ink:#0d0d0d;
-  --display:"Helvetica Neue","HelveticaNeue",Helvetica,Arial,sans-serif;
-  --body:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --display:"Archivo Black","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --body:"Libre Baskerville",Georgia,"Times New Roman",serif;
+  --mono:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;
   --cv:min(44vh,430px,78vw);
   color-scheme:dark;
 }
@@ -375,6 +374,8 @@ main{flex:1;overflow-x:clip;display:grid;grid-template-columns:1fr minmax(320px,
     -webkit-mask-image:linear-gradient(#000 calc(100% - 26px),transparent 100%)!important;mask-image:linear-gradient(#000 calc(100% - 26px),transparent 100%)!important}
   .tl li.on{margin-bottom:10px}
 }
+/* Schrift (01.12.26) */
+.logo{letter-spacing:-.02em}
 </style>
 </head>
 <body>
