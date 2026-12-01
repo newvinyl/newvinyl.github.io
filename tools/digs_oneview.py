@@ -111,14 +111,15 @@ def page(img, r, a, dy, frame, lev):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     c = INK + (int(255 * a),)
-    fa = F(110, True)
-    if fa.getlength(r["a"]) > 888:
-        fa = fit(r["a"], 888, 110, True)
-    d.text((90, 470 + dy), r["a"], font=fa, fill=c, anchor="ls")
-    ft = F(72, False)
+    A = r["a"].upper()                                     # Artist Archivo Black, Versalien wie auf der Website (01.12.26)
+    fa = F(100, True)
+    if fa.getlength(A) > 888:
+        fa = fit(A, 888, 100, True)
+    d.text((90, 470 + dy), A, font=fa, fill=c, anchor="ls")
+    ft = F(66, "title")                                    # Titel Libre Baskerville kursiv
     lines = wrap(r["t"], ft, 888)
     if len(lines) > 2:                                     # very long titles: smaller, max 2 lines
-        ft = F(58, False); lines = wrap(r["t"], ft, 888)
+        ft = F(54, "title"); lines = wrap(r["t"], ft, 888)
         if len(lines) > 2:
             lines = [lines[0], " ".join(lines[1:])]
             while ft.getlength(lines[1] + "…") > 888 and " " in lines[1]:
@@ -138,13 +139,13 @@ def page(img, r, a, dy, frame, lev):
         ph = math.sin(frame * 0.45 + k * 1.7) * 0.5 + 0.5
         h = 6 + 30 * lev * (0.4 + 0.6 * ph)
         d.rectangle([bx + k * 14, by - h, bx + 8 + k * 14, by], fill=c)
-    d.text((96, yb + OFF["shop"] + dy), r["shop"], font=fit(r["shop"], 888, 46, True), fill=c, anchor="ls")   # where to buy: inside the grid crop
+    d.text((96, yb + OFF["shop"] + dy), r["shop"], font=fit(r["shop"], 888, 46, "strong"), fill=c, anchor="ls")   # where to buy: inside the grid crop
     img.paste(lay, (0, 0), lay)
 
 def chrome(img, date_s, t, seg_s, n):
     d = ImageDraw.Draw(img)
     # everything sits inside the 3:4 crop of the profile grid (y 240..1680)
-    d.text((96, 330), "TODAY'S DIGS  ·  " + date_s, font=F(34, True), fill=INK, anchor="ls")
+    d.text((96, 330), "TODAY'S DIGS  ·  " + date_s, font=F(34, "strong"), fill=INK, anchor="ls")
     d.text((984, 330), "monthlyvinyl.net", font=F(34, True), fill=INK, anchor="rs")
     pw = (888 - (n - 1) * 14) / n
     faint = tuple(int(b + (c - b) * .25) for b, c in zip(BG, INK))

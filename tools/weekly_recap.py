@@ -89,11 +89,12 @@ def base_frame(day, artist, title):
     img = Image.new("RGB", (W, H), YEL)
     d = ImageDraw.Draw(img)
     d.text((X0, 420), day, font=fit("WEDNESDAY", CW, 170), fill=INK, anchor="ls")   # same size every day
+    artist = artist.upper()                                   # Artist in Versalien wie auf der Website (01.12.26)
     fa = fit(artist, CW, 60, True, 40)
     y = COV_Y + CW + 82
     for ln in wrap(artist, fa, CW, 2):
         d.text((X0, y), ln, font=fa, fill=INK, anchor="ls"); y += int(fa.size * 1.12)
-    ft = F(48, False)
+    ft = F(46, "title")                                       # Titel Libre Baskerville kursiv
     for ln in wrap(title, ft, CW, 2):
         d.text((X0, y + 4), ln, font=ft, fill=INK, anchor="ls"); y += int(ft.size * 1.15)
     d.text((X0 + CW, 1650), "monthlyvinyl.net", font=F(30), fill=INK, anchor="rs")
@@ -108,7 +109,7 @@ def title_frame(recs, want):
     d = ImageDraw.Draw(img)
     n = len(recs)
     if want.get("title_style", "row") == "row":
-        small = F(30)
+        small = F(30, "strong")                           # Kleintexte Hanken Grotesk (01.12.26)
         d.text((X0, 330), "WEEKLY", font=small, fill=INK, anchor="ls")
         d.text((X0 + CW, 330), want.get("week", ""), font=small, fill=INK, anchor="rs")
         big = fit(want.get("headline", "RECAP"), CW, 400, True, 100)

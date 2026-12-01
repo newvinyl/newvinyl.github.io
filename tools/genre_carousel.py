@@ -63,9 +63,9 @@ def title_image(genre, n, d0, d1, out):
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
     digs.txt(d, (64, 640), genre + ".", 150, YEL, maxw=W - 128)
-    digs.txt(d, (64, 720), "%d new records this week" % n, 38, FG, bold=False)
-    digs.txt(d, (64, 776), "%s – %s" % (d0.strftime("%-d %b"), d1.strftime("%-d %b %Y")), 30, MUTED, bold=False)
-    digs.txt(d, (64, 1286), "swipe. sound on.", 28, MUTED, bold=False)
+    digs.txt(d, (64, 720), "%d new records this week" % n, 38, YEL, bold=False)
+    digs.txt(d, (64, 776), "%s – %s" % (d0.strftime("%-d %b"), d1.strftime("%-d %b %Y")), 30, YEL, bold=False)
+    digs.txt(d, (64, 1286), "swipe. sound on.", 28, YEL, bold=False)
     im.save(out, quality=92)
 
 # ---------------------------------------------------------------- fresh mode (since 31.10.26)
@@ -101,6 +101,15 @@ def _lab(a):
     f = np.where(xyz > 0.008856, np.cbrt(xyz), 7.787 * xyz + 16 / 116)
     return np.stack([116 * f[..., 1] - 16, 500 * (f[..., 0] - f[..., 1]), 200 * (f[..., 1] - f[..., 2])], -1)
 
+def yellow_ground(bg, need=6.0):
+    """Karussell-Regel (Nutzer, 01.12.26): Schrift immer gelb, Hintergrund nie weiss. Die Coverfarbe bleibt im Ton,
+    wird aber so weit abgedunkelt, bis das Gelb gut lesbar ist (Kontrast >= 6)."""
+    bg = tuple(int(v) for v in bg)
+    k = 1.0
+    while _contrast(tuple(int(v * k) for v in bg), INK) < need and k > 0.05:
+        k -= 0.03
+    return tuple(int(v * k) for v in bg)
+
 def cover_palette(cov, debug=False):
     """(bg, ink, faint) for a cover. Rule (user, 17.11.26): background = one of the two main colours of the cover,
     the one against which the cover stands out more.
@@ -131,9 +140,8 @@ def cover_palette(cov, debug=False):
     # colourful candidates get a 30 % bonus: they make the post stand out in the feed (green beats black)
     dist = [float(np.linalg.norm(px - g["lab"], axis=1).mean()) * (1.3 if colourful(g["rgb"]) else 1.0) for g in main]
     pick = 1 if len(main) == 2 and dist[1] > dist[0] * 1.15 else 0
-    bg = main[pick]["rgb"]
-    dark = (17, 17, 17)                                        # type only yellow or black (user, 17.11.26): the better contrast wins
-    ink = INK if _contrast(bg, INK) >= _contrast(bg, dark) else dark
+    bg = yellow_ground(main[pick]["rgb"])
+    ink = INK                                                  # type always yellow (user, 01.12.26), never black
     faint = tuple(int(b_ + (c - b_) * .25) for b_, c in zip(bg, ink))
     if debug:
         return bg, ink, faint, [(g["rgb"], round(g["n"] / total, 2), round(d, 1)) for g, d in zip(main, dist)], pick
@@ -161,8 +169,8 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
     try:   # hand-picked background per record (user's choice, e.g. the colour of the cover's type): {"artist|title": [r, g, b]}
         fix = json.load(open(os.path.join(ROOT, "tools", "carousel_bg.json"), encoding="utf-8")).get(R.get("key", ""))
         if fix:
-            BG = tuple(fix)
-            INK = INK_Y if _contrast(BG, INK_Y) >= _contrast(BG, (17, 17, 17)) else (17, 17, 17)
+            BG = yellow_ground(fix)
+            INK = INK_Y
             FAINT = tuple(int(b_ + (c - b_) * .25) for b_, c in zip(BG, INK))
     except FileNotFoundError:
         pass
@@ -174,10 +182,10 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
     sh = sh.filter(ImageFilter.GaussianBlur(8)).point(lambda v: int(v * 0.18))
     base = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), base, sh)
     d = ImageDraw.Draw(base)
-    digs.txt(d, (100, 1048), R["a"], 64, INK, maxw=880)
-    digs.txt(d, (102, 1105), title, 46, INK, bold=False, maxw=880)
+    digs.txt(d, (100, 1048), R["a"].upper(), 60, INK, maxw=880)      # Typo wie Website (01.12.26): Artist Archivo Black versal
+    digs.txt(d, (102, 1105), title, 44, INK, bold="title", maxw=880)  # Titel Libre Baskerville kursiv
     digs.txt(d, (102, 1148), meta, 28, INK, bold=False, maxw=880)
-    digs.txt(d, (100, 1302), R["shop_full"], 34, INK, maxw=560)
+    digs.txt(d, (100, 1302), R["shop_full"], 34, INK, bold="strong", maxw=560)
     digs.txt(d, (980, 1302), "monthlyvinyl.net", 34, INK, anchor="rs", maxw=400)
     d.polygon([(100, 1212), (100, 1236), (121, 1224)], fill=INK)
     ftr = digs.fit(d, R["tname"], 32, False, 700)
@@ -215,7 +223,7 @@ def snack_slide(R, cov, aud, start, seg_s, out):
     mint type, artist big / title / label, bottom line «MV SNACK!» and monthlyvinyl.net in yellow (no level bars)."""
     import math
     import digs_oneview as ov
-    ink = MINT
+    ink = INK                                                  # Karussell-Schrift immer gelb (Nutzer, 01.12.26), früher mint
     faint = tuple(int(b + (c - b) * .25) for b, c in zip(BG, ink))
     seg = digs.fade(digs.seg(aud, start, seg_s), 0.3, 1.2)
     m = seg.mean(1); hop = SR // FPS; n = int(seg_s * FPS)
@@ -229,8 +237,8 @@ def snack_slide(R, cov, aud, start, seg_s, out):
     lab = R.get("l") if R.get("l") and not re.search(r"\.(com|co\.uk|net|fr|de|nl)$", R["l"], re.I) else ""
     base = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(base)
-    digs.txt(d, (100, 1062), R["a"], 80, ink, maxw=880)
-    digs.txt(d, (102, 1122), ov.clean_title(R["t"]), 50, ink, bold=False, maxw=880)
+    digs.txt(d, (100, 1062), R["a"].upper(), 74, ink, maxw=880)
+    digs.txt(d, (102, 1122), ov.clean_title(R["t"]), 48, ink, bold="title", maxw=880)
     if lab:
         digs.txt(d, (102, 1166), lab, 30, ink, bold=False, maxw=880)
     d.rectangle([100, 1195, 980, 1197], fill=faint)
