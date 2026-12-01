@@ -29,7 +29,7 @@ def slug(s):
 
 RELEASE_CSS = """:root{color-scheme:dark;--bg:#0d0d0d;--fg:#ecebe7;--muted:#a0a4a9;--line:#3c4046;--yellow:#fbed4f;--neon:#8fd3b0}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "Libre Baskerville",Georgia,serif;-webkit-text-size-adjust:100%}
 a{color:var(--fg)}
 .wrap{max-width:1080px;margin:0 auto;padding:16px 16px 64px}
 .band{display:block;color:var(--yellow);font-weight:800;font-size:clamp(26px,6vw,48px);letter-spacing:-.01em;line-height:1;text-decoration:none;padding:6px 0 14px;border-bottom:4px solid var(--yellow)}
@@ -66,6 +66,9 @@ audio{height:34px;max-width:100%;width:260px}
 .grid b{display:block;font-size:14px;line-height:1.2}
 .grid i{font-style:normal;color:var(--muted);font-size:13px}
 footer{margin-top:48px;border-top:1px solid var(--line);padding-top:14px;font-size:13px;color:var(--muted)}
+.band,h1,.cta,td.p,.grid b{font-family:"Archivo Black","Helvetica Neue",Arial,sans-serif;font-weight:400}
+h1 small{font-family:"Libre Baskerville",Georgia,serif;font-style:italic}
+.crumbs,.meta,.tags a,h2,td .w,ol li b,.grid i,footer,.best td.p::before{font-family:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif}
 """
 
 def rslug(a, t):
@@ -332,10 +335,11 @@ def main():
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <meta name="theme-color" content="#0d0d0d">
 <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": f"New {g} vinyl releases", "url": f"{SITE}/{gs}/", "isPartOf": {"@type": "WebSite", "name": "Monthly Vinyl Releases", "url": SITE + "/"}, "dateModified": today.isoformat()}, ensure_ascii=False)}</script>
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 :root{{--bg:#0d0d0d;--fg:#ecebe7;--muted:#a0a4a9;--line:#3c4046}}
 *{{box-sizing:border-box}}
-body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif}}
+body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "Libre Baskerville",Georgia,serif}}
 .wrap{{max-width:1180px;margin:0 auto;padding:20px 16px 60px}}
 a{{color:var(--fg)}}
 .band{{display:block;background:#000;border-top:4px solid #fff;border-bottom:4px solid #fff;padding:14px 16px;text-decoration:none;font-weight:700;font-size:clamp(24px,5vw,44px);color:#fff}}
@@ -350,6 +354,8 @@ h3{{font-size:18px;line-height:1.2;margin:0 0 4px}}
 li p{{margin:0 0 6px;font-size:13px;color:var(--muted)}}
 li .buy{{color:var(--fg)}}
 footer{{margin-top:48px;border-top:4px solid #fff;padding-top:16px;font-size:13px;color:var(--muted)}}
+.band,h1,h3,.cta{{font-family:"Archivo Black","Helvetica Neue",Arial,sans-serif;font-weight:400}}
+.genres,li p,footer{{font-family:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif}}
 </style>
 </head>
 <body>
@@ -551,6 +557,7 @@ footer{{margin-top:48px;border-top:4px solid #fff;padding-top:16px;font-size:13p
 <script>if(/[?&]s=1/.test(location.search))location.replace("/?r={sl}")</script>
 <script type="application/ld+json">{ldj}</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="56d072fe-6ab0-4180-9a6f-e9926985275c" data-domains="monthlyvinyl.net"></script>
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>{RELEASE_CSS}</style>
 </head>
 <body>
@@ -676,10 +683,11 @@ footer{{margin-top:48px;border-top:4px solid #fff;padding-top:16px;font-size:13p
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <meta name="theme-color" content="#0d0d0d">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 :root{{--bg:#0d0d0d;--fg:#ecebe7;--muted:#a0a4a9;--line:#3c4046}}
 *{{box-sizing:border-box}}
-body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif}}
+body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "Libre Baskerville",Georgia,serif}}
 .wrap{{max-width:1180px;margin:0 auto;padding:20px 16px 60px}}
 a{{color:var(--fg)}}
 .band{{display:block;background:#000;border-top:4px solid #fff;border-bottom:4px solid #fff;padding:14px 16px;text-decoration:none;font-weight:700;font-size:clamp(24px,5vw,44px);color:#fff}}
@@ -695,6 +703,8 @@ li b,li i{{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowr
 li i{{font-style:normal;color:var(--fg)}}
 li span{{display:block;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
 footer{{margin-top:48px;border-top:4px solid #fff;padding-top:16px;font-size:13px;color:var(--muted)}}
+.band,h1,li b{{font-family:"Archivo Black","Helvetica Neue",Arial,sans-serif;font-weight:400}}
+.crumb,.genres,li span,footer{{font-family:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif}}
 </style>
 </head>
 <body>
