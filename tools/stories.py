@@ -102,7 +102,8 @@ def render(recs, day, out):
         cov = r["cover"]; s = min(cov.size)
         cov = cov.crop(((cov.width - s) // 2, (cov.height - s) // 2, (cov.width + s) // 2, (cov.height + s) // 2))
         im.paste(cov.resize((S, S), Image.LANCZOS), (X0, Y0))
-        d.text((X0, 290), r["kick"] + "  ·  " + date_s, font=ImageFont.truetype(FK, 34), fill=Y, anchor="ls")
+        d.text((X0, 290), r["kick"], font=ImageFont.truetype(FK, 34), fill=Y, anchor="ls")
+        d.text((X0 + S, 290), date_s, font=ImageFont.truetype(FK, 34), fill=Y, anchor="rs")   # Datum rechts, keine URL (01.12.26)
         a = r["a"].upper(); fa = fit(a, S, 80, FB); yb = Y0 + S + 100
         if fa.size < 56 and " / " in a:                       # many artists: two lines instead of tiny type
             parts = a.split(" / "); m = (len(parts) + 1) // 2
@@ -113,7 +114,6 @@ def render(recs, day, out):
         else:
             d.text((X0, yb), a, font=fa, fill=Y, anchor="ls")
         d.text((X0, yb + 68), r["t"], font=fit(r["t"], S, 50, FR), fill=Y, anchor="ls")
-        d.text((X0, 1680), "monthlyvinyl.net", font=ImageFont.truetype(FB, 34), fill=Y, anchor="ls")
         rng = random.Random(day + str(k)); boxes, cs = [], []
         for h in r["tags"]:
             best = None

@@ -36,6 +36,12 @@ Syncrophone-Platte im Digs: vor dem Vorlegen per `92h6fy/reel_request.json` durc
 selbst durch eine frische Platte desselben Genres aus einem anderen Shop ersetzen (Reihenfolge sonst beibehalten), neu
 rendern und erst dann die Vorschau schicken; den Ersatz in der Vorschau nennen.
 
+**Bilder ohne URL (Nutzer, 01.12.26):** In keinem Bild und Video steht mehr «monthlyvinyl.net» (Instagram mag keine Werbung).
+Digs: oben links TODAY'S DIGS, rechts das Datum; «Available at <Shop>» gleich gross wie das Datum. Karussell: nur der Shop unten.
+Wochenrückblick: Shop statt URL. Stories: Datum oben rechts. Typo wie die Website: Artist Archivo Black versal, Titel Libre
+Baskerville kursiv, Kleintexte Hanken Grotesk.
+**Karussell-Regel (Nutzer, 01.12.26):** nie weisser Hintergrund, Schrift immer gelb (`yellow_ground()` in genre_carousel.py).
+
 ## 1. Ist das Video von heute fertig?
 
 - Repo `newvinyl/newvinyl.github.io` (Branch `main`) holen bzw. `git pull`.
@@ -279,7 +285,9 @@ Items aus einem gescheiterten Karussell-Container nicht wiederverwenden (der nä
 publizieren. Nur wenn ein Item oder der Container `ERROR` meldet: neue Items anlegen, zuerst mit weniger Tags
 (max. 2 pro Slide), erst als letzte Möglichkeit ohne Tags – und das dem Nutzer melden.
 
-## 5c. «MV Snack!» (spontan, nur auf Wunsch des Nutzers, seit 11.11.26; erster Post 11.11.26 20:20, 2 Slides)
+## 5c. «MV Snack!» – ABGESCHAFFT (Nutzer, 01.12.26). Nicht mehr vorschlagen, vorbereiten oder posten.
+
+(Alter Ablauf nur noch als Archiv:)
 
 Extra-Post für ruhige Tage, damit wir spontan nachlegen können. **Nicht automatisch**, nur wenn der Nutzer es verlangt.
 - **Auswahl:** 3 Platten von heute («Fresh today», `first_seen` = heute), die heute noch nicht auf Instagram waren
