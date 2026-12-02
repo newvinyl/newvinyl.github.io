@@ -506,6 +506,16 @@ def record_disc(im):
     x, y, r = f["circles"][0]
     if r <= 85 or abs(x - 128) >= 25 or abs(y - 128) >= 25:
         return None
+    # a real round disc: inside and outside of the edge differ all the way round (an octagon or a printed pattern
+    # on a sleeve does not; e.g. the Rawax house sleeve, 02.12.26)
+    th = np.linspace(0, 2 * np.pi, 96, endpoint=False)
+    def ring(rad):
+        u = np.clip(np.round(x + rad * np.cos(th)).astype(int), 0, 255)
+        v = np.clip(np.round(y + rad * np.sin(th)).astype(int), 0, 255)
+        return a[v, u]
+    diff = np.abs(ring(r - 5) - ring(r + 5)).sum(1)
+    if (diff > .25).mean() < .85:
+        return None
     return x / 256, y / 256, r / 256
 
 RPM = 33.333

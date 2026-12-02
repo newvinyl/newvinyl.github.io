@@ -86,7 +86,7 @@ def lerp(a, b, m):
 FMT = re.compile(r"""\s*[\(\[]?\b(\d\s*[x×]\s*)?(lp|ep|2lp|3lp|12|10|7)\b["″”']?\s*(\d\s*[x×]\s*\d+["″”']?)?[\)\]]?\s*$""", re.I)
 
 def clean_title(t):
-    """shop titles carry format junk ('… LP 2×12″', '(2LP + 10" LTD EDITION)'); all-caps titles get title case"""
+    """shop titles carry format junk ('… LP 2×12″', '(2LP + 10" LTD EDITION)')"""
     t = digs.cap_title(t) if hasattr(digs, "cap_title") else t
     t = re.sub(r"\s*\((\d\s*)?(lp|ep|x?\s*12|vinyl|ltd|limited|gatefold|sticker)[^)]*\)\s*$", "", t, flags=re.I)
     for _ in range(3):
@@ -94,8 +94,6 @@ def clean_title(t):
         if t2 == t or not t2:
             break
         t = t2
-    if t.isupper() and len(t) > 3:
-        t = " ".join(w if any(ch.isdigit() for ch in w) else w.capitalize() for w in t.lower().split())
     return t
 
 def info(p):
@@ -111,7 +109,7 @@ def page(img, r, a, dy, frame, lev):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     c = INK + (int(255 * a),)
-    A = r["a"].upper()                                     # Artist Archivo Black, Versalien wie auf der Website (01.12.26)
+    A = r["a"]                                             # Artist Archivo Black, Schreibweise wie im Shop (Nutzer 02.12.26)
     fa = F(100, True)
     if fa.getlength(A) > 888:
         fa = fit(A, 888, 100, True)

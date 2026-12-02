@@ -89,7 +89,7 @@ def base_frame(day, artist, title, shop=""):
     img = Image.new("RGB", (W, H), YEL)
     d = ImageDraw.Draw(img)
     d.text((X0, 420), day, font=fit("WEDNESDAY", CW, 170), fill=INK, anchor="ls")   # same size every day
-    artist = artist.upper()                                   # Artist in Versalien wie auf der Website (01.12.26)
+    # Artist in der Schreibweise des Shops, nicht mehr versal (Nutzer 02.12.26)
     fa = fit(artist, CW, 60, True, 40)
     y = COV_Y + CW + 82
     for ln in wrap(artist, fa, CW, 2):

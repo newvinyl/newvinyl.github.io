@@ -471,9 +471,8 @@ def feed_ultrasuoni(fetch):
         if (at.get("Condition") or ["New"])[0].lower() != "new":
             continue
         a = (at.get("Artist") or [""])[0]
-        a = "Various Artists" if re.match(r"V/?A\b", a) else a.title() if a.isupper() else a
+        a = "Various Artists" if re.match(r"V/?A\b", a) else a      # Schreibweise wie im Shop (Nutzer 02.12.26)
         t = clean(p["name"])
-        t = t.title() if t.isupper() else t
         fmt = " ".join(at.get("Format", []))
         g = genres([c for c in cats if c not in ("News", "Upcoming", "Electronic")], reissue=is_reissue(t, fmt))
         if not g or not a:

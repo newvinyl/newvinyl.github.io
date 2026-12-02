@@ -185,7 +185,7 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
     sh = sh.filter(ImageFilter.GaussianBlur(8)).point(lambda v: int(v * 0.18))
     base = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), base, sh)
     d = ImageDraw.Draw(base)
-    digs.txt(d, (100, 1048), R["a"].upper(), 60, INK, maxw=880)      # Typo wie Website (01.12.26): Artist Archivo Black versal
+    digs.txt(d, (100, 1048), R["a"], 60, INK, maxw=880)      # Artist Archivo Black, Schreibweise wie im Shop (Nutzer 02.12.26)
     digs.txt(d, (102, 1105), title, 44, INK, bold="title", maxw=880)  # Titel Libre Baskerville kursiv
     digs.txt(d, (102, 1148), meta, 28, INK, bold=False, maxw=880)
     digs.txt(d, (100, 1302), "Available at " + R["shop_full"], 34, INK, bold="strong", maxw=880)   # keine URL mehr (Nutzer, 01.12.26)
@@ -240,7 +240,7 @@ def snack_slide(R, cov, aud, start, seg_s, out):
     lab = R.get("l") if R.get("l") and not re.search(r"\.(com|co\.uk|net|fr|de|nl)$", R["l"], re.I) else ""
     base = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(base)
-    digs.txt(d, (100, 1062), R["a"].upper(), 74, ink, maxw=880)
+    digs.txt(d, (100, 1062), R["a"], 74, ink, maxw=880)
     digs.txt(d, (102, 1122), ov.clean_title(R["t"]), 48, ink, bold="title", maxw=880)
     if lab:
         digs.txt(d, (102, 1166), lab, 30, ink, bold=False, maxw=880)

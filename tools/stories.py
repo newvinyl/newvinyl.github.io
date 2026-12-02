@@ -104,7 +104,7 @@ def render(recs, day, out):
         im.paste(cov.resize((S, S), Image.LANCZOS), (X0, Y0))
         d.text((X0, 290), r["kick"], font=ImageFont.truetype(FK, 34), fill=Y, anchor="ls")
         d.text((X0 + S, 290), date_s, font=ImageFont.truetype(FK, 34), fill=Y, anchor="rs")   # Datum rechts, keine URL (01.12.26)
-        a = r["a"].upper(); fa = fit(a, S, 80, FB); yb = Y0 + S + 100
+        a = r["a"]; fa = fit(a, S, 80, FB); yb = Y0 + S + 100
         if fa.size < 56 and " / " in a:                       # many artists: two lines instead of tiny type
             parts = a.split(" / "); m = (len(parts) + 1) // 2
             lines = [" / ".join(parts[:m]) + " /", " / ".join(parts[m:])]

@@ -38,8 +38,9 @@ rendern und erst dann die Vorschau schicken; den Ersatz in der Vorschau nennen.
 
 **Bilder ohne URL (Nutzer, 01.12.26):** In keinem Bild und Video steht mehr «monthlyvinyl.net» (Instagram mag keine Werbung).
 Digs: oben links TODAY'S DIGS, rechts das Datum; «Available at <Shop>» gleich gross wie das Datum. Karussell: unten «Available at <Shop>».
-Wochenrückblick: «Available at <Shop>» statt URL. Stories: Datum oben rechts, unten «Available at <Shop>». Immer «Available at», nie «Sold by» (Nutzer, 01.12.26). Typo wie die Website: Artist Archivo Black versal, Titel Libre
-Baskerville kursiv, Kleintexte Hanken Grotesk.
+Wochenrückblick: «Available at <Shop>» statt URL. Stories: Datum oben rechts, unten «Available at <Shop>». Immer «Available at», nie «Sold by» (Nutzer, 01.12.26). Typo wie die Website: Artist Archivo Black, Titel Libre
+Baskerville kursiv, Kleintexte Hanken Grotesk. **Artist und Titel in der Schreibweise des Shops** (Gross-/Kleinschreibung
+unverändert, nicht mehr versal; Nutzer, 02.12.26 – gilt für Website und Instagram).
 **Kein Zoom, Platten drehen (Nutzer, 02.12.26):** In allen Videos (Digs, Karussell, Platte des Tages) kein Zoom/Push-in mehr –
 das Cover ist immer ganz zu sehen. Fotos, die die Platte bzw. das Label zeigen (z. B. Hardwax), werden nie beschnitten
 (`coverlife.autocrop` lässt sie unverändert) und die Platte dreht sich im Original-Tempo 33⅓ rpm (`coverlife.spin`,
