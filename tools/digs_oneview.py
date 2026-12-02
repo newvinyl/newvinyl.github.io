@@ -99,7 +99,7 @@ def clean_title(t):
 def info(p):
     """text for one release from digs.prepare() output"""
     title = clean_title(p["t"])
-    meta = "  ·  ".join(v for v in [p.get("l"), p.get("fmt")] if v)
+    meta = "  ·  ".join(v for v in [digs.label_cat(p.get("l"), p.get("cat")), p.get("fmt"), digs.genre_short(p)] if v)   # Label + Katalognr., Format, Genre (Nutzer 02.12.26)
     shop = ("Pre-order at %s" if p.get("pre") else "Available at %s") % p["shop_full"]
     return dict(a=p["a"], t=title, meta=meta, tr=p["tname"], shop=shop)
 

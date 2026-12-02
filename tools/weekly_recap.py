@@ -211,10 +211,13 @@ def main():
     poster_i = int(want.get("poster_index", 0))
     for i, r in enumerate(recs):
         base = base_frame(r["day"], r["artist"], r["title"], r.get("shop", ""))
-        cov = r["cover"].convert("RGB").resize((CW, CW), Image.LANCZOS)
+        cov0 = r["cover"].convert("RGB").resize((CW, CW), Image.LANCZOS)
+        import coverlife
+        disc = coverlife.record_disc(cov0)                       # Platten-Fotos drehen mit 33 1/3 rpm (Nutzer 02.12.26)
         nf = int(round(seg_s * FPS))
         for f in range(nf):
             t = f / FPS
+            cov = coverlife.spin(cov0, disc, t)
             z = 0.965 + 0.035 * min(1.0, t / 0.45) ** 0.5 if t < 0.45 else 1.0   # cover settles in, never altered
             img = base.copy()
             if z < 1.0:

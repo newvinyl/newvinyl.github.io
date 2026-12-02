@@ -167,7 +167,7 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
     title = ov.clean_title(R["t"])
     lab = R.get("l") if R.get("l") and not re.search(r"\.(com|co\.uk|net|fr|de|nl)$", R["l"], re.I) else ""
     gen = (R.get("gfull") or "").split(" · ")[0].split(" / ")[0].strip()
-    meta = " · ".join(v for v in [lab, date_s, R.get("fmt"), gen] if v)
+    meta = " · ".join(v for v in [digs.label_cat(lab, R.get("cat")), date_s, R.get("fmt"), gen] if v)   # Katalognr. nach dem Label (Nutzer 02.12.26)
     BG, INK, FAINT = cover_palette(cov)
     try:   # hand-picked background per record (user's choice, e.g. the colour of the cover's type): {"artist|title": [r, g, b]}
         fix = json.load(open(os.path.join(ROOT, "tools", "carousel_bg.json"), encoding="utf-8")).get(R.get("key", ""))

@@ -630,12 +630,21 @@ def reel_rel(p, cover):
     return {"shop": p["shop_full"], "cc": p["cc"], "a": p["a"], "track": p["tname"], "date": p["rdate"],
             "label": " · ".join(v for v in [p["l"], p["cat"]] if v) or p["shop_full"], "cover": cover}
 
+def label_cat(l, cat):
+    """label followed by the catalogue number (user, 02.12.26): 'Key Vinyl KEY063', 'Base 003'"""
+    return " ".join(v for v in [l, cat] if v)
+
+def genre_short(p):
+    """first genre of the shop's genre list, e.g. 'Deep House / House' -> 'Deep House'"""
+    return (p.get("gfull") or "").split(" · ")[0].split(" / ")[0].strip()
+
 def prepare(c, fx):
     x, arr = c["feat"], c["arr"]
     meta_src = next((y for y in [x] + arr if y.get("l")), x)
     # Phonica shows internal numbers instead of catalog numbers → prefer other shops
     cats = [y.get("cat") for y in [x] + arr if y.get("cat") and not (y["shop"] == "Phonica" and y["cat"].isdigit())]
-    cat = cats[0] if cats else ""
+    cats.sort(key=lambda v: not re.search(r"[A-Za-z]", v))     # a full number (KEY063) beats Hardwax's bare "063"
+    cat = re.sub(r"\s+", " ", re.sub(r"\s+vinyl$", "", cats[0], flags=re.I)).strip() if cats else ""
     meta = [v for v in [meta_src.get("l"), cat, x.get("f") or meta_src.get("f")] if v]
     rows, seen_shop = [], set()
     for y in arr:
