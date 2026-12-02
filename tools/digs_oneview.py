@@ -123,9 +123,13 @@ def page(img, r, a, dy, frame, lev):
             while ft.getlength(lines[1] + "…") > 888 and " " in lines[1]:
                 lines[1] = lines[1].rsplit(" ", 1)[0]
             lines[1] += "…"
-    y = 548 + dy
+    # Zeilenabstand aus den Schriftmetriken (Nutzer 02.12.26): Unterlängen des Artists und Ober-/Akzenthöhe des Titels
+    # dürfen sich nie berühren, dazwischen ein klarer Abstand
+    lo = fa.getbbox("gjpqy", anchor="ls")[3]; hi = -ft.getbbox("ÉÀHdlfk", anchor="ls")[1]
+    y = 470 + lo + int(fa.size * .14) + hi + dy
+    step = ft.getbbox("gjpqy", anchor="ls")[3] + hi + int(ft.size * .14)
     for ln in lines[:2]:
-        d.text((92, y), ln, font=ft, fill=c, anchor="ls"); y += int(ft.size * 1.11)
+        d.text((92, y), ln, font=ft, fill=c, anchor="ls"); y += step
     yb = Y0 + BS
     d.text((94, yb + OFF["meta"] + dy), r["meta"], font=fit(r["meta"], 888, 48, False), fill=c, anchor="ls")
     by = yb + OFF["track"] + dy

@@ -41,6 +41,7 @@ Digs: oben links TODAY'S DIGS, rechts das Datum; «Available at <Shop>» gleich 
 Wochenrückblick: «Available at <Shop>» statt URL. Stories: Datum oben rechts, unten «Available at <Shop>». Immer «Available at», nie «Sold by» (Nutzer, 01.12.26). Typo wie die Website: Artist Archivo Black, Titel Libre
 Baskerville kursiv, Kleintexte Hanken Grotesk. **Artist und Titel in der Schreibweise des Shops** (Gross-/Kleinschreibung
 unverändert, nicht mehr versal; Nutzer, 02.12.26 – gilt für Website und Instagram).
+**Zeilenabstand (Nutzer, 02.12.26):** Artist- und Titelzeile klar getrennt, Buchstaben verschiedener Zeilen berühren sich nie (Abstand aus den Schriftmetriken, inkl. Unterlängen und Akzente).
 **Katalognummer und Genre (Nutzer, 02.12.26):** Nach dem Label steht die Katalognummer (`digs.label_cat`, z. B. «Key Vinyl 063»,
 «Rawax RAWAXS027») – in Today's Digs und in allen Karussells. Today's Digs zeigt zudem das Genre (erstes Genre des Shops).
 Der Wochenrückblick bleibt wie er ist (ohne Katalognummer/Genre), nur die Platten drehen dort ebenfalls.

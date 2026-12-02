@@ -186,8 +186,11 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
     base = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), base, sh)
     d = ImageDraw.Draw(base)
     digs.txt(d, (100, 1048), R["a"], 60, INK, maxw=880)      # Artist Archivo Black, Schreibweise wie im Shop (Nutzer 02.12.26)
-    digs.txt(d, (102, 1105), title, 44, INK, bold="title", maxw=880)  # Titel Libre Baskerville kursiv
-    digs.txt(d, (102, 1148), meta, 28, INK, bold=False, maxw=880)
+    # Zeilen dürfen sich nie berühren (Nutzer 02.12.26): Abstand aus den Schriftmetriken
+    fa_, ft_ = digs.fit(d, R["a"], 60, True, 880), digs.fit(d, title, 44, "title", 880)
+    yt = 1048 + fa_.getbbox("gjpqy", anchor="ls")[3] + 9 - ft_.getbbox("ÉÀHdlfk", anchor="ls")[1]
+    digs.txt(d, (102, yt), title, 44, INK, bold="title", maxw=880)  # Titel Libre Baskerville kursiv
+    digs.txt(d, (102, max(1148, yt + 46)), meta, 28, INK, bold=False, maxw=880)
     digs.txt(d, (100, 1302), "Available at " + R["shop_full"], 34, INK, bold="strong", maxw=880)   # keine URL mehr (Nutzer, 01.12.26)
     d.polygon([(100, 1212), (100, 1236), (121, 1224)], fill=INK)
     ftr = digs.fit(d, R["tname"], 32, False, 700)
