@@ -1,5 +1,62 @@
 [
  {
+  "date": "2026-12-02",
+  "keys": [
+   "robson jorge & lincoln olivetti|déjà vu",
+   "hyden|kokoro",
+   "lea lisa|many shades of house"
+  ],
+  "titles": [
+   "Robson Jorge & Lincoln Olivetti – Déjà Vu",
+   "Hyden – Kokoro",
+   "Lea Lisa – Many Shades Of House"
+  ],
+  "shops": [
+   "Vinyl Underground",
+   "Hardwax",
+   "Syncrophone"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261202.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 9,
+  "reels": [
+   {
+    "key": "paccone feat. ellynora|j’adore napoli",
+    "title": "Paccone feat. Ellynora – J’adore Napoli",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261202-1.mp4",
+    "look": "poster916 134 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261202-1.jpg"
+   },
+   {
+    "key": "strange rollers|acid edits 07",
+    "title": "Strange Rollers – Acid Edits 07",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261202-2.mp4",
+    "look": "poster916 124 bpm · colours only",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261202-2.jpg"
+   },
+   {
+    "key": "muster men|split residence ep",
+    "title": "Muster Men – Split Residence EP",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261202-3.mp4",
+    "look": "poster916 131 bpm · colours only",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261202-3.jpg"
+   }
+  ],
+  "reel": {
+   "key": "paccone feat. ellynora|j’adore napoli",
+   "title": "Paccone feat. Ellynora – J’adore Napoli",
+   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261202-1.mp4",
+   "look": "poster916 134 bpm",
+   "v": 23,
+   "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261202-1.jpg"
+  }
+ },
+ {
   "date": "2026-12-01",
   "keys": [
    "nullptr|city of tomorrow",
@@ -2784,24 +2841,5 @@
    "Hardwax"
   ],
   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261004.mp4"
- },
- {
-  "date": "2026-10-03",
-  "keys": [
-   "state of flux|mind weeds",
-   "luca piermattei|natural recordings vol. 2",
-   "the melting hours|the melting hours"
-  ],
-  "titles": [
-   "State Of Flux – Mind Weeds",
-   "Luca Piermattei – Natural Recordings Vol. 2",
-   "The Melting Hours – The Melting Hours"
-  ],
-  "shops": [
-   "Clone",
-   "Redeye",
-   "Phonica"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261003.mp4"
  }
 ]
