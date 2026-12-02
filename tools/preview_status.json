@@ -1,17 +1,17 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "total": {
-  "records": 3235,
-  "tracks": 3135,
+  "records": 3338,
+  "tracks": 3239,
   "clip": 12,
-  "none": 88
+  "none": 87
  },
  "shops": {
   "Hardwax": {
-   "records": 181,
-   "tracks": 181,
+   "records": 200,
+   "tracks": 199,
    "clip": 0,
-   "none": 0
+   "none": 1
   },
   "Rush Hour": {
    "records": 14,
@@ -20,26 +20,26 @@
    "none": 0
   },
   "Decks.de": {
-   "records": 14,
-   "tracks": 11,
+   "records": 15,
+   "tracks": 13,
    "clip": 0,
-   "none": 3
+   "none": 2
   },
   "Clone": {
-   "records": 332,
-   "tracks": 332,
+   "records": 335,
+   "tracks": 335,
    "clip": 0,
    "none": 0
   },
   "Redeye Records": {
-   "records": 825,
-   "tracks": 800,
+   "records": 841,
+   "tracks": 816,
    "clip": 5,
    "none": 20
   },
   "Yoyaku": {
-   "records": 154,
-   "tracks": 152,
+   "records": 179,
+   "tracks": 177,
    "clip": 0,
    "none": 2
   },
@@ -57,37 +57,37 @@
   },
   "Deejay.de": {
    "records": 188,
-   "tracks": 153,
+   "tracks": 158,
    "clip": 7,
-   "none": 28
+   "none": 23
   },
   "Vinyl Underground": {
-   "records": 327,
-   "tracks": 321,
+   "records": 342,
+   "tracks": 336,
    "clip": 0,
    "none": 6
   },
   "Syncrophone": {
-   "records": 77,
-   "tracks": 77,
+   "records": 79,
+   "tracks": 79,
    "clip": 0,
    "none": 0
   },
   "Betino's": {
-   "records": 19,
-   "tracks": 19,
+   "records": 21,
+   "tracks": 21,
    "clip": 0,
    "none": 0
   },
   "Bordello A Parigi": {
-   "records": 92,
-   "tracks": 90,
+   "records": 97,
+   "tracks": 94,
    "clip": 0,
-   "none": 2
+   "none": 3
   },
   "Diggers.fr": {
-   "records": 151,
-   "tracks": 146,
+   "records": 152,
+   "tracks": 147,
    "clip": 0,
    "none": 5
   },
@@ -98,10 +98,10 @@
    "none": 0
   },
   "Side One": {
-   "records": 134,
-   "tracks": 127,
+   "records": 139,
+   "tracks": 130,
    "clip": 0,
-   "none": 7
+   "none": 9
   },
   "SoundGround": {
    "records": 11,
@@ -116,23 +116,23 @@
    "none": 0
   },
   "Ultrasuoni": {
-   "records": 46,
-   "tracks": 46,
+   "records": 52,
+   "tracks": 52,
    "clip": 0,
    "none": 0
   },
   "Rubadub": {
-   "records": 135,
-   "tracks": 132,
+   "records": 138,
+   "tracks": 134,
    "clip": 0,
-   "none": 3
+   "none": 4
   }
  },
- "pages_checked": 76,
- "new_from_shop_pages": 3,
- "copied_from_other_shop": 0,
+ "pages_checked": 99,
+ "new_from_shop_pages": 29,
+ "copied_from_other_shop": 8,
  "broken_clips_removed": 2,
- "clips_verified": 12683,
+ "clips_verified": 13114,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -141,17 +141,17 @@
    "sample": []
   },
   "bordelloaparigi.com": {
-   "clips": 476,
+   "clips": 499,
    "failed": 0,
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 1486,
+   "clips": 1555,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1042,
+   "clips": 1058,
    "failed": 0,
    "sample": []
   },
@@ -166,7 +166,7 @@
    "sample": []
   },
   "dl.dropbox.com": {
-   "clips": 529,
+   "clips": 539,
    "failed": 0,
    "sample": []
   },
@@ -176,7 +176,7 @@
    "sample": []
   },
   "media.hardwax.com": {
-   "clips": 1008,
+   "clips": 1079,
    "failed": 0,
    "sample": []
   },
@@ -186,7 +186,7 @@
    "sample": []
   },
   "play.syncrophone.fr": {
-   "clips": 374,
+   "clips": 387,
    "failed": 0,
    "sample": []
   },
@@ -198,15 +198,15 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 2558,
+   "clips": 2621,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
    ]
   },
   "www.betinos.com": {
-   "clips": 28,
-   "failed": 26,
+   "clips": 34,
+   "failed": 32,
    "sample": [
     "https://www.betinos.com/sites/default/files/1_1_C.A.R. - Sunshine.mp3",
     "https://www.betinos.com/sites/default/files/1_2_C.A.R. - Step Outside.mp3",
@@ -219,8 +219,8 @@
    "sample": []
   },
   "www.juno.co.uk": {
-   "clips": 2613,
-   "failed": 2613,
+   "clips": 2629,
+   "failed": 2629,
    "sample": [
     "https://www.juno.co.uk/MP3/SF1009968-01-01-01.mp3",
     "https://www.juno.co.uk/MP3/SF1009968-01-01-02.mp3",
@@ -228,17 +228,17 @@
    ]
   },
   "www.sideone.pl": {
-   "clips": 768,
+   "clips": 783,
    "failed": 0,
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 216,
+   "clips": 274,
    "failed": 0,
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 422,
+   "clips": 493,
    "failed": 0,
    "sample": []
   },
