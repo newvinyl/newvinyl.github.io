@@ -165,6 +165,8 @@ def render(ps, mixes, seg_s, date_s, path, poster):
     for p in ps:
         c = p["cover"].convert("RGB"); s = min(c.size)
         covs.append(c.crop(((c.width - s) // 2, (c.height - s) // 2, (c.width + s) // 2, (c.height + s) // 2)).resize((BS, BS), Image.LANCZOS))
+    import coverlife
+    discs = [coverlife.record_disc(c) for c in covs]               # Platten-Fotos drehen mit 33 1/3 rpm (Nutzer, 02.12.26)
     R = [info(p) for p in ps]
     mix = np.concatenate(mixes)
     peak = np.abs(mix).max()
@@ -206,7 +208,7 @@ def render(ps, mixes, seg_s, date_s, path, poster):
                 k = ease((t - 0.12 * i) / 0.6)                          # fully visible from the very first frame
                 z = 0.9 + 0.1 * k                                       # (first frame = profile thumbnail, never black):
                 x, y, s = x + s * (1 - z) / 2, y + s * (1 - z) / 2, s * z   # grow from 90 % around their centre
-            c = cov(i, s)
+            c = coverlife.spin(cov(i, s), discs[i], t)
             im.paste(c, (int(x), int(y)))
         if mv < 1:
             page(im, R[prev], 1 - ease(mv / 0.5), -30 * ease(mv / 0.5), f, levs[f])

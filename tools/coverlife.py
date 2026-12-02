@@ -490,8 +490,49 @@ def make_look(im, seed, style=None, avoid=None):
 # ------------------------------------------------------------------ choosing the best cover version
 def autocrop(im):
     """Shop images that show the sleeve as a mockup on a plain background: cut out the artwork itself,
-    then remove thin frame lines / sleeve edges around it (trim_frame)."""
+    then remove thin frame lines / sleeve edges around it (trim_frame).
+    A photo of the record / label (round disc on a plain background, e.g. Hardwax) stays COMPLETE: no trim, no inset –
+    the disc must never be cut off at the edges (user, 02.12.26)."""
+    if record_disc(im) is not None:
+        return im.convert("RGB")
     return trim_frame(_autocrop(im))
+
+def record_disc(im):
+    """(cx, cy, r) as fractions of the (square) image size if it is a photo of a record / label (big centred circle),
+    else None. Fractions, so the same disc works at any size the cover is drawn at."""
+    f, a = analyse(im)
+    if not f["record"] or not f["circles"]:
+        return None
+    x, y, r = f["circles"][0]
+    if r <= 85 or abs(x - 128) >= 25 or abs(y - 128) >= 25:
+        return None
+    return x / 256, y / 256, r / 256
+
+RPM = 33.333
+_spin_mask = {}
+def spin(img, disc, t, rpm=RPM):
+    """img (PIL, square) with the record disc rotated by t seconds at rpm (33 1/3 = original speed, user 02.12.26).
+    Only the disc turns (slightly larger mask, soft edge); the plain background stays still. A disc that does not fit
+    completely inside the picture is not turned (it would smear the picture edge into the circle)."""
+    if disc is None:
+        return img
+    w, h = img.size
+    cx, cy, r = disc[0] * w, disc[1] * h, disc[2] * w
+    rr = r * 1.015 + 1
+    if rr > min(cx, cy, w - cx, h - cy) + 0.01 * w:
+        return img
+    key = (w, h, disc)
+    if key not in _spin_mask:
+        if len(_spin_mask) > 60:
+            _spin_mask.clear()
+        yy, xx = np.mgrid[0:h, 0:w]
+        _spin_mask[key] = (np.clip(rr - np.hypot(xx - cx, yy - cy), 0, 1.5) / 1.5)[..., None].astype(np.float32)
+    m = _spin_mask[key]
+    a = np.asarray(img.convert("RGB"))
+    ang = -(t * 360 * rpm / 60) % 360                     # clockwise, like a turntable
+    M = cv2.getRotationMatrix2D((cx, cy), ang, 1.0)
+    rot = cv2.warpAffine(a, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    return Image.fromarray((rot * m + a * (1 - m)).astype(np.uint8))
 
 def _frame_width(a, cap):
     """Outer lines of one side (a: lines x pixels x 3, outermost first) that belong to a frame: neutral

@@ -38,7 +38,9 @@ def render_slide(R, cov, aud, start, out):
     seg.astype("<f4").tofile(wav)
     side = min(cov.size)
     sq = cov.crop(((cov.width - side) // 2, (cov.height - side) // 2, (cov.width + side) // 2, (cov.height + side) // 2))
-    sq = sq.resize((1200, 1200), Image.LANCZOS)
+    sq = sq.resize((1080, 1080), Image.LANCZOS)
+    import coverlife
+    disc = coverlife.record_disc(sq)
     base = Image.new("RGB", (W, H), BG)
     text_block(ImageDraw.Draw(base), R)
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (W, H), "-r", str(FPS), "-i", "-",
@@ -48,9 +50,8 @@ def render_slide(R, cov, aud, start, out):
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     n = SEG * FPS
     for f in range(n):
-        z = 1 + 0.03 * f / n                                   # slow push-in, nothing else moves
-        im = base.copy()
-        im.paste(zoom_crop(sq, 1080, z), (0, 0))
+        im = base.copy()                                       # kein Zoom mehr (Nutzer, 02.12.26)
+        im.paste(coverlife.spin(sq, disc, f / FPS), (0, 0))
         if f == 15:
             im.save(out.replace(".mp4", ".jpg"), quality=90)
         pr.stdin.write(im.tobytes())
@@ -161,6 +162,8 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
     side = min(cov.size)
     sq = cov.convert("RGB").crop(((cov.width - side) // 2, (cov.height - side) // 2, (cov.width + side) // 2, (cov.height + side) // 2))
     sq = sq.resize((960, 960), Image.LANCZOS)
+    import coverlife
+    sq880, disc = sq.resize((880, 880), Image.LANCZOS), coverlife.record_disc(sq)
     title = ov.clean_title(R["t"])
     lab = R.get("l") if R.get("l") and not re.search(r"\.(com|co\.uk|net|fr|de|nl)$", R["l"], re.I) else ""
     gen = (R.get("gfull") or "").split(" · ")[0].split(" / ")[0].strip()
@@ -197,9 +200,8 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
            "-g", "60", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2", "-movflags", "+faststart", "-shortest", out]
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for f in range(n):
-        z = 1 + 0.04 * f / n                                   # slow push-in inside the frame
-        im = base.copy()
-        im.paste(zoom_crop(sq, 880, z), (100, 60))
+        im = base.copy()                                       # kein Zoom mehr, Cover immer ganz (Nutzer, 02.12.26)
+        im.paste(coverlife.spin(sq880, disc, f / FPS), (100, 60))   # Platten-Fotos drehen mit 33 1/3 rpm
         dd = ImageDraw.Draw(im)
         dd.rectangle([100, 1169, 100 + 880 * (f + 1) / n, 1175], fill=INK)
         for k in range(5):
@@ -233,6 +235,8 @@ def snack_slide(R, cov, aud, start, seg_s, out):
     side = min(cov.size)
     sq = cov.convert("RGB").crop(((cov.width - side) // 2, (cov.height - side) // 2, (cov.width + side) // 2, (cov.height + side) // 2))
     sq = sq.resize((960, 960), Image.LANCZOS)
+    import coverlife
+    sq880, disc = sq.resize((880, 880), Image.LANCZOS), coverlife.record_disc(sq)
     lab = R.get("l") if R.get("l") and not re.search(r"\.(com|co\.uk|net|fr|de|nl)$", R["l"], re.I) else ""
     base = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(base)
@@ -250,9 +254,8 @@ def snack_slide(R, cov, aud, start, seg_s, out):
            "-g", "60", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2", "-movflags", "+faststart", "-shortest", out]
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for f in range(n):
-        z = 1 + 0.04 * f / n
-        im = base.copy()
-        im.paste(zoom_crop(sq, 880, z), (100, 60))
+        im = base.copy()                                       # kein Zoom mehr, Cover immer ganz (Nutzer, 02.12.26)
+        im.paste(coverlife.spin(sq880, disc, f / FPS), (100, 60))   # Platten-Fotos drehen mit 33 1/3 rpm
         ImageDraw.Draw(im).rectangle([100, 1193, 100 + 880 * (f + 1) / n, 1199], fill=ink)
         if f == 15:
             im.save(out.replace(".mp4", ".jpg"), quality=90)
