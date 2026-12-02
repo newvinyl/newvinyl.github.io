@@ -98,11 +98,19 @@ def font_path(bold):
 
 FB, FR = font_path(True), font_path(False)
 FSYM = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+# Typo wie die Website seit 01.12.26: bold=True Archivo Black (Artist, Logo, Überschriften), bold=False Hanken Grotesk
+# (Label, Meta, Track), "title" Libre Baskerville Italic (Titel), "body" Libre Baskerville, "strong" Hanken Grotesk Bold (Shop, Kicker).
+_FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
+ROLE = {True: "ArchivoBlack-Regular.ttf", False: "HankenGrotesk-Medium.ttf", "title": "LibreBaskerville-Italic.ttf",
+        "body": "LibreBaskerville-Regular.ttf", "strong": "HankenGrotesk-Bold.ttf"}
+def role_path(bold):
+    p = os.path.join(_FD, ROLE.get(bold, ROLE[True]))
+    return p if os.path.exists(p) else (FR if bold is False else FB)
 _fc = {}
 def F(size, bold=True, sym=False):
     k = (size, bold, sym)
     if k not in _fc:
-        _fc[k] = ImageFont.truetype(FSYM if sym and os.path.exists(FSYM) else (FB if bold else FR), size)
+        _fc[k] = ImageFont.truetype(FSYM if sym and os.path.exists(FSYM) else role_path(bold), size)
     return _fc[k]
 
 # ---------------------------------------------------------------- selection

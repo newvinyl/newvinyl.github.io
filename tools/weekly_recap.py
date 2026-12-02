@@ -84,19 +84,21 @@ def find(G, want):
             return k, arr
     raise SystemExit("release not found: %s – %s" % (want["artist"], want["title"]))
 
-def base_frame(day, artist, title):
+def base_frame(day, artist, title, shop=""):
     """static layer: weekday, artist, title, site – cover goes in at y COV_Y"""
     img = Image.new("RGB", (W, H), YEL)
     d = ImageDraw.Draw(img)
     d.text((X0, 420), day, font=fit("WEDNESDAY", CW, 170), fill=INK, anchor="ls")   # same size every day
+    artist = artist.upper()                                   # Artist in Versalien wie auf der Website (01.12.26)
     fa = fit(artist, CW, 60, True, 40)
     y = COV_Y + CW + 82
     for ln in wrap(artist, fa, CW, 2):
         d.text((X0, y), ln, font=fa, fill=INK, anchor="ls"); y += int(fa.size * 1.12)
-    ft = F(48, False)
+    ft = F(46, "title")                                       # Titel Libre Baskerville kursiv
     for ln in wrap(title, ft, CW, 2):
         d.text((X0, y + 4), ln, font=ft, fill=INK, anchor="ls"); y += int(ft.size * 1.15)
-    d.text((X0 + CW, 1650), "monthlyvinyl.net", font=F(30), fill=INK, anchor="rs")
+    if shop:                                                  # Shop statt URL (Nutzer, 01.12.26)
+        d.text((X0 + CW, 1650), "Available at " + shop, font=F(30, "strong"), fill=INK, anchor="rs")
     return img
 
 COV_Y = 470
@@ -108,7 +110,7 @@ def title_frame(recs, want):
     d = ImageDraw.Draw(img)
     n = len(recs)
     if want.get("title_style", "row") == "row":
-        small = F(30)
+        small = F(30, "strong")                           # Kleintexte Hanken Grotesk (01.12.26)
         d.text((X0, 330), "WEEKLY", font=small, fill=INK, anchor="ls")
         d.text((X0 + CW, 330), want.get("week", ""), font=small, fill=INK, anchor="rs")
         big = fit(want.get("headline", "RECAP"), CW, 400, True, 100)
@@ -121,7 +123,6 @@ def title_frame(recs, want):
             img.paste(r["cover"].convert("RGB").resize((cs, cs), Image.LANCZOS), (x0 + i * cs, y))
         d.text((X0, y + cs + 60), want.get("range", ""), font=small, fill=INK, anchor="ls")
         d.text((X0 + CW, y + cs + 60), "%d RECORDS" % n, font=small, fill=INK, anchor="rs")
-        d.text((X0 + CW, 1650), "monthlyvinyl.net", font=small, fill=INK, anchor="rs")
         return img
     d.text((X0, 330), want.get("kicker", "WEEKLY"), font=F(46), fill=INK, anchor="ls")
     d.text((X0, 470), want.get("headline", "RECAP"), font=fit("WEDNESDAY", CW, 170), fill=INK, anchor="ls")
@@ -180,7 +181,7 @@ def main():
         mixes.append(digs.fade(digs.seg(aud, max(0.0, start), L), 0.15, XF if i < len(want["picks"]) - 1 else 0.8))
         artist = p.get("show_artist") or feat["a"]
         title = clean_title(p.get("show_title") or feat["t"])
-        recs.append(dict(day=p["day"].upper(), artist=artist, title=title, cover=cov, key=k,
+        recs.append(dict(day=p["day"].upper(), artist=artist, title=title, cover=cov, key=k, shop=p.get("shop") or feat.get("shop", ""),
                          src=cov.info.get("src", ""), cover_px=cov.width))
         digs.log("pick", p["day"], artist, "–", title, "| cover", cov.width, cov.info.get("src", ""))
     # audio: overlap XF between records
@@ -209,7 +210,7 @@ def main():
         enc.stdin.write(tb)
     poster_i = int(want.get("poster_index", 0))
     for i, r in enumerate(recs):
-        base = base_frame(r["day"], r["artist"], r["title"])
+        base = base_frame(r["day"], r["artist"], r["title"], r.get("shop", ""))
         cov = r["cover"].convert("RGB").resize((CW, CW), Image.LANCZOS)
         nf = int(round(seg_s * FPS))
         for f in range(nf):

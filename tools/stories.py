@@ -15,7 +15,8 @@ sys.path.insert(0, HERE)
 import coverlife, digs_oneview
 
 REL = "https://github.com/newvinyl/newvinyl.github.io/releases/download/"
-FB = os.path.join(HERE, "fonts", "texgyreheros-bold.otf"); FR = os.path.join(HERE, "fonts", "texgyreheros-regular.otf")
+FB = os.path.join(HERE, "fonts", "ArchivoBlack-Regular.ttf"); FR = os.path.join(HERE, "fonts", "LibreBaskerville-Italic.ttf")   # Typo wie Website (01.12.26)
+FK = os.path.join(HERE, "fonts", "HankenGrotesk-Bold.ttf")
 TWF = [p for p in ("/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf",
                    "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf") if os.path.exists(p)][0]
 Y, BG = (251, 237, 79), (13, 13, 13)
@@ -78,7 +79,7 @@ def records(day, work):
         it = (by.get(k) or [{}])[0]
         shop = next((x["shop"] for x in by.get(k, []) if x["shop"].startswith(e["shops"][i].split()[0])), it.get("shop", ""))
         a, ti = t.split(" – ", 1)
-        recs.append(dict(kick="TODAY'S DIGS", a=a, t=ti, cover=cov, src=vid, ss=i * seg + .9, dur=min(10, seg - 1),
+        recs.append(dict(kick="TODAY'S DIGS", a=a, t=ti, cover=cov, shop=shop, src=vid, ss=i * seg + .9, dur=min(10, seg - 1),
                          tags=handles(a, it.get("l", ""), shop)))
     try:
         c = json.load(open(get(REL + "carousel/carousel.json", os.path.join(work, "carousel.json"))))
@@ -89,7 +90,7 @@ def records(day, work):
             mp4 = get(REL + "carousel/" + s["video"], os.path.join(work, s["video"]))
             jpg = get(REL + "carousel/" + s["video"].replace(".mp4", ".jpg"), os.path.join(work, s["video"].replace(".mp4", ".jpg")))
             cov = Image.open(jpg).convert("RGB").crop((100, 60, 980, 940))      # cover position in genre_carousel slides
-            recs.append(dict(kick="FRESH TODAY", a=s["a"], t=s["t"], cover=cov, src=mp4, ss=0, dur=15,
+            recs.append(dict(kick="FRESH TODAY", a=s["a"], t=s["t"], cover=cov, shop=s["shop"], src=mp4, ss=0, dur=15,
                              tags=handles(s["a"], s.get("l", ""), s["shop"])))
     return recs
 
@@ -101,8 +102,9 @@ def render(recs, day, out):
         cov = r["cover"]; s = min(cov.size)
         cov = cov.crop(((cov.width - s) // 2, (cov.height - s) // 2, (cov.width + s) // 2, (cov.height + s) // 2))
         im.paste(cov.resize((S, S), Image.LANCZOS), (X0, Y0))
-        d.text((X0, 290), r["kick"] + "  ·  " + date_s, font=ImageFont.truetype(FB, 34), fill=Y, anchor="ls")
-        a = r["a"]; fa = fit(a, S, 84, FB); yb = Y0 + S + 100
+        d.text((X0, 290), r["kick"], font=ImageFont.truetype(FK, 34), fill=Y, anchor="ls")
+        d.text((X0 + S, 290), date_s, font=ImageFont.truetype(FK, 34), fill=Y, anchor="rs")   # Datum rechts, keine URL (01.12.26)
+        a = r["a"].upper(); fa = fit(a, S, 80, FB); yb = Y0 + S + 100
         if fa.size < 56 and " / " in a:                       # many artists: two lines instead of tiny type
             parts = a.split(" / "); m = (len(parts) + 1) // 2
             lines = [" / ".join(parts[:m]) + " /", " / ".join(parts[m:])]
@@ -111,8 +113,9 @@ def render(recs, day, out):
             yb += 64
         else:
             d.text((X0, yb), a, font=fa, fill=Y, anchor="ls")
-        d.text((X0, yb + 68), r["t"], font=fit(r["t"], S, 54, FR), fill=Y, anchor="ls")
-        d.text((X0, 1680), "monthlyvinyl.net", font=ImageFont.truetype(FB, 34), fill=Y, anchor="ls")
+        d.text((X0, yb + 68), r["t"], font=fit(r["t"], S, 50, FR), fill=Y, anchor="ls")
+        if r.get("shop"):                                       # «Available at» statt URL (Nutzer, 01.12.26)
+            d.text((X0, 1680), "Available at " + r["shop"], font=fit("Available at " + r["shop"], S, 34, FK), fill=Y, anchor="ls")
         rng = random.Random(day + str(k)); boxes, cs = [], []
         for h in r["tags"]:
             best = None
