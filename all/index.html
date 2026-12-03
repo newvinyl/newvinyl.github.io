@@ -423,10 +423,9 @@ body.playing .igbadge{bottom:calc(100px + env(safe-area-inset-bottom,0px))}
 </a>
 <div class="mini" id="mini" role="region" aria-label="Now playing">
   <div class="mseek" id="mseek" role="slider" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><i></i><b></b><em></em></div>
+  <button class="mt" id="mt" type="button"><b id="mtt"></b><span id="mta"></span></button>
   <button class="mpp" id="mpp" type="button" aria-label="Pause"><svg class="i-pa" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg><svg class="i-pl" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></button>
   <button class="mnx" id="mnx" type="button" aria-label="Next track"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 5v14l10.5-7zM16 5h3.5v14H16z"/></svg></button>
-  <button class="mt" id="mt" type="button"><b id="mtt"></b><span id="mta"></span></button>
-  <a class="mbag" id="mbag" href="/bag/" aria-label="Go to my bag and check out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9h18v11H3z"/><path d="M7 9V5h10v4"/></svg><span>Check out</span><b id="mbn"></b></a>
 </div>
 <audio id="au" preload="none"></audio>
 <script>
@@ -485,7 +484,7 @@ function addLabel(b,r){const on=inBag(r),so=r.out&&!on;b.classList.toggle("in",o
 function paintCard(c){const r=RECS[c.dataset.i];c.querySelectorAll(".add").forEach(b=>addLabel(b,r))}
 function paintBag(){
   document.querySelectorAll(".card").forEach(paintCard);
-  const mb=document.getElementById("mbag");document.getElementById("mbn").textContent=cart.length||"";mb.classList.toggle("has",cart.length>0);
+  const mb=document.getElementById("mbag");if(mb){document.getElementById("mbn").textContent=cart.length||"";mb.classList.toggle("has",cart.length>0)}
 }
 
 function build(data){
