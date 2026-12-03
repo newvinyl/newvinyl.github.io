@@ -1,5 +1,62 @@
 [
  {
+  "date": "2026-12-03",
+  "keys": [
+   "myrdal|universological w / dj sotofett mix",
+   "hercules & love affair|crossed lines – mr. fingers remixes",
+   "mata-hari|mata-hari"
+  ],
+  "titles": [
+   "Myrdal – Universological w / DJ Sotofett Mix",
+   "Hercules & Love Affair – Crossed Lines – Mr. Fingers Remixes",
+   "Mata-Hari – Mata-Hari"
+  ],
+  "shops": [
+   "Rubadub",
+   "Vinyl Underground",
+   "Bordello A Parigi"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261203.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 9,
+  "reels": [
+   {
+    "key": "faithless|insomnia (30th anniversary)",
+    "title": "Faithless – Insomnia (30th Anniversary)",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261203-1.mp4",
+    "look": "poster916 127 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261203-1.jpg"
+   },
+   {
+    "key": "who did this?|wdt-002",
+    "title": "Who Did This? – WDT-002",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261203-2.mp4",
+    "look": "poster916 117 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261203-2.jpg"
+   },
+   {
+    "key": "chris stussy|midtown playground",
+    "title": "Chris Stussy – Midtown Playground",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261203-3.mp4",
+    "look": "poster916 130 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261203-3.jpg"
+   }
+  ],
+  "reel": {
+   "key": "faithless|insomnia (30th anniversary)",
+   "title": "Faithless – Insomnia (30th Anniversary)",
+   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261203-1.mp4",
+   "look": "poster916 127 bpm",
+   "v": 23,
+   "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261203-1.jpg"
+  }
+ },
+ {
   "date": "2026-12-02",
   "keys": [
    "fred p.|someone remixed",
@@ -2822,24 +2879,5 @@
    "scheme": "PK",
    "v": 4
   }
- },
- {
-  "date": "2026-10-04",
-  "keys": [
-   "daniele baldelli & mattia dallara|cosmic voodoo - rite 3 ep",
-   "aprs|reclaim",
-   "the hacker & rein|we come alive"
-  ],
-  "titles": [
-   "Daniele Baldelli & Mattia Dallara – Cosmic Voodoo - Rite 3 EP",
-   "APRS – Reclaim",
-   "The Hacker & Rein – We Come Alive"
-  ],
-  "shops": [
-   "Clone",
-   "Redeye",
-   "Hardwax"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261004.mp4"
  }
 ]
