@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bag run test</title>
+<style>body{background:#111;color:#eee;font:15px/1.4 system-ui;padding:20px}button{display:block;margin:8px 0;padding:10px 14px;font:inherit;background:#e8c34a;border:0;cursor:pointer}pre{white-space:pre-wrap;color:#9c9}</style></head><body>
+<h1>Bag run test</h1><div id="b"></div><pre id="log"></pre>
+<script>
+const log=t=>{document.getElementById("log").textContent+=new Date().toISOString().slice(11,19)+" "+t+"\n"};
+const T={
+ "Clone 2":{steps:["https://clone.nl/cart/add/84233","https://clone.nl/cart/add/84823"],cart:"https://clone.nl/cart"},
+ "Diggers 2":{steps:["https://diggers.fr/?add-to-cart=207930","https://diggers.fr/?add-to-cart=207842"],cart:"https://diggers.fr/panier/"},
+ "Rush Hour 2":{steps:["https://www.rushhour.nl/rushhour/record/nojs/141563/add/commerce_order/1","https://www.rushhour.nl/rushhour/record/nojs/141770/add/commerce_order/1"],cart:"https://www.rushhour.nl/cart"},
+ "Decks 1":{steps:["https://www.decks.de/decks/rpc/toBasket.php?json=1&code=cre-5n"],cart:"https://www.decks.de/decks/order/warenkorb.php"},
+ "Juno 1":{steps:["https://www.juno.co.uk/cart/add/1186964/01/"],cart:"https://www.juno.co.uk/cart/"},
+ "Betinos 1":{steps:["https://www.betinos.com/cart/add/20332"],cart:"https://www.betinos.com/cart"},
+ "Side One 1":{steps:["https://www.sideone.pl/basketchange.php?product=48368&size=onesize&mode=1&number=1"],cart:"https://www.sideone.pl/basketedit.php?mode=1"},
+ "Ultrasuoni 1":{steps:["https://www.ultrasuonirecords.com/?add-to-cart=46478"],cart:"https://www.ultrasuonirecords.com/cart/"},
+ "Bordello 1":{steps:["https://bordelloaparigi.com/?add-to-cart=330917"],cart:"https://bordelloaparigi.com/cart/"},
+};
+async function run(name){const c=T[name],w=window.open(c.steps[0],"mv-"+name.split(" ")[0]);log(name+": opened "+(w?"ok":"BLOCKED"));if(!w)return;
+ for(const u of c.steps.slice(1).concat([c.cart])){await new Promise(r=>setTimeout(r,2800));log(name+": closed="+w.closed+" -> "+u.slice(0,60));if(w.closed){log(name+": LOST");return}w.location.href=u}
+ await new Promise(r=>setTimeout(r,2500));log(name+": done closed="+w.closed)}
+for(const k in T){const b=document.createElement("button");b.textContent=k;b.onclick=()=>run(k);document.getElementById("b").appendChild(b)}
+</script></body></html>
