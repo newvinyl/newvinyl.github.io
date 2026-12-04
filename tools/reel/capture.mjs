@@ -57,7 +57,7 @@ await cdp.send('Page.startScreencast', { format: 'jpeg', quality: 90, maxWidth: 
 // keep frames flowing even when idle: a 1px element that changes every frame
 await page.evaluate(() => { const d = document.createElement('i'); d.style.cssText = 'position:fixed;left:0;top:0;width:1px;height:1px;z-index:99999;pointer-events:none'; document.body.appendChild(d); let k = 0; const f = () => { d.style.background = (k ^= 1) ? 'rgba(13,13,13,.99)' : 'rgba(13,13,13,.98)'; requestAnimationFrame(f) }; f(); });
 await sleep(1200);
-const box = async sel => { const b = await page.locator(sel).first().boundingBox(); return b && { x: b.x, y: b.y, w: b.width, h: b.height } };
+const box = async sel => { const b = await page.locator(sel).first().boundingBox({ timeout: 3000 }).catch(() => null); return b && { x: b.x, y: b.y, w: b.width, h: b.height } };
 const tap = async (sel, name, extra) => { const b = await box(sel); log(name, b, extra); await page.locator(sel).first().tap(); };
 const scrollTo = async (y, ms) => page.evaluate(([y, ms]) => new Promise(res => { const y0 = scrollY, t0 = performance.now();
   const f = t => { const p = Math.min(1, (t - t0) / ms), e = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2; scrollTo(0, y0 + (y - y0) * e); p < 1 ? requestAnimationFrame(f) : res() }; requestAnimationFrame(f) }), [y, ms]);
@@ -105,7 +105,7 @@ const go = 'button.go[data-run]'; const has = await page.locator(go).count();
 if (has) { await page.evaluate(s => { const e = document.querySelector(s); scrollTo(0, scrollY + e.getBoundingClientRect().top - innerHeight * 0.55) }, go); await sleep(1200);
   log('go_pulse', await box(go)); await page.locator(go).first().evaluate(e => e.classList.add('mvpulse')); await sleep(850);
   const pop = ctx.waitForEvent('page', { timeout: 8000 }).catch(() => null);
-  await tap(go, 'go_tap'); const p2 = await pop; await sleep(2500); log('go_after', await box(go));
+  await tap(go, 'go_tap'); const p2 = await pop; for (let k = 0; k < 8; k++) { await sleep(1000); log('go_state', await box('.go'), { txt: await page.locator('.go').first().innerText().catch(() => '') }); }
   if (p2) { try { await p2.waitForLoadState('domcontentloaded', { timeout: 10000 }); await sleep(2500); await p2.screenshot({ path: `${OUT}/shop.jpg`, quality: 85 }); log('shop_url', null, { url: p2.url() }) } catch (e) { console.log('popup', e.message) } await p2.close(); }
 }
 await sleep(1500); log('end');

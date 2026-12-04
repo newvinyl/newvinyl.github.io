@@ -29,12 +29,13 @@ jobs:
       - name: Capture
         run: |
           mkdir -p /tmp/out && cp tools/reel/capture.mjs /tmp/pw/
-          cd /tmp/pw && OUT=/tmp/out node capture.mjs 2>&1 | tee /tmp/out/log.txt
+          cd /tmp/pw && OUT=/tmp/out node capture.mjs > /tmp/out/log.txt 2>&1 || true; cat /tmp/out/log.txt
           python3 $GITHUB_WORKSPACE/tools/reel/encode.py /tmp/out 2>&1 | tee -a /tmp/out/log.txt
       - name: Upload
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           gh release view reel-capture >/dev/null 2>&1 || gh release create reel-capture --prerelease --title "Reel capture" --notes "Raw screen captures for the explainer reel."
           cd /tmp/out && ls -la
