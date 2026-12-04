@@ -76,6 +76,11 @@ House und Techno halten sie eher. `choose()` in `tools/digs.py` stellt darum ein
 andere Nicht-Ambient-Platte) an den Anfang. In der Vorschau trotzdem prüfen; bei Bedarf Reihenfolge per
 `92h6fy/reel_request.json` (`keys` in gewünschter Reihenfolge) ändern und `digs.yml` mit `force: true` starten.
 
+**Immer drei verschiedene Labels (Nutzer, 04.12.26: «Zwei mal Nu Groove ist nicht sinnvoll»).** Die drei Platten im Digs
+stammen von drei unterschiedlichen Labels (`labels_distinct()` in `tools/digs.py`, «Nu Groove» = «Nu Groove Records»).
+In der Vorschau prüfen; bei Doppel per `92h6fy/reel_request.json` ersetzen und `digs.yml` mit `force: true` neu starten.
+Auch die Platte des Tages möglichst nicht vom selben Label wie eine Digs-Platte.
+
 **Neue Releases vor Nachpressungen (Nutzer, 24.11.26, gilt immer – Digs, Karussell, Snack, Wochenrückblick):**
 Reissues, Repress, Nachpressungen und Klassiker-Neuauflagen (z. B. AIR – Love 2, Egyptian Lover – Egypt, Egypt)
 nur nehmen, wenn es nicht genug neue Platten gibt. In der Vorschau jede Platte darauf prüfen; ist eine Nachpressung

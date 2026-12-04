@@ -50,6 +50,17 @@ def norm(s):
 def gkey(it):
     return norm(it.get("a")) + "|" + norm(it.get("t"))
 
+def labkey(it):
+    """label for the 'three different labels' rule (user, 04.12.26: twice Nu Groove in one digs makes no sense)"""
+    l = re.sub(r"[^a-z0-9]+", " ", norm(it.get("l")))
+    l = re.sub(r"\b(records?|recordings?|music|label|ltd|us|uk|france)\b", " ", l)
+    return " ".join(l.split())
+
+def labels_distinct(combo):
+    ls = [labkey(c["feat"]) for c in combo]
+    ls = [l for l in ls if l]
+    return len(ls) == len(set(ls))
+
 def short(shop):
     return SHORT.get(shop, shop)
 
@@ -303,7 +314,8 @@ def _choose(cands, banned, n=3):
         out = []
         while len(out) < n:
             taken = {c["key"] for c in out} | {norm(c["feat"]["a"]) for c in out} | {gkey(c["feat"]) for c in out}
-            rest = [c for c in pool if c["key"] not in taken and norm(c["feat"]["a"]) not in taken and gkey(c["feat"]) not in taken]
+            rest = [c for c in pool if c["key"] not in taken and norm(c["feat"]["a"]) not in taken and gkey(c["feat"]) not in taken
+                    and labels_distinct(out + [c])]
             if not rest:
                 return None
             fams, shops = {c["fam"] for c in out}, {c["shop"] for c in out}
@@ -311,7 +323,7 @@ def _choose(cands, banned, n=3):
         return out
     best, bk = None, None
     for combo in itertools.combinations(pool, 3):
-        if len({c["key"] for c in combo}) < 3:
+        if len({c["key"] for c in combo}) < 3 or not labels_distinct(combo):
             continue
         k = (len({c["fam"] for c in combo}), sum(c.get("vis", 0) for c in combo),
              len({c["shop"] for c in combo}), sum(c["score"] for c in combo))
