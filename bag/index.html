@@ -171,6 +171,10 @@ main#bag{display:flex;flex-direction:column;gap:30px;margin-top:20px;max-width:6
 .go span{display:flex;flex-direction:column;min-width:0;font:800 17px/1.2 var(--display)}
 .go span small{font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase}
 .go svg{width:22px;height:18px;flex:none}
+button.go{border:0;font:inherit;cursor:pointer;text-align:left}
+.go.run{opacity:.85}
+.spin{width:18px;height:18px;flex:none;border:2.6px solid currentColor;border-right-color:transparent;border-radius:50%;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
 .hint{margin:0;font-size:12.5px;color:var(--muted)}
 .again{all:unset;cursor:pointer;align-self:flex-start;font:500 12px var(--mono);color:var(--muted);text-decoration:underline}
 .it{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center}
@@ -269,6 +273,41 @@ function toLoc(cur,p,fx){const c=CODE[cur]||cur;if(p==null)return null;if(c===LO
 const symOf=c=>SYM[c]||(Object.keys(CODE).find(k=>CODE[k]===c)||c);
 
 const CART_URL={"Hardwax":"https://hardwax.com/basket/","Juno Records":"https://www.juno.co.uk/cart/","Phonica":"https://www.phonicarecords.com/checkout","Vinyl Underground":"https://www.vinylunderground.co.uk/cart"};
+// One click per shop (04.12.26): Shopify = one cart link; shops with add-to-cart links = one tab that fills the cart; rest = step by step in one tab
+const SHOPIFY={"Vinyl Underground":"https://www.vinylunderground.co.uk","Rubadub":"https://rubadub.co.uk"};
+const woo=(b,c)=>({a:r=>r.cid&&`${b}/?add-to-cart=${r.cid}`,c:b+c});
+const ADD={
+  "Clone":{a:r=>{const m=r.url.match(/item(\d+)\.html/);return m&&`https://clone.nl/cart/add/${m[1]}`},c:"https://clone.nl/cart"},
+  "Juno Records":{a:r=>{const m=r.url.match(/\/(\d+)-(\d+)\/?$/);return m&&`https://www.juno.co.uk/cart/add/${m[1]}/${m[2]}/`},c:"https://www.juno.co.uk/cart/"},
+  "Decks.de":{a:r=>{const m=r.url.match(/\[([^\]\/]+)\]\/?$/);return m&&`https://www.decks.de/decks/rpc/toBasket.php?json=1&code=${encodeURIComponent(m[1])}`},c:"https://www.decks.de/decks/order/warenkorb.php"},
+  "Betino's":{a:r=>{const m=r.url.match(/disque\/(\d+)/);return m&&`https://www.betinos.com/cart/add/${m[1]}`},c:"https://www.betinos.com/cart"},
+  "Side One":{a:r=>{const m=r.url.match(/product-pol-(\d+)-/);return m&&`https://www.sideone.pl/basketchange.php?product=${m[1]}&size=onesize&mode=1&number=1`},c:"https://www.sideone.pl/basketedit.php?mode=1"},
+  "Rush Hour":{a:r=>r.cid&&`https://www.rushhour.nl/rushhour/record/nojs/${r.cid}/add/commerce_order/1`,c:"https://www.rushhour.nl/cart"},
+  "Diggers.fr":woo("https://diggers.fr","/panier/"),"Bordello A Parigi":woo("https://bordelloaparigi.com","/cart/"),
+  "Ultrasuoni":woo("https://www.ultrasuonirecords.com","/cart/"),"Divert Records":woo("https://www.divertrecords.sk","/cart")};
+const addUrl=(S,r)=>{try{return ADD[S.shop]&&ADD[S.shop].a(r)||null}catch(e){return null}};
+const tabName=S=>"mv-"+S.shop.toLowerCase().replace(/[^a-z0-9]+/g,"-");
+const STEP=2800,RUN={};  // RUN[shop] = {i,n,state:"run"|"done"|"lost"}
+const ARROW=`<svg viewBox="0 0 18 14"><path d="M1 7h14M10 1.5 15.5 7 10 12.5" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>`;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function shopifyRun(S,rs){
+  const w=window.open("",tabName(S));if(!w)return;
+  RUN[S.shop]={i:0,n:rs.length,state:"run"};render();
+  const base=SHOPIFY[S.shop],ids=[];
+  for(const r of rs){try{const h=r.url.split("/products/")[1].split(/[?#/]/)[0];const j=await fetch(`${base}/products/${h}.js`).then(x=>x.json());const v=(j.variants||[]).find(v=>v.available)||(j.variants||[])[0];if(v)ids.push(v.id+":1")}catch(e){}}
+  w.location.href=ids.length?`${base}/cart/${ids.join(",")}`:`${base}/cart`;
+  rs.forEach(r=>opened.add(r.key));save();RUN[S.shop]={i:rs.length,n:rs.length,state:"done"};
+  track("Cart run",{shop:S.shop,n:rs.length,kind:"shopify"});render()}
+async function linkRun(S,rs){
+  const todo=rs.filter(r=>!opened.has(r.key)&&addUrl(S,r));if(!todo.length)return;
+  const w=window.open(addUrl(S,todo[0]),tabName(S));if(!w)return;
+  opened.add(todo[0].key);save();RUN[S.shop]={i:1,n:todo.length,state:"run"};render();
+  track("Cart run",{shop:S.shop,n:todo.length,kind:"links"});
+  for(const r of todo.slice(1)){await sleep(STEP);if(w.closed){RUN[S.shop].state="lost";render();return}
+    w.location.href=addUrl(S,r);opened.add(r.key);save();RUN[S.shop].i++;render()}
+  await sleep(STEP);if(w.closed){RUN[S.shop].state="lost";render();return}
+  if(rs.every(r=>opened.has(r.key)))w.location.href=ADD[S.shop].c;
+  RUN[S.shop].state="done";render()}
 const HUES=["#d6a3d8","#b9d8a3","#e8c34a","#83b59d","#f0c98f","#f0a060","#a3c4e8","#e07a62"];
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -303,17 +342,23 @@ function render(){
   shops.forEach(({S,rs})=>{
     const sum=rs.reduce((a,r)=>a+(r.p||0),0),next=rs.find(r=>!opened.has(r.key)),done=rs.length-rs.filter(r=>!opened.has(r.key)).length;
     const sec=document.createElement("section");sec.className="shop";
-    sec.innerHTML=`<div class="sh"><b>${esc(S.shop)}</b><span>${rs.length} ${rs.length>1?"records":"record"}${sum?" · "+fmtL(S.cur,sum):""}</span></div>
-      ${next?`<a class="go" href="${esc(next.url)}" target="_blank" rel="noopener" data-k="${esc(next.key)}"><span><small>${done?`Next · ${done+1} of ${rs.length}`:`Check out at ${esc(S.shop)}`}</small>${esc(next.a)} – ${esc(next.t)}</span><svg viewBox="0 0 18 14"><path d="M1 7h14M10 1.5 15.5 7 10 12.5" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></a>
-        <p class="hint">${rs.length>1?`Opens each record at ${esc(S.shop)}. Add it to the basket there, come back, tap again.`:`Opens the record at ${esc(S.shop)}. Add it to the basket and check out there.`}</p>`
-      :`${CART_URL[S.shop]?`<a class="go" href="${CART_URL[S.shop]}" target="_blank" rel="noopener"><span><small>All opened</small>Go to ${esc(S.shop)} checkout</span><svg viewBox="0 0 18 14"><path d="M1 7h14M10 1.5 15.5 7 10 12.5" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></a>`:`<p class="hint">All records opened. Check out in the ${esc(S.shop)} tab.</p>`}<button class="again" type="button">Start over</button>`}`;
+    const R=RUN[S.shop],nm=tabName(S),canAll=rs.filter(r=>!opened.has(r.key)&&addUrl(S,r)).length;
+    let act;
+    if(R&&R.state==="run")act=`<div class="go run"><span><small>Filling your ${esc(S.shop)} cart</small>${R.i} of ${R.n} records</span><i class="spin"></i></div><p class="hint">One tab, one record every few seconds. Keep this page open.</p>`;
+    else if(SHOPIFY[S.shop])act=`<button class="go" type="button" data-run="shopify"><span><small>${R&&R.state==="done"?"Checkout opened · tap to open again":"One click"}</small>Check out ${rs.length>1?rs.length+" records":"1 record"} at ${esc(S.shop)}</span>${ARROW}</button><p class="hint">All records go straight into one ${esc(S.shop)} checkout.</p>`;
+    else if(canAll>1)act=`<button class="go" type="button" data-run="links"><span><small>One click</small>Put ${canAll} records in your ${esc(S.shop)} cart</span>${ARROW}</button><p class="hint">Opens one ${esc(S.shop)} tab and adds them all. Takes a few seconds.</p>`;
+    else if(next){const au=addUrl(S,next);act=`<a class="go" href="${esc(au||next.url)}" target="${nm}" data-k="${esc(next.key)}"><span><small>${au?(done?`Add next · ${done+1} of ${rs.length}`:`Add to your ${esc(S.shop)} cart`):(done?`Next · ${done+1} of ${rs.length}`:`Check out at ${esc(S.shop)}`)}</small>${esc(next.a)} – ${esc(next.t)}</span>${ARROW}</a>
+        <p class="hint">${R&&R.state==="lost"?`The ${esc(S.shop)} tab was closed. Tap to go on.`:au?`Goes straight into your ${esc(S.shop)} cart, in one tab.`:rs.length>1?`Opens each record at ${esc(S.shop)}, always in the same tab. Add it to the basket there, come back, tap again.`:`Opens the record at ${esc(S.shop)}. Add it to the basket and check out there.`}</p>`}
+    else{const cu=(ADD[S.shop]&&ADD[S.shop].c)||CART_URL[S.shop];act=`${cu?`<a class="go" href="${cu}" target="${nm}"><span><small>${R&&R.state==="done"?`${R.n} ${R.n>1?"records":"record"} added`:"All opened"}</small>Open your ${esc(S.shop)} cart</span>${ARROW}</a>`:`<p class="hint">All records opened. Check out in the ${esc(S.shop)} tab.</p>`}<button class="again" type="button">Start over</button>`}
+    sec.innerHTML=`<div class="sh"><b>${esc(S.shop)}</b><span>${rs.length} ${rs.length>1?"records":"record"}${sum?" · "+fmtL(S.cur,sum):""}</span></div>${act}`;
+    const rb=sec.querySelector("[data-run]");if(rb)rb.onclick=()=>rb.dataset.run==="shopify"?shopifyRun(S,rs):linkRun(S,rs);
     rs.forEach((r,ri)=>{const row=document.createElement("div");row.className="it"+(opened.has(r.key)?" done":"");
-      row.innerHTML=`<a class="th" href="${esc(r.url)}" target="_blank" rel="noopener" data-k="${esc(r.key)}" style="background:${HUES[(r.a||"").length%HUES.length]}">${r.cover?`<img src="${esc(hiRes(r.cover))}" alt="" loading="lazy" onerror="this.remove()">`:""}</a>
+      row.innerHTML=`<a class="th" href="${esc(r.url)}" target="${tabName(S)}" data-k="${esc(r.key)}" style="background:${HUES[(r.a||"").length%HUES.length]}">${r.cover?`<img src="${esc(hiRes(r.cover))}" alt="" loading="lazy" onerror="this.remove()">`:""}</a>
         <div class="tx"><b>${esc(r.a)}</b><span>${esc(r.t)}</span><small>${esc(r.l)}${r.cat?" · "+esc(r.cat):""}</small></div>
         <div class="pz"><b>${fmtL(S.cur,r.p)}</b><button class="rm" type="button" aria-label="Remove ${esc(r.a)} – ${esc(r.t)}">Remove</button></div>`;
       row.querySelector(".rm").onclick=()=>{cart=cart.filter(k=>k!==r.key);save();track("Remove from bag");render()};
       sec.appendChild(row)});
-    const ag=sec.querySelector(".again");if(ag)ag.onclick=()=>{rs.forEach(r=>opened.delete(r.key));save();render()};
+    const ag=sec.querySelector(".again");if(ag)ag.onclick=()=>{rs.forEach(r=>opened.delete(r.key));delete RUN[S.shop];save();render()};
     m.appendChild(sec);
   });
   m.querySelectorAll("a[data-k]").forEach(a=>a.addEventListener("click",()=>{opened.add(a.dataset.k);save();track("Shop click",{shop:a.dataset.k.split("|")[0],where:"bag"});setTimeout(render,80)}));

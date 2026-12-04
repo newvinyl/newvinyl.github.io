@@ -162,7 +162,7 @@ Pages per shop (only those that are in the saved files are read; "next page" = t
   Divert Records (Bratislava, SK), Ultrasuoni (Rome, IT), Rubadub (Glasgow, UK, £). For each entry: if the shop does not exist in releases.json yet, add it (after the last shop
   before OYE Records) as {"shop", "where", "country", "cur", "items": []} from the index. Then add every item whose url
   is not yet in that shop (also skip it if the same artist + title is already in that shop), with "m" and
-  "first_seen" as usual; for existing urls update "p" and "st". Take the items as they are – do not change their
+  "first_seen" as usual; for existing urls update "p" and "st", and copy "cid" if the existing item has none ("cid" = the shop's cart id, used by the bag's one-click checkout; never remove it). Take the items as they are – do not change their
   genres, tracks or covers. If index.json is missing, not from today, or a shop entry has "error", skip that shop for
   today and name it in the final message. These items already have direct mp3 tracks where the shop offers them;
   items without tracks go through step 6 like all others.

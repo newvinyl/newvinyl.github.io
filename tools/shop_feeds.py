@@ -281,7 +281,7 @@ def feed_bordello(fetch):
             pass
         status = " ".join(at.get("Status", [])).lower()
         out.append({"a": (at.get("Artist") or [artist])[0], "t": t, "l": (at.get("Label") or [""])[0], "cat": p.get("sku") or "",
-                    "f": fmt_of(" ".join(at.get("Format", []))), "p": _price(p), "g": g, "url": p["permalink"],
+                    "f": fmt_of(" ".join(at.get("Format", []))), "p": _price(p), "g": g, "url": p["permalink"], "cid": p["id"],
                     "cover": (p.get("images") or [{}])[0].get("src", ""), "tr": trs,
                     "st": "pre" if "upcoming" in status else ("in" if p.get("is_in_stock") else "out")})
     return out
@@ -319,7 +319,7 @@ def feed_diggers(fetch):
             pass
         status = " ".join(at.get("Statut", [])).lower()
         out.append({"a": artist, "t": t, "l": label, "cat": p.get("sku") or "", "f": fmt_of(" ".join(at.get("Formats", []))),
-                    "p": _price(p), "g": g, "url": p["permalink"], "cover": (p.get("images") or [{}])[0].get("src", ""), "tr": trs,
+                    "p": _price(p), "g": g, "url": p["permalink"], "cid": p["id"], "cover": (p.get("images") or [{}])[0].get("src", ""), "tr": trs,
                     "st": "pre" if "coming" in status else ("in" if p.get("is_in_stock") else "out")})
     return out
 
@@ -457,7 +457,7 @@ def feed_divert(fetch):
         except Exception:
             pass
         out.append({"a": a, "t": t, "l": (at.get("Label") or [""])[0], "cat": (at.get("Catalog") or [p.get("sku") or ""])[0],
-                    "f": fmt_of(fmt.replace(" ", "")) or fmt_of(fmt), "p": _price(p), "g": g, "url": p["permalink"],
+                    "f": fmt_of(fmt.replace(" ", "")) or fmt_of(fmt), "p": _price(p), "g": g, "url": p["permalink"], "cid": p["id"],
                     "cover": (p.get("images") or [{}])[0].get("src", ""), "tr": trs, "st": "in" if p.get("is_in_stock") else "out"})
     return out
 
@@ -490,7 +490,7 @@ def feed_ultrasuoni(fetch):
             pass
         lab = (at.get("Label") or [""])[0]
         out.append({"a": a, "t": t, "l": lab.title() if lab.islower() or lab.isupper() else lab,
-                    "cat": "", "f": fmt_of(fmt), "p": _price(p), "g": g, "url": p["permalink"], "cover": (p.get("images") or [{}])[0].get("src", ""),
+                    "cat": "", "f": fmt_of(fmt), "p": _price(p), "g": g, "url": p["permalink"], "cid": p["id"], "cover": (p.get("images") or [{}])[0].get("src", ""),
                     "tr": trs, "st": "pre" if "Upcoming" in cats else ("in" if p.get("is_in_stock") else "out")})
     return out
 
