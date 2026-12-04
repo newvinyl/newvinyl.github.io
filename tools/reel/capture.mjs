@@ -7,7 +7,7 @@ const SLOW = 0.25; // page animations run at quarter speed so screenshots keep u
 const sleep = ms => new Promise(r => setTimeout(r, ms / SLOW));
 const now = () => Date.now() / 1000;
 const T0 = Date.now() / 1000;
-const ev = []; const log = (name, box = null, extra = {}) => { ev.push({ t: now(), name, box, ...extra }); console.log(name, JSON.stringify(box), JSON.stringify(extra)); };
+const ev = []; const log = (name, box = null, extra = {}) => { ev.push({ t: now(), name, box, ...extra }); console.log(new Date().toISOString(), name, JSON.stringify(box), JSON.stringify(extra)); };
 
 const browser = await chromium.launch();
 const ctx = await browser.newContext({ viewport: { width: VW, height: VH }, deviceScaleFactor: DPR, isMobile: true, hasTouch: true,
@@ -54,6 +54,9 @@ await page.reload({ waitUntil: 'networkidle' }); await sleep(2500);
 const cdp = await ctx.newCDPSession(page); let fn = 0; const frames = []; let rec = true;
 const slow = () => cdp.send('Animation.enable').then(() => cdp.send('Animation.setPlaybackRate', { playbackRate: SLOW })).catch(e => console.log('rate', e.message));
 await slow(); page.on('load', () => slow());
+const dump = () => fs.writeFileSync(`${OUT}/timeline.json`, JSON.stringify({ slow: SLOW, pick, vw: VW, vh: VH, dpr: DPR, frames, events: ev }, null, 1));
+process.on('SIGTERM', () => { console.log('SIGTERM, frames', fn); dump(); process.exit(0); });
+setInterval(() => console.log('frames', fn, new Date().toISOString()), 15000);
 const loop = (async () => { while (rec) { const t1 = now(); try { const r = await Promise.race([cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 88, optimizeForSpeed: true }), new Promise((_, j) => setTimeout(() => j(new Error('shot timeout')), 3000))]);
   const name = String(fn++).padStart(5, '0') + '.jpg'; fs.writeFileSync(`${OUT}/frames/${name}`, Buffer.from(r.data, 'base64')); frames.push({ name, t: (t1 + now()) / 2 }); } catch (e) { await new Promise(r => setTimeout(r, 30)) } } })();
 await sleep(1200);
@@ -110,5 +113,5 @@ if (has) { await page.evaluate(s => { const e = document.querySelector(s); scrol
 }
 await sleep(1500); log('end');
 rec = false; await Promise.race([loop, new Promise(r => setTimeout(r, 5000))]);
-fs.writeFileSync(`${OUT}/timeline.json`, JSON.stringify({ slow: SLOW, pick, vw: VW, vh: VH, dpr: DPR, frames, events: ev }, null, 1));
+dump();
 await browser.close(); process.exit(0);

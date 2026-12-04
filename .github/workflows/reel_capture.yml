@@ -29,8 +29,8 @@ jobs:
       - name: Capture
         run: |
           mkdir -p /tmp/out && cp tools/reel/capture.mjs /tmp/pw/
-          cd /tmp/pw && OUT=/tmp/out node capture.mjs > /tmp/out/log.txt 2>&1 || true; cat /tmp/out/log.txt
-          python3 $GITHUB_WORKSPACE/tools/reel/encode.py /tmp/out 2>&1 | tee -a /tmp/out/log.txt
+          cd /tmp/pw && OUT=/tmp/out timeout 600 node capture.mjs > /tmp/out/log.txt 2>&1 || true; cat /tmp/out/log.txt
+          timeout 900 python3 $GITHUB_WORKSPACE/tools/reel/encode.py /tmp/out 2>&1 | tee -a /tmp/out/log.txt
       - name: Upload
         if: always()
         env:
