@@ -1,0 +1,41 @@
+name: Reel capture
+
+# Records the mobile site for the explainer reel (tools/reel). Runs only on the reel work branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: [tools/reel/**, .github/workflows/reel_capture.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reel-capture
+  cancel-in-progress: true
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          timeout 180 sudo apt-get update -qq || true
+          timeout 300 sudo apt-get install -y -qq ffmpeg >/dev/null || true
+          if ! command -v ffmpeg >/dev/null; then pip install -q imageio-ffmpeg; sudo ln -sf "$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg; fi
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1 && npx playwright install --with-deps chromium >/dev/null
+      - name: Capture
+        run: |
+          mkdir -p /tmp/out && cp tools/reel/capture.mjs /tmp/pw/
+          cd /tmp/pw && OUT=/tmp/out node capture.mjs 2>&1 | tee /tmp/out/log.txt
+          python3 $GITHUB_WORKSPACE/tools/reel/encode.py /tmp/out 2>&1 | tee -a /tmp/out/log.txt
+      - name: Upload
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view reel-capture >/dev/null 2>&1 || gh release create reel-capture --prerelease --title "Reel capture" --notes "Raw screen captures for the explainer reel."
+          cd /tmp/out && ls -la
+          gh release upload reel-capture --clobber $(ls log.txt timeline.json capture.mp4 shop.jpg 2>/dev/null)
