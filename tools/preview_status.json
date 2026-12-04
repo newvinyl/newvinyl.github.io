@@ -128,11 +128,11 @@
    "none": 4
   }
  },
- "pages_checked": 92,
- "new_from_shop_pages": 21,
- "copied_from_other_shop": 1,
+ "pages_checked": 0,
+ "new_from_shop_pages": 0,
+ "copied_from_other_shop": 0,
  "broken_clips_removed": 2,
- "clips_verified": 13688,
+ "clips_verified": 13687,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -203,7 +203,7 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 2624,
+   "clips": 2623,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
