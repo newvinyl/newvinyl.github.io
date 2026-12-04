@@ -287,7 +287,7 @@ const ADD={
   "Ultrasuoni":woo("https://www.ultrasuonirecords.com","/cart/"),"Divert Records":woo("https://www.divertrecords.sk","/cart")};
 const addUrl=(S,r)=>{try{return ADD[S.shop]&&ADD[S.shop].a(r)||null}catch(e){return null}};
 const tabName=S=>"mv-"+S.shop.toLowerCase().replace(/[^a-z0-9]+/g,"-");
-const STEP=2800,RUN={};  // RUN[shop] = {i,n,state:"run"|"done"|"lost"}
+const RUN={};  // RUN[shop] = {i,n,state:"run"|"done"|"lost"}
 const ARROW=`<svg viewBox="0 0 18 14"><path d="M1 7h14M10 1.5 15.5 7 10 12.5" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>`;
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function shopifyRun(S,rs){
@@ -298,14 +298,19 @@ async function shopifyRun(S,rs){
   w.location.href=ids.length?`${base}/cart/${ids.join(",")}`:`${base}/cart`;
   rs.forEach(r=>opened.add(r.key));save();RUN[S.shop]={i:rs.length,n:rs.length,state:"done"};
   track("Cart run",{shop:S.shop,n:rs.length,kind:"shopify"});render()}
+// Adaptive speed: the shop tab is ours (same origin) until the shop's answer arrives, then it turns cross-origin = record is in the cart
+const isOurs=w=>{try{return !!w.document}catch(e){return false}};
+async function until(f,ms){const t=Date.now();while(!f()&&Date.now()-t<ms)await sleep(40)}
 async function linkRun(S,rs){
   const todo=rs.filter(r=>!opened.has(r.key)&&addUrl(S,r));if(!todo.length)return;
   const w=window.open(addUrl(S,todo[0]),tabName(S));if(!w)return;
-  opened.add(todo[0].key);save();RUN[S.shop]={i:1,n:todo.length,state:"run"};render();
+  RUN[S.shop]={i:0,n:todo.length,state:"run"};render();
   track("Cart run",{shop:S.shop,n:todo.length,kind:"links"});
-  for(const r of todo.slice(1)){await sleep(STEP);if(w.closed){RUN[S.shop].state="lost";render();return}
-    w.location.href=addUrl(S,r);opened.add(r.key);save();RUN[S.shop].i++;render()}
-  await sleep(STEP);if(w.closed){RUN[S.shop].state="lost";render();return}
+  for(let k=0;k<todo.length;k++){
+    if(k){if(w.closed)break;w.location.href="about:blank";await until(()=>isOurs(w),1500);w.location.href=addUrl(S,todo[k])}
+    await until(()=>w.closed||!isOurs(w),9000);if(w.closed)break;
+    opened.add(todo[k].key);save();RUN[S.shop].i=k+1;render()}
+  if(w.closed){RUN[S.shop].state="lost";render();return}
   if(rs.every(r=>opened.has(r.key)))w.location.href=ADD[S.shop].c;
   RUN[S.shop].state="done";render()}
 const HUES=["#d6a3d8","#b9d8a3","#e8c34a","#83b59d","#f0c98f","#f0a060","#a3c4e8","#e07a62"];
@@ -344,9 +349,9 @@ function render(){
     const sec=document.createElement("section");sec.className="shop";
     const R=RUN[S.shop],nm=tabName(S),canAll=rs.filter(r=>!opened.has(r.key)&&addUrl(S,r)).length;
     let act;
-    if(R&&R.state==="run")act=`<div class="go run"><span><small>Filling your ${esc(S.shop)} cart</small>${R.i} of ${R.n} records</span><i class="spin"></i></div><p class="hint">One tab, one record every few seconds. Keep this page open.</p>`;
+    if(R&&R.state==="run")act=`<div class="go run"><span><small>Filling your ${esc(S.shop)} cart</small>${R.i} of ${R.n} records</span><i class="spin"></i></div><p class="hint">One tab, one record after the other. Keep this page open.</p>`;
     else if(SHOPIFY[S.shop])act=`<button class="go" type="button" data-run="shopify"><span><small>${R&&R.state==="done"?"Checkout opened · tap to open again":"One click"}</small>Check out ${rs.length>1?rs.length+" records":"1 record"} at ${esc(S.shop)}</span>${ARROW}</button><p class="hint">All records go straight into one ${esc(S.shop)} checkout.</p>`;
-    else if(canAll>1)act=`<button class="go" type="button" data-run="links"><span><small>One click</small>Put ${canAll} records in your ${esc(S.shop)} cart</span>${ARROW}</button><p class="hint">Opens one ${esc(S.shop)} tab and adds them all. Takes a few seconds.</p>`;
+    else if(canAll>1)act=`<button class="go" type="button" data-run="links"><span><small>One click</small>Put ${canAll} records in your ${esc(S.shop)} cart</span>${ARROW}</button><p class="hint">Opens one ${esc(S.shop)} tab and adds them all.</p>`;
     else if(next){const au=addUrl(S,next);act=`<a class="go" href="${esc(au||next.url)}" target="${nm}" data-k="${esc(next.key)}"><span><small>${au?(done?`Add next · ${done+1} of ${rs.length}`:`Add to your ${esc(S.shop)} cart`):(done?`Next · ${done+1} of ${rs.length}`:`Check out at ${esc(S.shop)}`)}</small>${esc(next.a)} – ${esc(next.t)}</span>${ARROW}</a>
         <p class="hint">${R&&R.state==="lost"?`The ${esc(S.shop)} tab was closed. Tap to go on.`:au?`Goes straight into your ${esc(S.shop)} cart, in one tab.`:rs.length>1?`Opens each record at ${esc(S.shop)}, always in the same tab. Add it to the basket there, come back, tap again.`:`Opens the record at ${esc(S.shop)}. Add it to the basket and check out there.`}</p>`}
     else{const cu=(ADD[S.shop]&&ADD[S.shop].c)||CART_URL[S.shop];act=`${cu?`<a class="go" href="${cu}" target="${nm}"><span><small>${R&&R.state==="done"?`${R.n} ${R.n>1?"records":"record"} added`:"All opened"}</small>Open your ${esc(S.shop)} cart</span>${ARROW}</a>`:`<p class="hint">All records opened. Check out in the ${esc(S.shop)} tab.</p>`}<button class="again" type="button">Start over</button>`}
