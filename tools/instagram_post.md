@@ -177,7 +177,10 @@ Previews and prices for all new releases: monthlyvinyl.net
 ```
 **Markierungen** auf jeder Slide: Artist(s), Remixer des Tracks, Label, Shop (max. 20 insgesamt, Priorität wie Schritt 2).
 
-**Mitautoren (Collab):** Artist, Label und Shop (Nutzer, 25.11.26: «wenn nur einer der drei annimmt, haben wir gewonnen»; max. 3 Konten: 1 Artist, Label, Shop; fehlt eines, weiterer Artist/Remixer) als Mitautoren einladen – nehmen sie an, erscheint
+**Mitautoren (Collab):** NIE Shops einladen (Nutzer, 04.12.26: «wir laden die Shops zukünftig nicht mehr zum Collab ein,
+nur noch Artists und Labels etc.»). Eingeladen werden max. 3 Konten aus Artist(s), Label, Remixer, Cover-Designer
+(Vorrang: Artist, Label, dann weiterer Artist/Remixer). Shops werden weiterhin markiert und in der Caption erwähnt.
+Als Mitautoren einladen – nehmen sie an, erscheint
 der Beitrag auch auf ihrem Profil. In der Vorschau angeben: «Mitautor-Einladung an: @…»; das OK des Nutzers gilt auch dafür.
 Der Konnektor kennt das Feld nicht, darum den Karussell-Container direkt anlegen (Workbench):
 `proxy_execute("POST", "/17841462137037853/media", "instagram", body={"media_type": "CAROUSEL", "children": "<id1>,<id2>,…",
@@ -192,7 +195,8 @@ ankamen, lässt sich über die Schnittstelle NICHT lesen (Feld `collaborators` e
 
 ### Shop-Karussell (Nutzer, 25.11.26: «wir machen beides») – täglich zusätzlich, nach der Platte des Tages
 
-Bis zu 10 frische Platten, die alle im **selben Shop** erhältlich sind; der Shop wird als Mitautor eingeladen.
+Bis zu 10 frische Platten, die alle im **selben Shop** erhältlich sind. **Seit 04.12.26 wird der Shop NICHT mehr als
+Mitautor eingeladen** (Nutzer); höchstens Artists/Labels der Platten (max. 3), sonst ohne Mitautoren. Der Shop wird nur markiert.
 1. `python3 tools/shop_carousel.py --skip "<key der Platte des Tages>"` listet die Shops von heute (nur Shops mit Konto in
    `shop_instagram.json`), zuerst die, die in den letzten 3 Shop-Karussells nicht dran waren, dann nach Anzahl neuer Platten.
    Den obersten Shop mit mindestens 3 Platten nehmen; gibt es keinen, kein Shop-Karussell.
@@ -206,7 +210,7 @@ Bis zu 10 frische Platten, die alle im **selben Shop** erhältlich sind; der Sho
    Platte des Tages fertig ist (die Action bricht laufende Läufe ab).
 4. Caption wie in Abschnitt 5 («Fresh today at @shop: <n> new records, swipe to listen →», Liste, Artists,
    «Available at @shop», monthlyvinyl.net, Hashtags). Markierungen pro Slide: Artist, Label; der Shop auf Slide 1.
-   Mitautor: nur der Shop (`"collaborators": ["<shop-handle>"]`). Vorschau mit «Mitautor-Einladung an: @shop», OK abwarten.
+   Mitautoren: keine Shops (seit 04.12.26), nur Artists/Labels. Vorschau mit «Mitautor-Einladung an: @…» bzw. «keine», OK abwarten.
 
 **Today's Digs im Test:** die Platte mit dem bekanntesten markierbaren Artist steht vorne (`known_first()` in
 `tools/digs.py`, nie Ambient). Nur prüfen, nichts von Hand umstellen.
