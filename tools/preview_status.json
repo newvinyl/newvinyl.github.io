@@ -1,15 +1,15 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "total": {
-  "records": 3407,
-  "tracks": 3308,
-  "clip": 12,
+  "records": 3503,
+  "tracks": 3405,
+  "clip": 11,
   "none": 87
  },
  "shops": {
   "Hardwax": {
-   "records": 200,
-   "tracks": 199,
+   "records": 211,
+   "tracks": 210,
    "clip": 0,
    "none": 1
   },
@@ -20,32 +20,32 @@
    "none": 0
   },
   "Decks.de": {
-   "records": 16,
+   "records": 17,
    "tracks": 14,
    "clip": 0,
-   "none": 2
+   "none": 3
   },
   "Clone": {
-   "records": 364,
-   "tracks": 364,
+   "records": 385,
+   "tracks": 385,
    "clip": 0,
    "none": 0
   },
   "Redeye Records": {
-   "records": 843,
-   "tracks": 818,
+   "records": 850,
+   "tracks": 825,
    "clip": 5,
    "none": 20
   },
   "Yoyaku": {
-   "records": 179,
-   "tracks": 177,
+   "records": 191,
+   "tracks": 189,
    "clip": 0,
    "none": 2
   },
   "Kompakt": {
-   "records": 80,
-   "tracks": 78,
+   "records": 86,
+   "tracks": 84,
    "clip": 0,
    "none": 2
   },
@@ -57,19 +57,19 @@
   },
   "Deejay.de": {
    "records": 188,
-   "tracks": 158,
-   "clip": 7,
+   "tracks": 159,
+   "clip": 6,
    "none": 23
   },
   "Vinyl Underground": {
-   "records": 360,
-   "tracks": 354,
+   "records": 373,
+   "tracks": 368,
    "clip": 0,
-   "none": 6
+   "none": 5
   },
   "Syncrophone": {
-   "records": 79,
-   "tracks": 79,
+   "records": 88,
+   "tracks": 88,
    "clip": 0,
    "none": 0
   },
@@ -116,23 +116,23 @@
    "none": 0
   },
   "Ultrasuoni": {
-   "records": 52,
-   "tracks": 52,
+   "records": 59,
+   "tracks": 59,
    "clip": 0,
    "none": 0
   },
   "Rubadub": {
-   "records": 151,
-   "tracks": 147,
+   "records": 160,
+   "tracks": 156,
    "clip": 0,
    "none": 4
   }
  },
- "pages_checked": 71,
- "new_from_shop_pages": 1,
- "copied_from_other_shop": 10,
+ "pages_checked": 92,
+ "new_from_shop_pages": 21,
+ "copied_from_other_shop": 1,
  "broken_clips_removed": 2,
- "clips_verified": 13341,
+ "clips_verified": 13688,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -146,17 +146,17 @@
    "sample": []
   },
   "bordelloaparigi.com": {
-   "clips": 501,
+   "clips": 505,
    "failed": 0,
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 1645,
+   "clips": 1705,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1162,
+   "clips": 1174,
    "failed": 0,
    "sample": []
   },
@@ -166,12 +166,12 @@
    "sample": []
   },
   "diggers.fr": {
-   "clips": 769,
+   "clips": 816,
    "failed": 0,
    "sample": []
   },
   "dl.dropbox.com": {
-   "clips": 576,
+   "clips": 613,
    "failed": 0,
    "sample": []
   },
@@ -181,7 +181,7 @@
    "sample": []
   },
   "media.hardwax.com": {
-   "clips": 1077,
+   "clips": 1123,
    "failed": 0,
    "sample": []
   },
@@ -191,7 +191,7 @@
    "sample": []
   },
   "play.syncrophone.fr": {
-   "clips": 387,
+   "clips": 420,
    "failed": 0,
    "sample": []
   },
@@ -203,7 +203,7 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 2612,
+   "clips": 2624,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
@@ -238,12 +238,12 @@
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 274,
+   "clips": 312,
    "failed": 0,
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 493,
+   "clips": 551,
    "failed": 0,
    "sample": []
   },
