@@ -30,7 +30,8 @@ await ctx.addInitScript(() => {
   try { localStorage.setItem('mvr-g2', 'false') } catch (_) {}
 });
 const page = await ctx.newPage();
-await page.goto('https://monthlyvinyl.net/', { waitUntil: 'networkidle' });
+const BASE = process.env.BASE || 'https://monthlyvinyl.net';
+await page.goto(BASE + '/', { waitUntil: 'networkidle' });
 await sleep(1500);
 // pick records: R3 = Rubadub record of today with >=3 tracks, R1/R2 = the two cards before it (never Vinyl Underground)
 const pick = await page.evaluate(() => {
@@ -57,17 +58,18 @@ await slow(); page.on('load', () => slow());
 const dump = () => fs.writeFileSync(`${OUT}/timeline.json`, JSON.stringify({ slow: SLOW, pick, vw: VW, vh: VH, dpr: DPR, frames, events: ev }, null, 1));
 process.on('SIGTERM', () => { console.log('SIGTERM, frames', fn); dump(); process.exit(0); });
 setInterval(() => console.log('frames', fn, new Date().toISOString()), 15000);
-const loop = (async () => { while (rec) { const t1 = now(); try { const r = await Promise.race([cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 88, optimizeForSpeed: true }), new Promise((_, j) => setTimeout(() => j(new Error('shot timeout')), 3000))]);
-  const name = String(fn++).padStart(5, '0') + '.jpg'; fs.writeFileSync(`${OUT}/frames/${name}`, Buffer.from(r.data, 'base64')); frames.push({ name, t: (t1 + now()) / 2 }); } catch (e) { await new Promise(r => setTimeout(r, 30)) } } })();
+const loop = (async () => { while (rec) { const t1 = now(); try { const buf = await page.screenshot({ type: 'jpeg', quality: 88, timeout: 5000 });
+  const name = String(fn++).padStart(5, '0') + '.jpg'; fs.writeFileSync(`${OUT}/frames/${name}`, buf); frames.push({ name, t: (t1 + now()) / 2 }); } catch (e) { await new Promise(r => setTimeout(r, 50)) } } })();
 await sleep(1200);
 const box = async sel => { const b = await page.locator(sel).first().boundingBox({ timeout: 3000 }).catch(() => null); return b && { x: b.x, y: b.y, w: b.width, h: b.height } };
 const tap = async (sel, name, extra) => { const b = await box(sel); log(name, b, extra); await page.locator(sel).first().tap(); };
-const scrollTo = async (y, ms) => page.evaluate(([y, ms]) => new Promise(res => { const y0 = scrollY, t0 = performance.now();
-  const f = t => { const p = Math.min(1, (t - t0) / ms), e = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2; scrollTo(0, y0 + (y - y0) * e); p < 1 ? requestAnimationFrame(f) : res() }; requestAnimationFrame(f) }), [y, ms]);
+const scrollTo = async (y, ms, tag) => { const y0 = await page.evaluate(() => scrollY); const n = Math.max(2, Math.round(ms * SLOW / 33)); if (tag) log(tag + '_s');
+  for (let k = 1; k <= n; k++) { const p = k / n, e = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2; await page.evaluate(v => window.scrollTo(0, v), y0 + (y - y0) * e); await new Promise(r => setTimeout(r, 33 / SLOW)); }
+  if (tag) log(tag + '_e'); };
 const centerY = async sel => page.evaluate(s => { const e = document.querySelector(s); const r = e.getBoundingClientRect(); return scrollY + r.top + r.height / 2 - innerHeight / 2 }, sel);
 
 // 1 hook
-log('hook_start'); await scrollTo(3200, 1900 / SLOW); log('hook_end'); await sleep(300);
+log('hook_start'); await scrollTo(3200, 1900 / SLOW, 'hookscroll'); log('hook_end'); await sleep(300);
 await page.evaluate(() => scrollTo(0, 0)); await sleep(900);
 // 2 grid
 await tap('#gridbtn', 'grid'); await sleep(1500);
@@ -76,9 +78,9 @@ await page.evaluate(i => buildTo(i + 2), pick.R3);
 const C = i => `.card[data-i="${i}"]`;
 await page.evaluate(y => scrollTo(0, y), await centerY(C(pick.R1))); await sleep(900);
 await tap(C(pick.R1) + ' .play', 'play1'); await sleep(2000);
-await scrollTo(await centerY(C(pick.R2)), 600 / SLOW); await sleep(300);
+await scrollTo(await centerY(C(pick.R2)), 600 / SLOW, 'scroll2'); await sleep(300);
 await tap(C(pick.R2) + ' .play', 'play2'); await sleep(1800);
-await scrollTo(await centerY(C(pick.R3)), 400 / SLOW); await sleep(200);
+await scrollTo(await centerY(C(pick.R3)), 400 / SLOW, 'scroll3'); await sleep(200);
 await tap(C(pick.R3) + ' .play', 'play3'); await sleep(1800);
 // 6 flip: tap the upper left of the cover (play/add buttons sit elsewhere)
 { const b = await box(C(pick.R3) + ' .front'); log('flip', b); await page.touchscreen.tap(b.x + b.w * 0.22, b.y + b.h * 0.2); }
