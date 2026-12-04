@@ -54,7 +54,7 @@ await page.reload({ waitUntil: 'networkidle' }); await sleep(2500);
 const cdp = await ctx.newCDPSession(page); let fn = 0; const frames = []; let rec = true;
 const slow = () => cdp.send('Animation.enable').then(() => cdp.send('Animation.setPlaybackRate', { playbackRate: SLOW })).catch(e => console.log('rate', e.message));
 await slow(); page.on('load', () => slow());
-const loop = (async () => { while (rec) { const t1 = now(); try { const r = await cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 88, optimizeForSpeed: true });
+const loop = (async () => { while (rec) { const t1 = now(); try { const r = await Promise.race([cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 88, optimizeForSpeed: true }), new Promise((_, j) => setTimeout(() => j(new Error('shot timeout')), 3000))]);
   const name = String(fn++).padStart(5, '0') + '.jpg'; fs.writeFileSync(`${OUT}/frames/${name}`, Buffer.from(r.data, 'base64')); frames.push({ name, t: (t1 + now()) / 2 }); } catch (e) { await new Promise(r => setTimeout(r, 30)) } } })();
 await sleep(1200);
 const box = async sel => { const b = await page.locator(sel).first().boundingBox({ timeout: 3000 }).catch(() => null); return b && { x: b.x, y: b.y, w: b.width, h: b.height } };
@@ -105,10 +105,10 @@ const go = 'button.go[data-run]'; const has = await page.locator(go).count();
 if (has) { await page.evaluate(s => { const e = document.querySelector(s); scrollTo(0, scrollY + e.getBoundingClientRect().top - innerHeight * 0.55) }, go); await sleep(1200);
   log('go_pulse', await box(go)); await page.locator(go).first().evaluate(e => e.classList.add('mvpulse')); await sleep(850);
   const pop = ctx.waitForEvent('page', { timeout: 8000 }).catch(() => null);
-  await tap(go, 'go_tap'); const p2 = await pop; for (let k = 0; k < 8; k++) { await sleep(1000); log('go_state', await box('.go'), { txt: await page.locator('.go').first().innerText().catch(() => '') }); }
+  await tap(go, 'go_tap'); const p2 = await pop; await page.bringToFront().catch(() => {}); for (let k = 0; k < 8; k++) { await sleep(1000); log('go_state', await box('.go'), { txt: await page.locator('.go').first().innerText().catch(() => '') }); }
   if (p2) { try { await p2.waitForLoadState('domcontentloaded', { timeout: 10000 }); await sleep(2500); await p2.screenshot({ path: `${OUT}/shop.jpg`, quality: 85 }); log('shop_url', null, { url: p2.url() }) } catch (e) { console.log('popup', e.message) } await p2.close(); }
 }
 await sleep(1500); log('end');
-rec = false; await loop;
+rec = false; await Promise.race([loop, new Promise(r => setTimeout(r, 5000))]);
 fs.writeFileSync(`${OUT}/timeline.json`, JSON.stringify({ slow: SLOW, pick, vw: VW, vh: VH, dpr: DPR, frames, events: ev }, null, 1));
-await browser.close();
+await browser.close(); process.exit(0);
