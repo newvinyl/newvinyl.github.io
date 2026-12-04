@@ -1,5 +1,62 @@
 [
  {
+  "date": "2026-12-04",
+  "keys": [
+   "franck roger|cosmic tree ep",
+   "aphrodisiac|song of the siren (edits)",
+   "i coccodrilli ft. kashmere|love on the rocks"
+  ],
+  "titles": [
+   "Franck Roger – Cosmic Tree EP",
+   "Aphrodisiac – Song Of The Siren (Edits)",
+   "I Coccodrilli Ft. Kashmere – Love On The Rocks"
+  ],
+  "shops": [
+   "Vinyl Underground",
+   "Vinyl Underground",
+   "Redeye"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261204.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 9,
+  "reels": [
+   {
+    "key": "night jogger|pure bs001",
+    "title": "Night Jogger – Pure BS001",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261204-1.mp4",
+    "look": "poster916 128 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261204-1.jpg"
+   },
+   {
+    "key": "hiss is bliss, kojo neatness|rub a dub soldier",
+    "title": "Hiss Is Bliss, Kojo Neatness – Rub A Dub Soldier",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261204-2.mp4",
+    "look": "poster916 120 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261204-2.jpg"
+   },
+   {
+    "key": "andrew red hand|for my father",
+    "title": "Andrew Red Hand – For My Father",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261204-3.mp4",
+    "look": "poster916 132 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261204-3.jpg"
+   }
+  ],
+  "reel": {
+   "key": "night jogger|pure bs001",
+   "title": "Night Jogger – Pure BS001",
+   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261204-1.mp4",
+   "look": "poster916 128 bpm",
+   "v": 23,
+   "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261204-1.jpg"
+  }
+ },
+ {
   "date": "2026-12-03",
   "keys": [
    "galcher lustwerk|north coast nostalgia",
@@ -2851,32 +2908,6 @@
    "title": "James Mason – Nightgruv / I Want Your Love",
    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261006.mp4",
    "scheme": "YL",
-   "v": 4
-  }
- },
- {
-  "date": "2026-10-05",
-  "keys": [
-   "parblue|elegua / peut-etre fous",
-   "borrowed identity & mechanical soul brother|return to yourself ep (limited coloured vinyl edition)",
-   "lars huismann|zeitgeist"
-  ],
-  "titles": [
-   "Parblue – Elegua / Peut-etre Fous",
-   "Borrowed Identity & Mechanical Soul Brother – Return To Yourself EP (Limited Coloured Vinyl Edition)",
-   "Lars Huismann – Zeitgeist"
-  ],
-  "shops": [
-   "Clone",
-   "Redeye",
-   "Redeye"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261005.mp4",
-  "reel": {
-   "key": "dj immortal|dissociation",
-   "title": "Dj Immortal – dissociation",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261005.mp4",
-   "scheme": "PK",
    "v": 4
   }
  }
