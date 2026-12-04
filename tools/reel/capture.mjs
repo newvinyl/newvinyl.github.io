@@ -3,8 +3,10 @@ import { chromium } from 'playwright';
 import fs from 'fs';
 const OUT = process.env.OUT || 'out'; fs.mkdirSync(OUT + '/frames', { recursive: true });
 const DPR = 4, VW = 405, VH = 720;
-const sleep = ms => new Promise(r => setTimeout(r, ms));
+const SLOW = 0.25; // page animations run at quarter speed so screenshots keep up; encode.py speeds it back up
+const sleep = ms => new Promise(r => setTimeout(r, ms / SLOW));
 const now = () => Date.now() / 1000;
+const T0 = Date.now() / 1000;
 const ev = []; const log = (name, box = null, extra = {}) => { ev.push({ t: now(), name, box, ...extra }); console.log(name, JSON.stringify(box), JSON.stringify(extra)); };
 
 const browser = await chromium.launch();
@@ -48,14 +50,12 @@ console.log(JSON.stringify(pick, null, 1));
 await page.evaluate(k => localStorage.setItem('mvr-cart', JSON.stringify(k ? [k] : [])), pick.extraKey);
 await page.reload({ waitUntil: 'networkidle' }); await sleep(2500);
 
-// screencast
-const cdp = await ctx.newCDPSession(page); let fn = 0; const frames = [];
-cdp.on('Page.screencastFrame', async f => { const name = String(fn++).padStart(5, '0') + '.jpg';
-  fs.writeFileSync(`${OUT}/frames/${name}`, Buffer.from(f.data, 'base64')); frames.push({ name, t: f.metadata.timestamp });
-  cdp.send('Page.screencastFrameAck', { sessionId: f.sessionId }).catch(() => {}); });
-await cdp.send('Page.startScreencast', { format: 'jpeg', quality: 90, maxWidth: VW * DPR, maxHeight: VH * DPR, everyNthFrame: 1 });
-// keep frames flowing even when idle: a 1px element that changes every frame
-await page.evaluate(() => { const d = document.createElement('i'); d.style.cssText = 'position:fixed;left:0;top:0;width:1px;height:1px;z-index:99999;pointer-events:none'; document.body.appendChild(d); let k = 0; const f = () => { d.style.background = (k ^= 1) ? 'rgba(13,13,13,.99)' : 'rgba(13,13,13,.98)'; requestAnimationFrame(f) }; f(); });
+// capture: full-resolution screenshots in a loop while animations run slowed down
+const cdp = await ctx.newCDPSession(page); let fn = 0; const frames = []; let rec = true;
+const slow = () => cdp.send('Animation.enable').then(() => cdp.send('Animation.setPlaybackRate', { playbackRate: SLOW })).catch(e => console.log('rate', e.message));
+await slow(); page.on('load', () => slow());
+const loop = (async () => { while (rec) { const t1 = now(); try { const r = await cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 88, optimizeForSpeed: true });
+  const name = String(fn++).padStart(5, '0') + '.jpg'; fs.writeFileSync(`${OUT}/frames/${name}`, Buffer.from(r.data, 'base64')); frames.push({ name, t: (t1 + now()) / 2 }); } catch (e) { await new Promise(r => setTimeout(r, 30)) } } })();
 await sleep(1200);
 const box = async sel => { const b = await page.locator(sel).first().boundingBox({ timeout: 3000 }).catch(() => null); return b && { x: b.x, y: b.y, w: b.width, h: b.height } };
 const tap = async (sel, name, extra) => { const b = await box(sel); log(name, b, extra); await page.locator(sel).first().tap(); };
@@ -64,7 +64,7 @@ const scrollTo = async (y, ms) => page.evaluate(([y, ms]) => new Promise(res => 
 const centerY = async sel => page.evaluate(s => { const e = document.querySelector(s); const r = e.getBoundingClientRect(); return scrollY + r.top + r.height / 2 - innerHeight / 2 }, sel);
 
 // 1 hook
-log('hook_start'); await scrollTo(3200, 1900); log('hook_end'); await sleep(300);
+log('hook_start'); await scrollTo(3200, 1900 / SLOW); log('hook_end'); await sleep(300);
 await page.evaluate(() => scrollTo(0, 0)); await sleep(900);
 // 2 grid
 await tap('#gridbtn', 'grid'); await sleep(1500);
@@ -73,9 +73,9 @@ await page.evaluate(i => buildTo(i + 2), pick.R3);
 const C = i => `.card[data-i="${i}"]`;
 await page.evaluate(y => scrollTo(0, y), await centerY(C(pick.R1))); await sleep(900);
 await tap(C(pick.R1) + ' .play', 'play1'); await sleep(2000);
-await scrollTo(await centerY(C(pick.R2)), 600); await sleep(300);
+await scrollTo(await centerY(C(pick.R2)), 600 / SLOW); await sleep(300);
 await tap(C(pick.R2) + ' .play', 'play2'); await sleep(1800);
-await scrollTo(await centerY(C(pick.R3)), 400); await sleep(200);
+await scrollTo(await centerY(C(pick.R3)), 400 / SLOW); await sleep(200);
 await tap(C(pick.R3) + ' .play', 'play3'); await sleep(1800);
 // 6 flip: tap the upper left of the cover (play/add buttons sit elsewhere)
 { const b = await box(C(pick.R3) + ' .front'); log('flip', b); await page.touchscreen.tap(b.x + b.w * 0.22, b.y + b.h * 0.2); }
@@ -97,7 +97,7 @@ const gsel = pick.gen ? `#cg .chip:has-text("${pick.gen}")` : '#cg .chip'; await
 await page.locator(`#cs .chip:has-text("${pick.shop}")`).first().scrollIntoViewIfNeeded(); await sleep(300);
 await tap(`#cs .chip:has-text("${pick.shop}")`, 'chip_shop'); await sleep(1200);
 log('ffab_label', await box('#ffab')); await tap('#sclose', 'filter_close'); await sleep(1800);
-await scrollTo(500, 900); await sleep(500); await scrollTo(0, 500); await sleep(500);
+await scrollTo(500, 900 / SLOW); await sleep(500); await scrollTo(0, 500 / SLOW); await sleep(500);
 // 15 bag
 const [popupWait] = [null];
 await tap('#bagtop', 'bag_tap'); await page.waitForURL(/\/bag\//); await page.waitForLoadState('networkidle'); log('bag_loaded'); await sleep(2200);
@@ -109,6 +109,6 @@ if (has) { await page.evaluate(s => { const e = document.querySelector(s); scrol
   if (p2) { try { await p2.waitForLoadState('domcontentloaded', { timeout: 10000 }); await sleep(2500); await p2.screenshot({ path: `${OUT}/shop.jpg`, quality: 85 }); log('shop_url', null, { url: p2.url() }) } catch (e) { console.log('popup', e.message) } await p2.close(); }
 }
 await sleep(1500); log('end');
-await cdp.send('Page.stopScreencast'); await sleep(500);
-fs.writeFileSync(`${OUT}/timeline.json`, JSON.stringify({ pick, vw: VW, vh: VH, dpr: DPR, frames, events: ev }, null, 1));
+rec = false; await loop;
+fs.writeFileSync(`${OUT}/timeline.json`, JSON.stringify({ slow: SLOW, pick, vw: VW, vh: VH, dpr: DPR, frames, events: ev }, null, 1));
 await browser.close();
