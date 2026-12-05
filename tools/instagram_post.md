@@ -104,6 +104,11 @@ Für jede der drei Platten: Shop, Artist(s), Label.
 - Jeden neuen Handle mit `SCRAPECREATORS_GET_INSTAGRAM_PROFILE` (über den Instagram-Konnektor /
   Composio, `cache_max_age: "30d"`) prüfen: öffentlich, Name/Bio passen, verlinkt die richtige Seite.
   Kostet ca. 0,001 $ pro Abfrage.
+- **Markierbar? (Nutzer, 05.12.26):** In derselben Abfrage `is_professional_account` / `is_business_account` ansehen.
+  Beide `false` (privates oder persönliches Konto, z. B. @keyvinyl am 05.12.26: «cannot be accessed») → das Konto lässt
+  sich über die API weder markieren noch als Mitautor einladen. Dann in `artist_instagram.json` `"note": "not taggable
+  via API … mention only"` setzen und es in der Vorschau schon als «nur Erwähnung (Caption)» führen, nicht als Markierung
+  oder Mitautor.
 - **Nur markieren, wenn eindeutig.** Bei Zweifel (Allerweltsname, unpassende Bio) weglassen und in der
   Vorschau erwähnen.
 - Gefundene und geprüfte Handles in `tools/artist_instagram.json` ergänzen (auch `null`, wenn sicher
