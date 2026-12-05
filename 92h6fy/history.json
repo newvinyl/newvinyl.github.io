@@ -1,5 +1,62 @@
 [
  {
+  "date": "2026-12-05",
+  "keys": [
+   "tomalite noone|subpiz",
+   "roland leesker|respect (incl. robert hood remix)",
+   "alkahest|contact high"
+  ],
+  "titles": [
+   "Tomalite Noone – Subpiz",
+   "Roland Leesker – Respect (incl. Robert Hood Remix)",
+   "Alkahest – Contact High"
+  ],
+  "shops": [
+   "Hardwax",
+   "Clone",
+   "Rubadub"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261205.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 9,
+  "reels": [
+   {
+    "key": "alkahest|twisted up",
+    "title": "Alkahest – Twisted Up",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261205-1.mp4",
+    "look": "poster916 133 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261205-1.jpg"
+   },
+   {
+    "key": "cassius|1999 dj tool",
+    "title": "Cassius – 1999 DJ Tool",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261205-2.mp4",
+    "look": "poster916 134 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261205-2.jpg"
+   },
+   {
+    "key": "borch & joel hernandez|tscl004",
+    "title": "Borch & Joel Hernandez – TSCL004",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261205-3.mp4",
+    "look": "poster916 130 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261205-3.jpg"
+   }
+  ],
+  "reel": {
+   "key": "alkahest|twisted up",
+   "title": "Alkahest – Twisted Up",
+   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261205-1.mp4",
+   "look": "poster916 133 bpm",
+   "v": 23,
+   "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261205-1.jpg"
+  }
+ },
+ {
   "date": "2026-12-04",
   "keys": [
    "i coccodrilli ft. kashmere|love on the rocks",
@@ -2882,32 +2939,6 @@
    "title": "A Silent Noise – Reverie Machine",
    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261007.mp4",
    "scheme": "BK-Y",
-   "v": 4
-  }
- },
- {
-  "date": "2026-10-06",
-  "keys": [
-   "theo kottis|pressure ep",
-   "rhode & brown|multitudes (lp)",
-   "jk flesh / monrella|shouting the odds"
-  ],
-  "titles": [
-   "Theo Kottis – Pressure EP",
-   "Rhode & Brown – Multitudes (LP)",
-   "JK Flesh / Monrella – Shouting The Odds"
-  ],
-  "shops": [
-   "Yoyaku",
-   "Kompakt",
-   "Hardwax"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261006.mp4",
-  "reel": {
-   "key": "james mason|nightgruv / i want your love",
-   "title": "James Mason – Nightgruv / I Want Your Love",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261006.mp4",
-   "scheme": "YL",
    "v": 4
   }
  }
