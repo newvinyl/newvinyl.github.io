@@ -1,24 +1,13 @@
 {
- "name": "shop-2026-12-05-redeye-records",
+ "name": "record-2026-12-05",
  "seg": 30,
  "items": [
   {
-   "a": "mruda, kontinum",
-   "t": "strange alien matter",
-   "shop": "Redeye Records",
-   "note": "5 Dec 2026"
-  },
-  {
-   "a": "ahmet mecnun",
-   "t": "noise beneath the surface ep",
-   "shop": "Redeye Records",
-   "note": "5 Dec 2026"
-  },
-  {
-   "a": "bobby., son of philip",
-   "t": "love & learn",
-   "shop": "Redeye Records",
-   "note": "5 Dec 2026"
+   "a": "hyden",
+   "t": "kororo",
+   "shop": "Clone",
+   "note": "5 Dec 2026",
+   "tracks": 4
   }
  ]
 }
