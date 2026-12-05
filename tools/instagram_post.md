@@ -159,8 +159,9 @@ mit **einer Platte, pro Slide ein Track** und gemeinsame Beiträge mit dem Artis
    Konto, mind. 2 benannte Hörproben), bekanntester Artist zuerst. Von Hand prüfen und sonst den nächsten nehmen:
    neues Release (keine Nachpressung, auch wenn «RE?» fehlt), kein Sony, echtes Cover, nicht schon gestern/vorgestern
    gepostet (gleiche Platte in anderem Shop!), `first_seen` = heute über alle Shops.
-3. `python3 tools/record_of_day.py --write <nr>` schreibt `tools/carousel_pick.json` (`"tracks": 4` = pro Track eine Slide,
-   max. 4), committen, pushen, Action «Genre carousel» mit `pick: true` starten → Release `carousel-pick`
+3. `python3 tools/record_of_day.py --write <nr>` schreibt `tools/carousel_pick.json` (`"tracks": 10` = pro Track eine Slide,
+   alle benannten Hörproben, max. 10 = API-Grenze; Nutzer 05.12.26: «Vollständigkeit ist wichtiger». Hat ein anderer Shop
+   mehr Hörproben als der verkaufende, nimmt `genre_carousel.py` dessen Trackliste), committen, pushen, Action «Genre carousel» mit `pick: true` starten → Release `carousel-pick`
    (`carousel.json`, `slide-01.mp4` …; `name` muss `record-<datum>` sein). Ca. 10–20 Min.
    `cover_w` in carousel.json unter 450 px: hochaufgelöstes Cover in `tools/cover_override.json` eintragen und neu rendern
    oder den nächsten Kandidaten nehmen. Technik am 25.11.26 mit Slam (4 Slides) getestet.

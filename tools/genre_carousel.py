@@ -394,10 +394,19 @@ def main_pick():
             digs.log("cover fail", it, e); cov = None
         if cov is None or not tracks:
             digs.log("no cover/audio", it); continue
-        # one slide per track of the same record («Platte des Tages», user 25.11.26): {"tracks": 4}
+        # one slide per track of the same record («Platte des Tages», user 25.11.26): {"tracks": 10} = all named previews, max. 10 (05.12.26)
         if it.get("tracks"):
             seen_n, per = set(), []
-            own = [t for t in tracks if t.get("shop") == feat["shop"]] or tracks      # one shop's track list, in its order
+            # one shop's track list, in its order: the selling shop, unless another shop has more named previews
+            # (completeness first, user 05.12.26)
+            lists = {}
+            for t in tracks:
+                if t.get("named"):
+                    lists.setdefault(t.get("shop"), []).append(t)
+            best = max(lists, key=lambda sh: (len({digs.norm(t.get("n") or "") for t in lists[sh]}), sh == feat["shop"]), default=None)
+            own = [t for t in tracks if t.get("shop") == feat["shop"]] or tracks
+            if best is not None and len(lists[best]) > len([t for t in own if t.get("named")]):
+                own = lists[best]
             for t in own:
                 k = digs.norm(t.get("n") or "")
                 if not t.get("named") or k in seen_n:

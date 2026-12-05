@@ -58,7 +58,7 @@ def main():
         d = datetime.date.fromisoformat(day)
         note = "%d %s %d" % (d.day, ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][d.month - 1], d.year)
         cfg = {"name": "record-" + day, "seg": 30, "items": [{"a": digs.norm(x["a"]), "t": digs.norm(x["t"]), "shop": x["shop"],
-                                                               "note": note, "tracks": 4}]}
+                                                               "note": note, "tracks": 10}]}
         json.dump(cfg, open(os.path.join(ROOT, "tools", "carousel_pick.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print("written:", x["a"], "–", x["t"])
         return
