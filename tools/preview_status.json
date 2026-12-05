@@ -1,15 +1,15 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "total": {
-  "records": 3503,
-  "tracks": 3405,
+  "records": 3553,
+  "tracks": 3453,
   "clip": 11,
-  "none": 87
+  "none": 89
  },
  "shops": {
   "Hardwax": {
-   "records": 211,
-   "tracks": 210,
+   "records": 214,
+   "tracks": 213,
    "clip": 0,
    "none": 1
   },
@@ -20,32 +20,32 @@
    "none": 0
   },
   "Decks.de": {
-   "records": 17,
-   "tracks": 14,
+   "records": 19,
+   "tracks": 15,
    "clip": 0,
-   "none": 3
+   "none": 4
   },
   "Clone": {
-   "records": 385,
-   "tracks": 385,
+   "records": 403,
+   "tracks": 403,
    "clip": 0,
    "none": 0
   },
   "Redeye Records": {
-   "records": 850,
-   "tracks": 825,
+   "records": 855,
+   "tracks": 829,
    "clip": 5,
-   "none": 20
+   "none": 21
   },
   "Yoyaku": {
-   "records": 191,
-   "tracks": 189,
+   "records": 194,
+   "tracks": 192,
    "clip": 0,
    "none": 2
   },
   "Kompakt": {
-   "records": 86,
-   "tracks": 84,
+   "records": 92,
+   "tracks": 90,
    "clip": 0,
    "none": 2
   },
@@ -62,8 +62,8 @@
    "none": 23
   },
   "Vinyl Underground": {
-   "records": 373,
-   "tracks": 368,
+   "records": 377,
+   "tracks": 372,
    "clip": 0,
    "none": 5
   },
@@ -116,27 +116,27 @@
    "none": 0
   },
   "Ultrasuoni": {
-   "records": 59,
-   "tracks": 59,
+   "records": 64,
+   "tracks": 64,
    "clip": 0,
    "none": 0
   },
   "Rubadub": {
-   "records": 160,
-   "tracks": 156,
+   "records": 164,
+   "tracks": 160,
    "clip": 0,
    "none": 4
   }
  },
- "pages_checked": 0,
- "new_from_shop_pages": 0,
- "copied_from_other_shop": 0,
- "broken_clips_removed": 2,
- "clips_verified": 13687,
+ "pages_checked": 77,
+ "new_from_shop_pages": 9,
+ "copied_from_other_shop": 6,
+ "broken_clips_removed": 5,
+ "clips_verified": 13861,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
-   "clips": 52,
+   "clips": 60,
    "failed": 0,
    "sample": []
   },
@@ -151,12 +151,12 @@
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 1705,
+   "clips": 1722,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1174,
+   "clips": 1236,
    "failed": 0,
    "sample": []
   },
@@ -171,7 +171,7 @@
    "sample": []
   },
   "dl.dropbox.com": {
-   "clips": 613,
+   "clips": 630,
    "failed": 0,
    "sample": []
   },
@@ -181,7 +181,7 @@
    "sample": []
   },
   "media.hardwax.com": {
-   "clips": 1123,
+   "clips": 1134,
    "failed": 0,
    "sample": []
   },
@@ -196,14 +196,14 @@
    "sample": []
   },
   "s3.amazonaws.com": {
-   "clips": 16,
+   "clips": 19,
    "failed": 1,
    "sample": [
     "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3short/mop031-blue_hour_fantasy-01-blue_hour_fantasy.mp3"
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 2623,
+   "clips": 2641,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
@@ -238,12 +238,12 @@
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 312,
+   "clips": 337,
    "failed": 0,
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 551,
+   "clips": 564,
    "failed": 0,
    "sample": []
   },
