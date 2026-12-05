@@ -1,0 +1,31 @@
++ ls -la
+total 42468
+drwxr-xr-x 2 runner runner    4096 Dec  5 10:16 .
+drwxr-xr-x 5 runner runner    4096 Dec  5 10:16 ..
+-rw-r--r-- 1 runner runner 3603045 Dec  5 10:15 a_700.mp3
+-rw-r--r-- 1 runner runner 3603052 Dec  5 10:15 a_710.mp3
+-rw-r--r-- 1 runner runner 3603052 Dec  5 10:15 a_720.mp3
+-rw-r--r-- 1 runner runner 3603052 Dec  5 10:15 a_730.mp3
+-rw-r--r-- 1 runner runner     116 Dec  5 10:16 caption.txt
+-rw-r--r-- 1 runner runner     986 Dec  5 10:16 carousel.json
+-rw-r--r-- 1 runner runner     383 Dec  5 10:16 log.txt
+-rw-r--r-- 1 runner runner     870 Dec  5 10:16 result.json
+-rw-r--r-- 1 runner runner  185551 Dec  5 10:15 slide-01.jpg
+-rw-r--r-- 1 runner runner 7042619 Dec  5 10:15 slide-01.mp4
+-rw-r--r-- 1 runner runner  185167 Dec  5 10:15 slide-02.jpg
+-rw-r--r-- 1 runner runner 7016207 Dec  5 10:15 slide-02.mp4
+-rw-r--r-- 1 runner runner  187014 Dec  5 10:15 slide-03.jpg
+-rw-r--r-- 1 runner runner 7065693 Dec  5 10:15 slide-03.mp4
+-rw-r--r-- 1 runner runner  188823 Dec  5 10:15 slide-04.jpg
+-rw-r--r-- 1 runner runner 7150445 Dec  5 10:16 slide-04.mp4
+-rw-r--r-- 1 runner runner       9 Dec  5 10:16 up.txt
+++ python3 -c 'import json;print(json.load(open('\''result.json'\''))['\''genre'\''].lower().replace('\'' '\'','\''-'\''))'
++ G=pick-record-2026-12-05
++ zip -q -j carousel-pick-record-2026-12-05.zip slide-01.mp4 slide-02.mp4 slide-03.mp4 slide-04.mp4 slide-01.jpg slide-02.jpg slide-03.jpg slide-04.jpg caption.txt carousel.json
++ REL=carousel
++ '[' true = true ']'
++ REL=carousel-pick
++ '[' carousel-pick = carousel-pick ']'
++ python3 -c 'import json,sys;sys.exit(0 if json.load(open('\''carousel.json'\'')).get('\''name'\'','\'''\'').startswith('\''shop-'\'') else 1)'
++ gh release view carousel-pick
++ gh release upload carousel-pick --clobber carousel-pick-record-2026-12-05.zip slide-01.mp4 slide-02.mp4 slide-03.mp4 slide-04.mp4 slide-01.jpg slide-02.jpg slide-03.jpg slide-04.jpg caption.txt carousel.json
