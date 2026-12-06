@@ -51,6 +51,7 @@ das Cover ist immer ganz zu sehen. Fotos, die die Platte bzw. das Label zeigen (
 `record_disc`); der Hintergrund bleibt stehen. Ragt die Platte schon im Shop-Foto über den Rand, dreht sie nicht.
 **Today's Digs: nur die laufende Platte dreht (Nutzer, 06.12.26).** Die anderen Platten stehen still (an ihrem letzten
 Winkel), solange ein anderer Track läuft (`digs_oneview.render`).
+**Signature-Farbe Gelb #fbed4f (Nutzer, 06.12.26):** Gelb ist unsere Signature-Farbe, auf Instagram und auf der Website (Mint #8fd3b0 dort überall durch Gelb ersetzt, `--neon`). Kein Mint mehr in neuen Designs.
 **Karussell-Regel (Nutzer, 01.12.26):** nie weisser Hintergrund, Schrift immer gelb (`yellow_ground()` in genre_carousel.py).
 
 ## 1. Ist das Video von heute fertig?
