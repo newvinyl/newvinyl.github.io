@@ -1,10 +1,10 @@
 {
  "date": "2026-12-06",
  "total": {
-  "records": 3566,
-  "tracks": 3466,
+  "records": 3553,
+  "tracks": 3454,
   "clip": 11,
-  "none": 89
+  "none": 88
  },
  "shops": {
   "Hardwax": {
@@ -50,8 +50,8 @@
    "none": 2
   },
   "Juno Records": {
-   "records": 456,
-   "tracks": 447,
+   "records": 453,
+   "tracks": 444,
    "clip": 0,
    "none": 9
   },
@@ -62,8 +62,8 @@
    "none": 23
   },
   "Vinyl Underground": {
-   "records": 380,
-   "tracks": 375,
+   "records": 376,
+   "tracks": 371,
    "clip": 0,
    "none": 5
   },
@@ -98,10 +98,10 @@
    "none": 0
   },
   "Side One": {
-   "records": 139,
-   "tracks": 130,
+   "records": 133,
+   "tracks": 125,
    "clip": 0,
-   "none": 9
+   "none": 8
   },
   "SoundGround": {
    "records": 11,
@@ -128,11 +128,11 @@
    "none": 4
   }
  },
- "pages_checked": 75,
- "new_from_shop_pages": 6,
+ "pages_checked": 0,
+ "new_from_shop_pages": 0,
  "copied_from_other_shop": 0,
  "broken_clips_removed": 2,
- "clips_verified": 13889,
+ "clips_verified": 13800,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -151,7 +151,7 @@
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 1738,
+   "clips": 1704,
    "failed": 0,
    "sample": []
   },
@@ -233,7 +233,7 @@
    ]
   },
   "www.sideone.pl": {
-   "clips": 783,
+   "clips": 728,
    "failed": 0,
    "sample": []
   },
