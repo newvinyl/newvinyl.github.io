@@ -1,8 +1,8 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "total": {
-  "records": 3553,
-  "tracks": 3453,
+  "records": 3566,
+  "tracks": 3466,
   "clip": 11,
   "none": 89
  },
@@ -32,8 +32,8 @@
    "none": 0
   },
   "Redeye Records": {
-   "records": 855,
-   "tracks": 829,
+   "records": 862,
+   "tracks": 836,
    "clip": 5,
    "none": 21
   },
@@ -62,8 +62,8 @@
    "none": 23
   },
   "Vinyl Underground": {
-   "records": 377,
-   "tracks": 372,
+   "records": 380,
+   "tracks": 375,
    "clip": 0,
    "none": 5
   },
@@ -116,23 +116,23 @@
    "none": 0
   },
   "Ultrasuoni": {
-   "records": 64,
-   "tracks": 64,
+   "records": 66,
+   "tracks": 66,
    "clip": 0,
    "none": 0
   },
   "Rubadub": {
-   "records": 164,
-   "tracks": 160,
+   "records": 165,
+   "tracks": 161,
    "clip": 0,
    "none": 4
   }
  },
- "pages_checked": 77,
- "new_from_shop_pages": 9,
- "copied_from_other_shop": 6,
- "broken_clips_removed": 5,
- "clips_verified": 13861,
+ "pages_checked": 75,
+ "new_from_shop_pages": 6,
+ "copied_from_other_shop": 0,
+ "broken_clips_removed": 2,
+ "clips_verified": 13889,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -146,17 +146,17 @@
    "sample": []
   },
   "bordelloaparigi.com": {
-   "clips": 505,
+   "clips": 495,
    "failed": 0,
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 1722,
+   "clips": 1738,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1236,
+   "clips": 1222,
    "failed": 0,
    "sample": []
   },
@@ -171,7 +171,7 @@
    "sample": []
   },
   "dl.dropbox.com": {
-   "clips": 630,
+   "clips": 638,
    "failed": 0,
    "sample": []
   },
@@ -203,7 +203,7 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 2641,
+   "clips": 2663,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
@@ -238,7 +238,7 @@
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 337,
+   "clips": 343,
    "failed": 0,
    "sample": []
   },
