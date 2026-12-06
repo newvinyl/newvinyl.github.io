@@ -60,7 +60,7 @@ Titelseite = Startbild: «Fresh today» (gelb, Archivo Black) links, rechts «N 
 auf der Website (`fresh_count()` in digs.py, gleiche Gruppierung wie index.html), darunter die Covers im 2er-Raster mit den
 Abständen der mobilen Website (44 px Rand, 22 px Abstand), Datum grau darunter. Kein Logo, keine Linie, keine URL.
 Dann jede Platte allein über die volle Breite (992 px), darunter Artist, Titel (kursiv), eine graue Zeile Label + Katalognr.
-· Format · Shop, Fortschritt in 4 Teilen. Kein Track-Name, kein Genre, kein Equalizer. Am Schluss zurück zum Raster.
+· Format · Shop, Fortschritt in 4 Teilen. Kein Track-Name, kein Genre, kein Equalizer. Am Schluss zurück zum Raster. **Kein Zoom (Nutzer, 06.12.26):** Raster und Einzelansicht wechseln per Ausblenden/Einblenden (nacheinander, keine Doppelbelichtung), zwischen den Platten seitliches Schieben.
 `known_first()` wird nicht mehr verwendet (keine Platte bevorzugen); «nie Ambient zuerst» bleibt.
 **Fresh today: nur markieren, keine Mitautoren/Collabs (Nutzer, 06.12.26).** Shops generell nur markieren, nie als Collab einladen.
 Erster Post im neuen Design: 06.12.26, https://www.instagram.com/reel/Dgm-S08h7GP/

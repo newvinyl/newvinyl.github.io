@@ -26,7 +26,7 @@ BIG = W - 2 * PAD                               # single cover 992
 ROW = 330                                       # baseline of the «Fresh today» row (inside the 3:4 grid crop)
 YC = ROW + 40                                   # top of the covers
 F = ov.F
-T_GRID, T_MORPH, T_SLIDE = 1.6, 0.7, 0.55      # title page hold, grid <-> single, slide between records
+T_GRID, T_MORPH, T_SLIDE = 1.6, 0.7, 0.55      # title page hold, grid <-> single (crossfade), slide between records
 BAR_Y = YC + BIG + 230                          # progress bar, fixed (does not jump with the text)
 
 
@@ -138,10 +138,11 @@ def render(ps, mixes, seg_s, date_s, path, poster, total_today):
         elif t < T_GRID + T_MORPH or t >= T_END:                    # grid <-> single (first record / last record)
             m = ease((t - T_GRID) / T_MORPH) if t < T_GRID + T_MORPH else 1 - ease((t - T_END) / T_MORPH)
             i0 = 0 if t < T_GRID + T_MORPH else n - 1
+            # no zoom (user 06.12.26): the grid fades out, then the single cover fades in at its final size
+            # (one after the other, no double exposure)
             for i in range(n):
-                if i != i0:
-                    x, y, s = grid[i]; put(im, cov(i, s, t), x, y, 1 - m)
-            x, y, s = ov.lerp(grid[i0], big, m); put(im, cov(i0, s, t), x, y)
+                x, y, s = grid[i]; put(im, cov(i, s, t), x, y, 1 - ease(m / .5))
+            put(im, cov(i0, BIG, t), PAD, YC, ease((m - .5) / .5))
             if m < 1:
                 lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
                 ImageDraw.Draw(lay).text((PAD, date_y), date_s, font=F(34, "strong"), fill=MUTED + (int(255 * (1 - m)),), anchor="ls")
