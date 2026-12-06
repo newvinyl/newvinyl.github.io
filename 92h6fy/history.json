@@ -1,5 +1,62 @@
 [
  {
+  "date": "2026-12-06",
+  "keys": [
+   "balinsky / javier carballo|nn001",
+   "tricky|maxinquaye",
+   "dubtommy|decryption of reality"
+  ],
+  "titles": [
+   "Balinsky / Javier Carballo – NN001",
+   "TRICKY – Maxinquaye",
+   "Dubtommy – Decryption Of Reality"
+  ],
+  "shops": [
+   "Redeye",
+   "Vinyl Underground",
+   "Redeye"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261206.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 9,
+  "reels": [
+   {
+    "key": "chateau|feelings",
+    "title": "Chateau – Feelings",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261206-1.mp4",
+    "look": "poster916 122 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261206-1.jpg"
+   },
+   {
+    "key": "portishead|dummy",
+    "title": "PORTISHEAD – Dummy",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261206-2.mp4",
+    "look": "poster916 109 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261206-2.jpg"
+   },
+   {
+    "key": "bertie|nema veze",
+    "title": "Bertie – Nema Veze",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261206-3.mp4",
+    "look": "poster916 116 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261206-3.jpg"
+   }
+  ],
+  "reel": {
+   "key": "chateau|feelings",
+   "title": "Chateau – Feelings",
+   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261206-1.mp4",
+   "look": "poster916 122 bpm",
+   "v": 23,
+   "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261206-1.jpg"
+  }
+ },
+ {
   "date": "2026-12-05",
   "keys": [
    "tomalite noone|subpiz",
@@ -2913,32 +2970,6 @@
    "title": "COYOTE – Go With The Tide",
    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261008.mp4",
    "scheme": "PK",
-   "v": 4
-  }
- },
- {
-  "date": "2026-10-07",
-  "keys": [
-   "qnete|a thing or 2",
-   "de kloe|vanity fair",
-   "ghost dubs|oblique"
-  ],
-  "titles": [
-   "Qnete – A Thing Or 2",
-   "De Kloe – Vanity Fair",
-   "Ghost Dubs – Oblique"
-  ],
-  "shops": [
-   "Redeye",
-   "Redeye",
-   "Hardwax"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261007.mp4",
-  "reel": {
-   "key": "a silent noise|reverie machine",
-   "title": "A Silent Noise – Reverie Machine",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261007.mp4",
-   "scheme": "BK-Y",
    "v": 4
   }
  }
