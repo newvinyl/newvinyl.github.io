@@ -49,6 +49,8 @@ Der Wochenrückblick bleibt wie er ist (ohne Katalognummer/Genre), nur die Platt
 das Cover ist immer ganz zu sehen. Fotos, die die Platte bzw. das Label zeigen (z. B. Hardwax), werden nie beschnitten
 (`coverlife.autocrop` lässt sie unverändert) und die Platte dreht sich im Original-Tempo 33⅓ rpm (`coverlife.spin`,
 `record_disc`); der Hintergrund bleibt stehen. Ragt die Platte schon im Shop-Foto über den Rand, dreht sie nicht.
+**Today's Digs: nur die laufende Platte dreht (Nutzer, 06.12.26).** Die anderen Platten stehen still (an ihrem letzten
+Winkel), solange ein anderer Track läuft (`digs_oneview.render`).
 **Karussell-Regel (Nutzer, 01.12.26):** nie weisser Hintergrund, Schrift immer gelb (`yellow_ground()` in genre_carousel.py).
 
 ## 1. Ist das Video von heute fertig?
