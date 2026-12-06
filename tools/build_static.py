@@ -71,6 +71,13 @@ h1 small{font-family:"Libre Baskerville",Georgia,serif;font-style:italic}
 .crumbs,.meta,.tags a,h2,td .w,ol li b,.grid i,footer,.best td.p::before{font-family:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif}
 """
 
+def blocked_artist(a, names):
+    """True if the artist (or one name of a split / collab) is in not_ours.json "artists" (user rule 06.12.26)"""
+    a = (a or "").lower().strip()
+    if not a or not names: return False
+    parts = {x.strip() for x in re.split(r"\s*(?:/|&|,|\+|\bx\b|\bvs\.?|\bfeat\.?|\band\b)\s*", a) if x.strip()}
+    return a in names or bool(parts & names)
+
 def rslug(a, t):
     # muss genau der Funktion rslug() in index.html entsprechen
     return slug(f"{a} {t}")[:80].strip("-")
@@ -199,16 +206,23 @@ def main():
         no = []
     no_urls = {x.get("url") for x in no}
     no_keys = {x.get("key") for x in no}
+    try:   # artists we never list (big names, user 06.12.26)
+        no_art = {x["name"].lower() for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "not_ours.json"), encoding="utf-8")).get("artists", [])}
+    except Exception:
+        no_art = set()
     removed = 0
+    gone = []
     for S in data.get("shops", []):
         keep = [i for i in S.get("items", []) if i.get("url") not in no_urls
-                and ("%s|%s" % (i.get("a", ""), i.get("t", ""))).lower() not in no_keys]
+                and ("%s|%s" % (i.get("a", ""), i.get("t", ""))).lower() not in no_keys
+                and not blocked_artist(i.get("a"), no_art)]
+        gone += [(i.get("a", ""), i.get("t", "")) for i in S.get("items", []) if i not in keep]
         removed += len(S.get("items", [])) - len(keep)
         if "items" in S: S["items"] = keep
     if removed:
         print(f"not_ours: {removed} Einträge entfernt")
     import shutil
-    for k in no_keys:
+    for k in list(no_keys) + ["%s|%s" % g for g in gone]:
         if k and "|" in k:
             d = os.path.join(ROOT, "r", rslug(*k.split("|", 1)))
             if os.path.isdir(d):

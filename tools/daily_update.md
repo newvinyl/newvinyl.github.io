@@ -187,6 +187,21 @@ added later as a normal new release on the day the shop shows it as available. T
 
 Never add a release listed in tools/not_ours.json (match by url or lower-case "artist|title"); the user removed
 these because they are not our genres. If one is still in releases.json or in the artifact data, remove it.
+Its "artists" list blocks every release of that artist (also as one name of a split / collab).
+
+No well-known reissues of big records or big artists (user rule, 06.12.26; trigger: Portishead – Dummy, trip hop
+classic from Vinyl Underground tagged Downtempo / Electro). The feed is for DJs, scene people, promoters and radios
+like NTS. Skip a release when BOTH apply:
+- it is a reissue / repress / remaster / anniversary edition / "best of" of an album or artist known far beyond
+  DJ culture (chart albums, household names, e.g. Portishead, Massive Attack, Air – Moon Safari, Leftfield – Leftism,
+  Michael Jackson, Gorillaz), typically on a major-label catalogue (Universal / UMC / Polydor / Island / Virgin,
+  Sony / Columbia / Epic / RCA / Arista, Warner / Rhino / Parlophone / Atlantic, Demon, Music On Vinyl), and
+- it is not a DJ record (LP album of songs, trip hop, pop, rock, soundtrack, not made for the dance floor).
+Keep: new releases on big labels (e.g. XL, Warp, Ninja Tune), and sought-after reissues of scene records (Rush Hour,
+Dark Entries, Drexciya, Model 500, Chicago / Detroit house, italo, cosmic, rare disco 12"s). If unsure, leave it out
+and name it in the final message under "Bewusst ausgelassen (grosse Nachpressung)", so the user can decide. Never pick
+such a release for Today's Digs or Instagram. When the user confirms one, add it to tools/not_ours.json (items, or
+"artists" for a whole artist).
 
 A release is new if no existing item in that shop has the same url or the same artist + title. For
 each new one add an ITEM with "m" = current month (YYYY-MM, Europe/Zurich) and "first_seen" = today.

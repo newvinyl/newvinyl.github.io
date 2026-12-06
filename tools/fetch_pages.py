@@ -118,6 +118,13 @@ class Compact(html.parser.HTMLParser):
         t = re.sub(r"[ \t]+", " ", t)
         return re.sub(r"\n\s*\n+", "\n", t).strip()
 
+def blocked_artist(a, names):
+    """True if the artist (or one name of a split / collab) is in not_ours.json "artists" (user rule 06.12.26)"""
+    a = (a or "").lower().strip()
+    if not a or not names: return False
+    parts = {x.strip() for x in re.split(r"\s*(?:/|&|,|\+|\bx\b|\bvs\.?|\bfeat\.?|\band\b)\s*", a) if x.strip()}
+    return a in names or bool(parts & names)
+
 def slug(u):
     return re.sub(r"[^a-z0-9]+", "-", re.sub(r"^https?://(www\.)?", "", u.lower())).strip("-")[:90]
 
@@ -134,12 +141,17 @@ def shop_feeds(pdir):
         no = []
     no_urls = {x.get("url") for x in no}
     no_keys = {x.get("key") for x in no}
+    try:   # artists we never list (big names, user 06.12.26)
+        no_art = {x["name"].lower() for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "not_ours.json"), encoding="utf-8")).get("artists", [])}
+    except Exception:
+        no_art = set()
     for fid, shop, where, country, cur, fn in SF.FEEDS:
         e = {"id": fid, "shop": shop, "where": where, "country": country, "cur": cur, "file": "items/%s.json" % fid}
         try:
             # no pre-orders / pre-sales (user, 28.11.26): they come in once the shop lists them as available
             items = [i for i in fn(fetch) if i.get("st") != "pre" and i.get("url") not in no_urls
-                     and ("%s|%s" % (i.get("a", ""), i.get("t", ""))).lower() not in no_keys]
+                     and ("%s|%s" % (i.get("a", ""), i.get("t", ""))).lower() not in no_keys
+                     and not blocked_artist(i.get("a"), no_art)]
             json.dump({"fetched": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ"), "shop": shop, "items": items},
                       open(os.path.join(idir, fid + ".json"), "w"), indent=1, ensure_ascii=False)
             e.update(items=len(items), playable=sum(1 for i in items if i.get("tr")))

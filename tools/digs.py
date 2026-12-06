@@ -174,6 +174,21 @@ def rights_blocked(x):
     k = (a + "|" + t).lower()
     return any(k.startswith(v) for v in titles)
 
+# Major-label catalogue albums (Portishead – Dummy on Go! Beat, Tricky – Maxinquaye on 4th & Broadway/UMC, 06.12.26):
+# well-known reissues of big records are no DJ records; user rule 06.12.26, see tools/daily_update.md step 5.
+MAJOR_CATALOGUE = {"umc", "universal", "universal music", "ume", "go! beat", "4th & broadway", "polydor", "island",
+                   "island records", "virgin", "parlophone", "parlophone records ltd.", "emi", "rhino", "rhino us",
+                   "warner", "warner us", "warner music", "atlantic", "mercury", "decca", "london records", "capitol",
+                   "capitol us", "demon", "demon music group", "music on vinyl", "a&m", "chrysalis", "wea", "elektra"}
+
+def big_reissue(x):
+    """True for an LP on a major-label catalogue: never for Today's Digs (needs a human look)."""
+    labs = {p.strip().lower() for p in re_split_lab(x.get("l") or "")}
+    return bool(labs & MAJOR_CATALOGUE) and "lp" in (x.get("f") or "").lower()
+
+def re_split_lab(l):
+    return re.split(r"\s*[,/]\s*", l)
+
 def candidates(data, day, seen):
     yday = (dt.date.fromisoformat(day) - dt.timedelta(days=1)).isoformat()
     G = {}
@@ -191,6 +206,9 @@ def candidates(data, day, seen):
         if any(rights_blocked(x) for x in arr):
             log("rights block (Sony)", k)
             continue                                                          # Sony rights: Reel blocked in 9 regions
+        if any(big_reissue(x) for x in arr):
+            log("big reissue (major catalogue LP)", k)
+            continue                                                          # user rule 06.12.26
         # Gleiche Regel wie «Fresh today» auf der Website: zählt nur, wenn die Platte
         # heute zum ersten Mal in IRGENDEINEM Shop auftaucht (frühestes first_seen)
         first = min((x.get("first_seen") or (x.get("m", "0000-00") + "-01")) for x in arr)

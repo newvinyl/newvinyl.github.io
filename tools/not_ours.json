@@ -1,9 +1,30 @@
 {
- "_note": "Releases that do not belong on the site (wrong genre in the shop data). Never add them again: fetch_pages.py drops them from pages/items, the daily update skips them. Match by url or by lower-case 'artist|title'.",
+ "_note": "Releases that do not belong on the site (wrong genre in the shop data, or well-known reissues of big records / big artists: classics outside DJ culture). Never add them again: fetch_pages.py drops them from pages/items, build_static.py removes them from releases.json and /r/, the daily update skips them. Match by url or by lower-case 'artist|title'; 'artists' blocks every release of that artist (lower-case, whole artist name or one name of a split / collab).",
  "items": [
-  {"url": "https://diggers.fr/raymond-van-het-groenewoud-live-in-paradiso/", "key": "raymond van het groenewoud|live in paradiso",
-   "reason": "Belgian rock/pop live album, Diggers.fr category said Electro", "date": "2026-11-02"},
-  {"url": "https://www.vinylunderground.co.uk/products/karizma-call-t-a-rem-x", "key": "karizma|call !t a rem!x",
-   "reason": "Hip hop (user, 13.11.26), Vinyl Underground category said House; was in Today's Digs, reel deleted", "date": "2026-11-13"}
+  {
+   "url": "https://diggers.fr/raymond-van-het-groenewoud-live-in-paradiso/",
+   "key": "raymond van het groenewoud|live in paradiso",
+   "reason": "Belgian rock/pop live album, Diggers.fr category said Electro",
+   "date": "2026-11-02"
+  },
+  {
+   "url": "https://www.vinylunderground.co.uk/products/karizma-call-t-a-rem-x",
+   "key": "karizma|call !t a rem!x",
+   "reason": "Hip hop (user, 13.11.26), Vinyl Underground category said House; was in Today's Digs, reel deleted",
+   "date": "2026-11-13"
+  },
+  {
+   "url": "https://www.vinylunderground.co.uk/products/portishead-dummy",
+   "key": "portishead|dummy",
+   "reason": "Well-known reissue of a big trip hop classic, not a DJ record (user, 06.12.26); Vinyl Underground tags gave Downtempo / Electro",
+   "date": "2026-12-06"
+  }
+ ],
+ "artists": [
+  {
+   "name": "portishead",
+   "reason": "Big trip hop name, reissues of classics are not for the feed (user, 06.12.26)",
+   "date": "2026-12-06"
+  }
  ]
 }
