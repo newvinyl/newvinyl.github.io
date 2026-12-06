@@ -125,9 +125,11 @@ def page(img, r, a, dy, frame, lev):
             lines[1] += "…"
     # Zeilenabstand aus den Schriftmetriken (Nutzer 02.12.26): Unterlängen des Artists und Ober-/Akzenthöhe des Titels
     # dürfen sich nie berühren, dazwischen ein klarer Abstand
-    lo = fa.getbbox("gjpqy", anchor="ls")[3]; hi = -ft.getbbox("ÉÀHdlfk", anchor="ls")[1]
-    y = 470 + lo + int(fa.size * .14) + hi + dy
-    step = ft.getbbox("gjpqy", anchor="ls")[3] + hi + int(ft.size * .14)
+    # Zeilenabstand (Nutzer 06.12.26: enger, gleichmässig): fester Abstand Grundlinie-Grundlinie 0.86 × Artist-Grösse;
+    # nur wenn sich Unterlängen DIESES Artists und Ober-/Akzenthöhe DIESES Titels näher als 12 px kämen, wird er grösser
+    lo = max(0, fa.getbbox(A, anchor="ls")[3]); hi = -ft.getbbox(lines[0], anchor="ls")[1]
+    y = 470 + max(int(fa.size * .86), lo + 12 + hi) + dy
+    step = ft.getbbox("gjpqy", anchor="ls")[3] - ft.getbbox("ÉÀHdlfk", anchor="ls")[1] + int(ft.size * .14)
     for ln in lines[:2]:
         d.text((92, y), ln, font=ft, fill=c, anchor="ls"); y += step
     yb = Y0 + BS
