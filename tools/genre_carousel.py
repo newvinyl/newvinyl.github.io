@@ -142,6 +142,32 @@ def cover_palette(cov, debug=False):
     dist = [float(np.linalg.norm(px - g["lab"], axis=1).mean()) * (1.3 if colourful(g["rgb"]) else 1.0) for g in main]
     pick = 1 if len(main) == 2 and dist[1] > dist[0] * 1.15 else 0
     bg = yellow_ground(main[pick]["rgb"])
+    # Rule (user, 06.12.26): colour is always wanted where possible, and cover and background must always separate.
+    # A colour of the cover's type / accents (>= 2 %, e.g. the violet of the MAD logo, the soft salmon of the RISAR
+    # outline) beats a black / grey / dark main colour. It is only darkened lightly (yellow contrast >= 3, keeps the tone).
+    # The background must clearly differ from the cover's edge (mean ΔE >= 25), otherwise the cover melts into it.
+    a120 = np.asarray(im).astype(float)
+    ring = np.concatenate([a120[:5].reshape(-1, 3), a120[-5:].reshape(-1, 3), a120[:, :5].reshape(-1, 3), a120[:, -5:].reshape(-1, 3)])
+    ring_lab = _lab(ring)
+    def sep(rgb):
+        return float(np.linalg.norm(ring_lab - _lab(rgb), axis=1).mean())
+    def chroma(rgb):
+        l = _lab(rgb)
+        return float(np.hypot(l[1], l[2]))
+    best = None
+    for g in groups:
+        if g["n"] / total < 0.02 or chroma(g["rgb"]) < 20 or not colourful(g["rgb"]):
+            continue
+        cand = yellow_ground(g["rgb"], 3.0)
+        sc = sep(cand)
+        if sc >= 25 and (best is None or sc > best[0]):
+            best = (sc, cand, g)
+    if best and (chroma(bg) < 20 or sep(bg) < 25):
+        bg = best[1]
+    elif sep(bg) < 25 and len(main) == 2:                        # no colour on the cover: at least the main colour that separates
+        other = yellow_ground(main[1 - pick]["rgb"])
+        if sep(other) > sep(bg):
+            bg = other
     ink = INK                                                  # type always yellow (user, 01.12.26), never black
     faint = tuple(int(b_ + (c - b_) * .25) for b_, c in zip(bg, ink))
     if debug:

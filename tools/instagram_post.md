@@ -266,6 +266,11 @@ das Cover besser abhebt (mittlerer Farbabstand ΔE, farbige Kandidaten +30 %, Se
 `cover_palette()` in `tools/genre_carousel.py`). Schrift gelb oder schwarz, je nach besserem Kontrast. Dezenter Schatten
 im Winkel unter dem Cover (nur rechts und unten sichtbar). Zu kleine Shop-Covers (< 450 px): hochaufgelöste Quelle
 (Bandcamp `_10.jpg`, Label-/Shopseite) in `tools/cover_override.json` eintragen.
+**Farbe und Trennung (Nutzer, 06.12.26, gilt für alle Karussells):** Farbe ist immer erwünscht, wenn möglich. Cover und
+Hintergrund müssen sich stets klar trennen (nie schwarzes Cover auf schwarzem Grund). Hat das Cover eine Farbe in Typo/Akzenten
+(ab 2 %), wird diese der Hintergrund statt eines schwarzen/grauen Haupttons (z. B. MAD002: Violett/Blau des Logos; Risar: das
+weiche Lachs-Rot-Orange der Kontur), nur leicht abgedunkelt (Gelb-Kontrast ≥ 3, Farbton bleibt). Abstand zum Coverrand ΔE ≥ 25
+(`cover_palette()`). In der Vorschau prüfen; Einzelfälle über `tools/carousel_bg.json`.
 
 **Caption** (aus carousel.json bauen, Format wie bisher):
 ```
