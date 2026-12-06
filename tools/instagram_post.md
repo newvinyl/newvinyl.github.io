@@ -62,6 +62,8 @@ Abständen der mobilen Website (44 px Rand, 22 px Abstand), Datum grau darunter.
 Dann jede Platte allein über die volle Breite (992 px), darunter Artist, Titel (kursiv), eine graue Zeile Label + Katalognr.
 · Format · Shop, Fortschritt in 4 Teilen. Kein Track-Name, kein Genre, kein Equalizer. Am Schluss zurück zum Raster.
 `known_first()` wird nicht mehr verwendet (keine Platte bevorzugen); «nie Ambient zuerst» bleibt.
+**Fresh today: nur markieren, keine Mitautoren/Collabs (Nutzer, 06.12.26).** Shops generell nur markieren, nie als Collab einladen.
+Erster Post im neuen Design: 06.12.26, https://www.instagram.com/reel/Dgm-S08h7GP/
 
 ## 1. Ist das Video von heute fertig?
 
