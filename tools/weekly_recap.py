@@ -55,10 +55,16 @@ def best_cover(arr, offline, seed):
         return digs.get_cover(arr, True, seed)
     import io, coverlife, single_reel
     best, bk = None, None
-    for x in arr:
-        if not x.get("cover"):
+    try:   # hand-found hi-res covers, same file as single_reel/genre_carousel (06.12.26)
+        ov = json.load(open(os.path.join(ROOT, "tools", "cover_override.json"), encoding="utf-8"))
+    except FileNotFoundError:
+        ov = {}
+    extra = [u for x in arr for u in ov.get(digs.gkey(x), [])]
+    for i, x in enumerate(arr):
+        if not x.get("cover") and not (i == 0 and extra):
             continue
-        for u in dict.fromkeys([single_reel.hires(x["cover"])] + digs.cover_urls([x]) + [x["cover"]]):
+        cand = (extra if i == 0 else []) + ([single_reel.hires(x["cover"])] + digs.cover_urls([x]) + [x["cover"]] if x.get("cover") else [])
+        for u in dict.fromkeys(cand):
             try:
                 im = Image.open(io.BytesIO(digs.fetch(u))).convert("RGB")
             except Exception as e:
