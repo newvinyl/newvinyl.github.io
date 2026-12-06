@@ -54,6 +54,15 @@ Winkel), solange ein anderer Track läuft (`digs_oneview.render`).
 **Signature-Farbe Gelb #fbed4f (Nutzer, 06.12.26):** Gelb ist unsere Signature-Farbe, auf Instagram und auf der Website (Mint #8fd3b0 dort überall durch Gelb ersetzt, `--neon`). Kein Mint mehr in neuen Designs.
 **Karussell-Regel (Nutzer, 01.12.26):** nie weisser Hintergrund, Schrift immer gelb (`yellow_ground()` in genre_carousel.py).
 
+**Neues Design «Fresh today» (Nutzer, 06.12.26, `tools/digs_fresh.py`, ersetzt `digs_oneview`):** Ziel: näher an der Website
+(Wiedererkennung) und keine Platte hervorheben – alle bekommen gleich viel Fläche und Zeit. **4 Platten** à 11 s (4 Labels).
+Titelseite = Startbild: «Fresh today» (gelb, Archivo Black) links, rechts «N RECORDS» (grau) = Anzahl unter «Fresh today»
+auf der Website (`fresh_count()` in digs.py, gleiche Gruppierung wie index.html), darunter die Covers im 2er-Raster mit den
+Abständen der mobilen Website (44 px Rand, 22 px Abstand), Datum grau darunter. Kein Logo, keine Linie, keine URL.
+Dann jede Platte allein über die volle Breite (992 px), darunter Artist, Titel (kursiv), eine graue Zeile Label + Katalognr.
+· Format · Shop, Fortschritt in 4 Teilen. Kein Track-Name, kein Genre, kein Equalizer. Am Schluss zurück zum Raster.
+`known_first()` wird nicht mehr verwendet (keine Platte bevorzugen); «nie Ambient zuerst» bleibt.
+
 ## 1. Ist das Video von heute fertig?
 
 - Repo `newvinyl/newvinyl.github.io` (Branch `main`) holen bzw. `git pull`.

@@ -324,7 +324,8 @@ def known_first(combo):
     return combo
 
 def choose(cands, banned, n=3):
-    return known_first(no_ambient_first(_choose(cands, banned, n)))
+    # no record is highlighted any more (user 06.12.26: all get the same attention) -> known_first() no longer used
+    return no_ambient_first(_choose(cands, banned, n))
 
 def _choose(cands, banned, n=3):
     pool = [c for c in cands if c["key"] not in banned][:45]
@@ -724,6 +725,30 @@ def shop_ig(shop):
 def where(p):
     return ("Pre-order at %s" if p.get("pre") else "Available at %s") % shop_ig(p["shop_full"])
 
+def _fold(s):
+    import unicodedata
+    return "".join(ch for ch in unicodedata.normalize("NFKD", s or "") if not unicodedata.combining(ch)).lower()
+
+def _norm(s):
+    """same as norm() in index.html: group key for one record across shops"""
+    s = re.sub(r"\(.*?\)|\[.*?\]", "", _fold(s))
+    s = re.sub(r'\b(ep|lp|12"?|2x12"?)\b', "", s)
+    return "".join(ch for ch in s if ch.isalnum())
+
+def fresh_count(data, day):
+    """number of records under «Fresh today» on monthlyvinyl.net (same grouping as build() in index.html: first
+    seen in any shop today, at least one shop with a preview)"""
+    G = {}
+    for S in data["shops"]:
+        for x in S.get("items") or []:
+            G.setdefault(x.get("gk") or _norm(x["a"]) + "|" + _norm(x["t"]), []).append(x)
+    n = 0
+    for arr in G.values():
+        first = min(x.get("first_seen") or (x.get("m") or "0000-00") + "-01" for x in arr)
+        if first == day and any(t.get("u") for x in arr for t in x.get("tr") or []):
+            n += 1
+    return n
+
 def caption(picks, date_s):
     """minimal: findable via search (artist, title, label) + the site. Nobody reads captions."""
     nums = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣", "9️⃣"]
@@ -741,7 +766,7 @@ RDUR = 45
 # Brand colour schemes for the reel (site colours: yellow, mint, coral on black). Never the same scheme twice in a row.
 GRN, PNK, BLK, YEL = (143, 211, 176), (239, 122, 109), (13, 13, 13), (251, 237, 79)   # mint #8fd3b0, coral #ef7a6d
 REEL_V = 23   # bump to re-render today's reel after a design change
-DIGS_V = 10   # bump to re-render today's digs video after a design change
+DIGS_V = 11   # bump to re-render today's digs video after a design change
 # One text colour per reel (type, play button, bars, progress all in that colour).
 # Black bg → yellow, mint or coral type (random) · coral, mint or yellow bg → black type (light brand colours need dark type).
 SCHEMES = {
@@ -1203,7 +1228,7 @@ def main():
     log(len(cands), "candidates for", day)
     rate_covers(cands, a.offline)
     banned, picks = set(), None
-    NP = int(reel_request(day).get("n") or 3)        # number of digs records (default 3; e.g. 6 on request)
+    NP = int(reel_request(day).get("n") or 4)        # number of digs records (default 4 since 06.12.26, user)
     if keep:
         return reel_only(a, data, day, date_s, ymd, history, keep, cands, fx, hist_p)
     want_keys = [k.lower() for k in (reel_request(day).get("keys") or [])]   # hand-picked digs in this order (user wish)
@@ -1258,12 +1283,12 @@ def main():
     poster = os.path.join(a.work, "todays-digs-%s.jpg" % ymd)
     seeds = [look_seed(ymd, p["key"], "digs") for p in P]
     offs = [max(0.0, min(p["start"] - 1.0, len(p["audio"]) / SR - 15.5)) for p in P]
-    DSEG = 15 if NP <= 3 else 10
-    import digs_oneview                                   # one view, all three covers (since 26.10.26)
+    DSEG = 15 if NP <= 3 else 11 if NP == 4 else 10
+    import digs_fresh                                     # «Fresh today» design close to the website (since 06.12.26)
     d_ = dt.date.fromisoformat(day)
-    digs_oneview.render(P, [fade(seg(p["audio"], o, DSEG), 0.25, 0.6) for p, o in zip(P, offs)], DSEG,
-                        "%d %s %d" % (d_.day, MONTHS[d_.month - 1][:3].upper(), d_.year), vpath, poster)
-    looks = ["one view"]
+    digs_fresh.render(P, [fade(seg(p["audio"], o, DSEG), 0.25, 0.6) for p, o in zip(P, offs)], DSEG,
+                      "%d %s %d" % (d_.day, MONTHS[d_.month - 1][:3].upper(), d_.year), vpath, poster, fresh_count(data, day))
+    looks = ["fresh today"]
     dhook = None                                          # text hook removed (26.10.26)
     base = "https://github.com/%s/releases/download/%s/" % (REPO, RELEASE_TAG)
     cap = caption(P, date_s)
