@@ -44,6 +44,7 @@ Only fill "st", "bpm" and "mk" when the shop page shows them; never guess. Never
 
 TRACK is one of: {"s":side like "A1","n":track name,"u":direct mp3 preview URL} (preferred) or
 {"s":..,"n":..,"yt":YouTube video id} or {"s":"","n":"Whole EP on YouTube","ytl":YouTube playlist id}
+or {"s":"","n":"<title> on Bandcamp","bc":numeric Bandcamp album id,"bcu":Bandcamp album URL}
 or {"s":..,"n":..,"page":product URL} (last resort, not playable on the page).
 
 Keep every existing item (never delete; the start page shows this month and last month, older months
@@ -221,6 +222,12 @@ plus label if helpful) and use a result only if its title clearly names this art
 or one of its tracks. Use youtube.com/watch?v=ID as {"yt":ID} and official album playlists
 (list=OLAK5uy_… or a label playlist named after this release) as {"ytl":ID}. Never guess IDs. Do at
 most 40 YouTube searches per run; new items first.
+(c) if YouTube has nothing, search Bandcamp (WebSearch, allowed_domains ["bandcamp.com"]); use an album page only
+if it clearly is this release (artist / label + title). Store {"bc":album id,"bcu":url} when the numeric album id is
+known (item_id in the page's bc-page-properties, or album=… in its embed code); otherwise only {"bcu":url}.
+Since 07.12.26 (user) the start page also shows records without any mp3 when they have "yt", "ytl", "bc" or "bcu":
+play opens a YouTube / Bandcamp player inside the cover (bcu without id opens the Bandcamp page). Records with
+none of these stay hidden, so step 6 matters most for today's really new records.
 
 ## 7. Write
 

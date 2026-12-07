@@ -256,6 +256,8 @@ body.playing .ffab{bottom:calc(116px + env(safe-area-inset-bottom,0px))}
 .seo .static h3{font-size:13px;margin:8px 0 0;color:var(--fg)}
 .seo .static p{margin:0}
 .card.hit .front{outline:4px solid var(--pink);outline-offset:-4px}
+.vbox{position:absolute;inset:0;z-index:6;background:#000}.vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vbox .vx{all:unset;cursor:pointer;position:absolute;top:6px;right:6px;width:34px;height:34px;display:flex;align-items:center;justify-content:center;background:var(--ink);color:var(--white);border:1.5px solid var(--white);font:700 20px/1 var(--display);z-index:2}
 .note{max-width:62ch;margin:30px 0 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
 .load{padding:40px 0;font-family:var(--mono);color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.flip{transition:none}.bagtop.pop{animation:none}}
@@ -478,13 +480,15 @@ function build(data){
   const recs=[];
   for(const [gk,all] of Object.entries(G)){
     const first=all.map(x=>x.first_seen||((x.m||"0000-00")+"-01")).sort()[0];
-    const nu=x=>new Set((x.tr||[]).filter(t=>t.u).map(t=>t.u)).size;const src=all.reduce((b,x)=>nu(x)>(b?nu(b):0)?x:b,null);if(!src)continue; // Shop mit den meisten Hörproben
+    const nu=x=>new Set((x.tr||[]).filter(t=>t.u).map(t=>t.u)).size;let src=all.reduce((b,x)=>nu(x)>(b?nu(b):0)?x:b,null);
+    // Ohne mp3: Platte trotzdem zeigen, wenn es ein YouTube-Video / eine Playlist oder Bandcamp gibt (User 07.12.26)
+    let vid=null;if(!src){for(const x of all){const t=(x.tr||[]).find(t=>t.yt||t.ytl||t.bc||t.bcu);if(t){vid={...t,shop:x.S.shop};src=x;break}}if(!src)continue}
     // Ausverkauft (tools/stock_check.py): günstigster Shop, der sie noch hat; nur wenn alle "out" melden, gilt die Platte als ausverkauft
     const avail=all.filter(x=>x.st!=="out"),out=!avail.length;
     const priced=(out?all:avail).filter(x=>x.chf!=null&&!isNaN(x.chf)).sort((a,b)=>a.chf-b.chf);
     const main=priced[0]||src;
     const cover=(all.map(x=>COVER_FIX[x.url]).find(Boolean))||(all.find(x=>/yoyaku|phonica|cloudfront|kompakt/.test(x.cover||""))||all.find(x=>x.cover)||{}).cover||"";
-    recs.push({gk,first,all,main,key:main.key,src,tracks:(src.tr||[]).filter(t=>t.u),cover,out,shops:new Set(all.map(x=>x.S.shop)).size});
+    recs.push({gk,first,all,main,key:main.key,src,vid,tracks:(src.tr||[]).filter(t=>t.u),cover,out,shops:new Set(all.map(x=>x.S.shop)).size});
   }
   ALL=recs;renderFeed();checkShareLink();
 }
@@ -589,10 +593,11 @@ function card(r,i){
     back.innerHTML=`      <button class="shr" type="button" aria-label="Share ${esc(m.a)} – ${esc(m.t)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v8h14v-8"/></svg></button>
       <div class="ar">${esc(m.a)}</div><div class="ti">${esc(m.t)}</div>
       <div class="me"><button type="button" class="fl fls" data-ft="shop" data-fv="${esc(m.S.shop)}">${esc(m.S.shop)}</button> · ${esc(m.l)}${m.cat?" · "+esc(m.cat):""}${m.f?" · "+esc(m.f):""}${m.g?"<br>"+gTokens(m.g):""}</div>
-      <ol>${r.tracks.slice(0,6).map((t,ti)=>`<li data-t="${ti}"><button type="button"><span class="s">${esc(t.s||"")}</span><span>${esc(t.n||"Preview")}</span></button></li>`).join("")}</ol>
+      <ol>${!r.tracks.length&&r.vid?`<li class="vl"><button type="button"><span class="s">${r.vid.bc||r.vid.bcu?"BC":"YT"}</span><span>${esc(r.vid.n||(r.vid.bc||r.vid.bcu?"Listen on Bandcamp":"Watch on YouTube"))}</span></button></li>`:""}${r.tracks.slice(0,6).map((t,ti)=>`<li data-t="${ti}"><button type="button"><span class="s">${esc(t.s||"")}</span><span>${esc(t.n||"Preview")}</span></button></li>`).join("")}</ol>
       <div class="more-tr" hidden></div>`;
     el.querySelector(".shr").onclick=e=>{e.stopPropagation();DESK?sharePop(r,el.querySelector(".shr")):shareRec(r)};
-    back.querySelectorAll("li").forEach(li=>{li.querySelector("button").onclick=()=>play(i,+li.dataset.t);li.classList.toggle("on",cur===i&&+li.dataset.t===trackIdx)});
+    back.querySelectorAll("li.vl button").forEach(b=>b.onclick=e=>{e.stopPropagation();flip(false);playVid(i,el)});
+    back.querySelectorAll("li:not(.vl)").forEach(li=>{li.querySelector("button").onclick=()=>play(i,+li.dataset.t);li.classList.toggle("on",cur===i&&+li.dataset.t===trackIdx)});
     const ctl=document.createElement("div");ctl.className="ctl";
     ctl.innerHTML=`<div class="price">${money(m.S.cur,m.p)}${others.length?`<small class="low">lowest of ${others.length+1} shops</small>`:""}${m.url?`<a class="buy" href="${esc(m.url)}" target="_blank" rel="noopener" data-shop="${esc(m.S.shop)}">Available at <u>${esc(m.S.shop)}</u></a>`:""}</div><button class="add" type="button"></button>`;
     back.appendChild(ctl);
@@ -608,6 +613,7 @@ function card(r,i){
   el.querySelector(".front").onclick=e=>{if(e.target.closest(".add,.play,.cseek"))return;flip(true)};
   // Play: Tipp = abspielen / Pause / weiter (wie überall üblich); nächster Track über ⏭ in der Player-Leiste
   el.querySelector(".play").onclick=()=>{
+    if(!r.tracks.length){playVid(i,el);return}
     if(cur!==i){play(i,0);return}
     if(au.paused)au.play().catch(()=>{});else{au.pause();track("Pause via cover")}
   };
@@ -850,8 +856,21 @@ const sb=document.getElementById("srchbtn"),srow=document.getElementById("srow")
 sb.onclick=()=>{const open=srow.hidden;srow.hidden=!open;sb.setAttribute("aria-expanded",open);if(open)q.focus();else{q.value="";const had=F.q;F.q="";if(had)renderFeed();else applyFilter()}};
 q.oninput=()=>{const was=F.q;F.q=fold(q.value.trim());if(!!was!==!!F.q||F.q)renderFeed();else applyFilter()};
 document.getElementById("sx").onclick=()=>{if(!q.value&&!F.q){srow.hidden=true;sb.setAttribute("aria-expanded",false);q.blur();applyFilter();return}q.value="";F.q="";renderFeed();q.focus()};
+// Video / Bandcamp statt mp3: Player direkt im Cover (YouTube ohne Cookies); Bandcamp ohne Album-ID öffnet die Seite
+function vidUrl(v){if(v.yt)return`https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.yt)}?autoplay=1&playsinline=1&rel=0`;
+  if(v.ytl)return`https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(v.ytl)}&autoplay=1&playsinline=1&rel=0`;
+  if(v.bc)return`https://bandcamp.com/EmbeddedPlayer/album=${encodeURIComponent(v.bc)}/size=large/bgcol=0d0d0d/linkcol=fbed4f/tracklist=true/artwork=none/transparent=true/`;return null}
+function stopVid(){document.querySelectorAll(".card .vbox").forEach(b=>b.remove())}
+function playVid(i,el){const r=RECS[i];if(!r||!r.vid)return;
+  const u=vidUrl(r.vid);track("Play",{shop:r.src.S.shop,where:"feed",kind:r.vid.bc||r.vid.bcu?"bandcamp":"youtube"});
+  if(!u){window.open(r.vid.bcu||r.src.url,"_blank","noopener");return}
+  if(!au.paused)au.pause();stopVid();
+  const f=el.querySelector(".front"),b=document.createElement("div");b.className="vbox";
+  b.innerHTML=`<iframe src="${esc(u)}" title="${esc(r.main.a)} – ${esc(r.main.t)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><button class="vx" type="button" aria-label="Close player">×</button>`;
+  b.onclick=e=>e.stopPropagation();b.querySelector(".vx").onclick=e=>{e.stopPropagation();stopVid()};f.appendChild(b)}
 function play(i,t){
-  const r=RECS[i];if(!r)return;
+  const r=RECS[i];if(!r)return;if(!r.tracks.length){const c=document.querySelector(`.card[data-i="${i}"]`);if(c)playVid(i,c);return}
+  stopVid();
   if(cur!==i)track("Play",{shop:r.src.S.shop,where:"feed"});
   cur=i;trackIdx=t;au.src=r.tracks[t].u;au.play().catch(()=>{});
   document.querySelectorAll(".card").forEach(c=>{c.classList.toggle("playing",+c.dataset.i===i);c.querySelectorAll(".backf li").forEach(li=>li.classList.toggle("on",+c.dataset.i===i&&+li.dataset.t===t))});
@@ -864,7 +883,7 @@ function next(){
   const r=RECS[cur];if(!r)return;
   // nächster Track dieser Platte, danach nächste sichtbare Platte
   if(trackIdx+1<r.tracks.length)return play(cur,trackIdx+1);
-  let n=cur+1;while(n<RECS.length&&!matches(RECS[n]))n++;
+  let n=cur+1;while(n<RECS.length&&(!matches(RECS[n])||!RECS[n].tracks.length))n++;
   if(n<RECS.length){buildTo(n);play(n,0);const c=document.querySelector(`.card[data-i="${cur}"]`);if(c)c.scrollIntoView({behavior:"smooth",block:"center"})}
 }
 au.addEventListener("ended",next);
