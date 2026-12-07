@@ -70,7 +70,18 @@ Discogs: kein früheres Vinyl, kein «repress»/«reissue»). Lässt sich das ni
 **Signature-Farbe Gelb #fbed4f (Nutzer, 06.12.26):** Gelb ist unsere Signature-Farbe, auf Instagram und auf der Website (Mint #8fd3b0 dort überall durch Gelb ersetzt, `--neon`). Kein Mint mehr in neuen Designs.
 **Karussell-Regel (Nutzer, 01.12.26):** nie weisser Hintergrund, Schrift immer gelb (`yellow_ground()` in genre_carousel.py).
 
-**Neues Design «Fresh today» (Nutzer, 06.12.26, `tools/digs_fresh.py`, ersetzt `digs_oneview`):** Ziel: näher an der Website
+**Design 2 «Fresh today» (Nutzer, 07.12.26, `tools/digs_fresh.py`, `DIGS_V` 12) – ersetzt das Design vom 06.12.26:**
+Die Startansicht bleibt stehen (nichts swipt, kein Zoom, keine gelbe Kontur, keine drehenden Platten): «Fresh today» +
+«N RECORDS», **6 Covers** im 2×3-Raster über den ganzen 9:16-Bildschirm (Website-Abstände 44/22 px), Datum darunter.
+Die Platten laufen in **zufälliger, spielerischer Reihenfolge** (`order()`: nie die nächste in Leserichtung, nie ein direkter
+Nachbar, kein regelmässiges Muster, nie Ambient zuerst), **je 5 s**. Die laufende Karte **dreht sich wie auf der Website**
+(rotateY mit Perspektive, 0.55 s) und zeigt die Rückseite: Artist, Titel kursiv, Label + Katalognr. · Format, Trackliste
+(laufender Track gelb mit ▶), «Available at <Shop>»; dann zurück. Total ca. 31 s, Startbild = Raster.
+**Cover-Regeln im Skript (`get_cover_strict`):** nur das Bild des genannten Shops, mindestens **300 px** (Nutzer 07.12.26:
+im Raster vertretbar; 240 px wird weich), sonst ein identisches hochaufgelöstes Bild aus `cover_override.json` (wird
+automatisch auf «gleiches Bild» geprüft), nie ein Foto der Platte selbst. Gibt es keine 6, werden es 4.
+
+**Altes Design «Fresh today» (Nutzer, 06.12.26, `tools/digs_fresh.py`, ersetzt `digs_oneview`):** Ziel: näher an der Website
 (Wiedererkennung) und keine Platte hervorheben – alle bekommen gleich viel Fläche und Zeit. **4 Platten** à 11 s (4 Labels).
 Titelseite = Startbild: «Fresh today» (gelb, Archivo Black) links, rechts «N RECORDS» (grau) = Anzahl unter «Fresh today»
 auf der Website (`fresh_count()` in digs.py, gleiche Gruppierung wie index.html), darunter die Covers im 2er-Raster mit den
