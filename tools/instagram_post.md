@@ -59,12 +59,13 @@ ungenauen Plattenmitte (256-px-Analyse); `coverlife._refine_disc` misst sie seit
 **Keine Platte in schwarzer Hülle drehen (Nutzer, 07.12.26):** Zeigt das Bild die Platte/das Label in bzw. auf einer
 (schwarzen) Fläche, die wie ein Cover wirkt, sieht das Drehen fake aus («als würde sich ein Teil des Covers drehen»).
 Solche Platten nicht als Platte des Tages (und nicht im Digs) wählen, sondern eine andere nehmen (7.12.: Radial – A Cloudless Sky ersetzt).
-**Cover muss dem Shop-Bild entsprechen (Nutzer, 07.12.26):** Zeigt der Shop ein anderes Bild als Bandcamp/Label (z. B. Chris
-Stussy – Lost, Found & Forgotten: Vinyl Underground Himmel mit Drachen, Bandcamp Tempeldach), die Platte NICHT posten – Besucher
-sollen auf Instagram dasselbe Cover sehen wie im Shop. Eine hochaufgelöste Quelle nur verwenden, wenn sie dasselbe Bild zeigt.
-**Nur echte Neuerscheinungen (Nutzer, 07.12.26):** Ist die Musik schon länger digital erschienen (Bandcamp «released …» Wochen
-oder Monate zurück, z. B. Chris Stussy April 2026, Haruka PTC5 August 2026) und taucht nur das Vinyl jetzt neu auf, NICHT posten.
-Vor jeder Vorschau das Bandcamp-/Label-Datum prüfen.
+**Cover immer identisch mit dem Shop-Bild (Nutzer, 07.12.26, ohne Ausnahme):** Wir erwähnen die Shops – sie sollen sich nicht
+ärgern und die Käufer nicht verwirrt werden. Zeigt der Shop ein anderes Bild als Bandcamp/Label (z. B. Chris Stussy – Lost, Found
+& Forgotten: Vinyl Underground Himmel mit Drachen, Bandcamp Tempeldach), die Platte NICHT posten. Eine hochaufgelöste Quelle nur
+verwenden, wenn sie genau dasselbe Bild zeigt.
+**Erste Vinyl-Ausgabe ist ok (Nutzer, 07.12.26):** Meist erscheint das Vinyl zuerst, dann digital. Ist die Musik schon früher
+digital erschienen, darf die Platte trotzdem gepostet werden, wenn sicher ist, dass es die **erste Vinyl-Ausgabe** ist (Bandcamp/Label/
+Discogs: kein früheres Vinyl, kein «repress»/«reissue»). Lässt sich das nicht sicher klären, nicht posten bzw. in der Vorschau klar sagen.
 **Abwechslung bei den Genres (Nutzer, 07.12.26):** Nicht immer Techno; wenn möglich auch Ruhiges, Ambient oder House.
 **Signature-Farbe Gelb #fbed4f (Nutzer, 06.12.26):** Gelb ist unsere Signature-Farbe, auf Instagram und auf der Website (Mint #8fd3b0 dort überall durch Gelb ersetzt, `--neon`). Kein Mint mehr in neuen Designs.
 **Karussell-Regel (Nutzer, 01.12.26):** nie weisser Hintergrund, Schrift immer gelb (`yellow_ground()` in genre_carousel.py).
