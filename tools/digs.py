@@ -1356,11 +1356,11 @@ def main():
                         base + os.path.basename(poster), fname, cap, P, note)]
     caps = [cap]
     # Reel: one other release, RDUR (45) s
-    rels = make_reels(a, cands, fx, {p["key"] for p in P}, {c["fam"] for c in picks}, history, date_s, ymd, base)
+    rels = []          # single show-case reels switched off (user 30.10.26 stopped posting them, 07.12.26: «ja abschalten»)
     for j, rel in enumerate(rels):
         files += rel["files"]; caps.append(rel["cap"]); sections.insert(j, rel["section"])
     entry["reels"] = [r["entry"] for r in rels]
-    entry["reel"] = rels[0]["entry"] if rels else {"key": "", "title": "(none)", "video": ""}
+    entry["reel"] = rels[0]["entry"] if rels else {"key": "", "title": "(none)", "video": "", "v": REEL_V}   # v: no reel_only re-run
     history.insert(0, entry)
     write_page(date_s, sections, history, caps)
     json.dump(history[:60], open(hist_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
