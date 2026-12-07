@@ -51,6 +51,15 @@ das Cover ist immer ganz zu sehen. Fotos, die die Platte bzw. das Label zeigen (
 `record_disc`); der Hintergrund bleibt stehen. Ragt die Platte schon im Shop-Foto über den Rand, dreht sie nicht.
 **Today's Digs: nur die laufende Platte dreht (Nutzer, 06.12.26).** Die anderen Platten stehen still (an ihrem letzten
 Winkel), solange ein anderer Track läuft (`digs_oneview.render`).
+**Qualität muss perfekt sein (Nutzer, 07.12.26):** Alles, was nach aussen geht, muss einwandfrei sein. Das Digs vom 7.12.
+wurde nach dem Posten wieder gelöscht: die erste Platte wabbelte beim Drehen und mehrere Covers waren unscharf (Shop-Bilder
+mit 140–150 px hochgezogen). Darum: nur Covers ab ca. 1000 px (sonst hochaufgelöste Quelle in `tools/cover_override.json`,
+z. B. Bandcamp `_10.jpg`) und vor jeder Vorschau die Videos auf Schärfe und ruhiges Drehen prüfen. Das Wabbeln kam von einer
+ungenauen Plattenmitte (256-px-Analyse); `coverlife._refine_disc` misst sie seit 7.12.26 in voller Auflösung (< 0.2 px).
+**Keine Platte in schwarzer Hülle drehen (Nutzer, 07.12.26):** Zeigt das Bild die Platte/das Label in bzw. auf einer
+(schwarzen) Fläche, die wie ein Cover wirkt, sieht das Drehen fake aus («als würde sich ein Teil des Covers drehen»).
+Solche Platten nicht als Platte des Tages (und nicht im Digs) wählen, sondern eine andere nehmen (7.12.: Radial – A Cloudless Sky ersetzt).
+**Abwechslung bei den Genres (Nutzer, 07.12.26):** Nicht immer Techno; wenn möglich auch Ruhiges, Ambient oder House.
 **Signature-Farbe Gelb #fbed4f (Nutzer, 06.12.26):** Gelb ist unsere Signature-Farbe, auf Instagram und auf der Website (Mint #8fd3b0 dort überall durch Gelb ersetzt, `--neon`). Kein Mint mehr in neuen Designs.
 **Karussell-Regel (Nutzer, 01.12.26):** nie weisser Hintergrund, Schrift immer gelb (`yellow_ground()` in genre_carousel.py).
 
