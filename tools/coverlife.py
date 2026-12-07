@@ -516,7 +516,48 @@ def record_disc(im):
     diff = np.abs(ring(r - 5) - ring(r + 5)).sum(1)
     if (diff > .25).mean() < .85:
         return None
-    return x / 256, y / 256, r / 256
+    return _refine_disc(im, x / 256, y / 256, r / 256)
+
+def _refine_disc(im, fx, fy, fr):
+    """Exact centre and radius of the disc at full resolution (the 256 px analysis is off by up to ~1 %, which makes
+    the turning record wobble; user 07.12.26: «die erste Platte hat gewabbelt»). Finds the disc edge along 360 rays
+    (strongest brightness step near the rough radius) and fits a circle (least squares, outliers dropped).
+    Falls back to the rough values if the edge is not clear."""
+    try:
+        g = np.asarray(im.convert("L")).astype(np.float32)
+        h, w = g.shape
+        g = cv2.GaussianBlur(g, (0, 0), max(.8, w / 800))
+        cx, cy, r = fx * w, fy * h, fr * w
+        pts = []
+        for t in np.linspace(0, 2 * np.pi, 360, endpoint=False):
+            rs = np.arange(r * .92, r * 1.08, .5)
+            xs, ys = cx + rs * np.cos(t), cy + rs * np.sin(t)
+            ok = (xs > 1) & (xs < w - 2) & (ys > 1) & (ys < h - 2)
+            if ok.sum() < 10:
+                continue
+            v = cv2.remap(g, xs[ok].astype(np.float32)[None], ys[ok].astype(np.float32)[None], cv2.INTER_LINEAR)[0]
+            gr = np.abs(np.diff(v))
+            i = int(gr.argmax())
+            if gr[i] >= 12:
+                pts.append((xs[ok][i] + .25 * np.cos(t), ys[ok][i] + .25 * np.sin(t)))
+        pts = np.array(pts)
+        if len(pts) < 180:
+            return fx, fy, fr
+        for _ in range(3):
+            A = np.c_[2 * pts, np.ones(len(pts))]
+            sol = np.linalg.lstsq(A, (pts ** 2).sum(1), rcond=None)[0]
+            nx, ny = sol[0], sol[1]
+            nr = float(np.sqrt(sol[2] + nx * nx + ny * ny))
+            res = np.abs(np.hypot(pts[:, 0] - nx, pts[:, 1] - ny) - nr)
+            keep = res < max(1.5, 2.5 * np.median(res))
+            if keep.sum() < 180:
+                break
+            pts = pts[keep]
+        if np.hypot(nx - cx, ny - cy) > .03 * w or abs(nr - r) > .05 * w:
+            return fx, fy, fr
+        return nx / w, ny / h, nr / w
+    except Exception:
+        return fx, fy, fr
 
 RPM = 33.333
 _spin_mask = {}
