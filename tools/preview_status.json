@@ -1,15 +1,15 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "total": {
-  "records": 3601,
-  "tracks": 3492,
+  "records": 3629,
+  "tracks": 3520,
   "clip": 11,
   "none": 98
  },
  "shops": {
   "Hardwax": {
-   "records": 214,
-   "tracks": 213,
+   "records": 217,
+   "tracks": 216,
    "clip": 0,
    "none": 1
   },
@@ -26,14 +26,14 @@
    "none": 4
   },
   "Clone": {
-   "records": 403,
-   "tracks": 403,
+   "records": 410,
+   "tracks": 410,
    "clip": 0,
    "none": 0
   },
   "Redeye Records": {
-   "records": 862,
-   "tracks": 836,
+   "records": 877,
+   "tracks": 851,
    "clip": 5,
    "none": 21
   },
@@ -62,8 +62,8 @@
    "none": 33
   },
   "Vinyl Underground": {
-   "records": 376,
-   "tracks": 371,
+   "records": 377,
+   "tracks": 372,
    "clip": 0,
    "none": 5
   },
@@ -116,8 +116,8 @@
    "none": 0
   },
   "Ultrasuoni": {
-   "records": 66,
-   "tracks": 66,
+   "records": 68,
+   "tracks": 68,
    "clip": 0,
    "none": 0
   },
@@ -128,11 +128,11 @@
    "none": 4
   }
  },
- "pages_checked": 0,
- "new_from_shop_pages": 0,
- "copied_from_other_shop": 1,
+ "pages_checked": 83,
+ "new_from_shop_pages": 12,
+ "copied_from_other_shop": 2,
  "broken_clips_removed": 2,
- "clips_verified": 13819,
+ "clips_verified": 13942,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -151,12 +151,12 @@
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 1704,
+   "clips": 1710,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1222,
+   "clips": 1245,
    "failed": 0,
    "sample": []
   },
@@ -166,7 +166,7 @@
    "sample": []
   },
   "diggers.fr": {
-   "clips": 824,
+   "clips": 828,
    "failed": 0,
    "sample": []
   },
@@ -181,7 +181,7 @@
    "sample": []
   },
   "media.hardwax.com": {
-   "clips": 1134,
+   "clips": 1152,
    "failed": 0,
    "sample": []
   },
@@ -203,7 +203,7 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 2672,
+   "clips": 2729,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
@@ -220,17 +220,17 @@
   },
   "www.divertrecords.sk": {
    "clips": 6,
-   "failed": 6,
-   "sample": [
-    "https://www.divertrecords.sk/wp-content/uploads/2026/11/a-mishell-ivon-andrew-napoleon-a-million-reasons-air2nite-the-sleepers-recordz-tsrzv52-vinyl.mp3",
-    "https://www.divertrecords.sk/wp-content/uploads/2026/11/a1-doc-n-p1ll-rx-prescriptions-vol-2-serenity-now-recordings-s-now006-vinyl.mp3",
-    "https://www.divertrecords.sk/wp-content/uploads/2026/11/a2-doc-n-p1ll-rx-prescriptions-vol-2-serenity-now-recordings-s-now006-vinyl.mp3"
-   ]
-  },
-  "www.juno.co.uk": {
-   "clips": 2629,
    "failed": 0,
    "sample": []
+  },
+  "www.juno.co.uk": {
+   "clips": 2639,
+   "failed": 2639,
+   "sample": [
+    "https://www.juno.co.uk/MP3/SF1009968-01-01-01.mp3",
+    "https://www.juno.co.uk/MP3/SF1009968-01-01-02.mp3",
+    "https://www.juno.co.uk/MP3/SF1009968-01-02-01.mp3"
+   ]
   },
   "www.sideone.pl": {
    "clips": 728,
@@ -238,7 +238,7 @@
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 343,
+   "clips": 348,
    "failed": 0,
    "sample": []
   },
@@ -255,6 +255,6 @@
  },
  "unverifiable_hosts": [
   "www.betinos.com",
-  "www.divertrecords.sk"
+  "www.juno.co.uk"
  ]
 }
