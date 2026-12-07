@@ -266,3 +266,9 @@ conflict, re-read and merge, then publish again.
 
 One short line: new releases per shop, how many items became playable, whether fx was updated,
 whether the website push succeeded (verified), and which shops were skipped and why.
+
+Count two things separately (user, 07.12.26): "wirklich neu auf der Website" = records whose earliest
+first_seen across all shops (grouped by "gk" after tools/build_static.py, else artist + title) is today –
+only these appear under "Fresh today"; and "nur neuer Shop für bekannte Platte" = items added today to a
+shop for a record already on the site from an earlier day. Never report the second kind as new releases.
+If nothing is really new today, say so plainly ("heute keine neue Platte auf der Website").
