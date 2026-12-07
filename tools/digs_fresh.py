@@ -169,14 +169,35 @@ def state(t, seg_s):
 
 
 def order(ps, seed):
-    """random play order (user 07.12.26), never Ambient first (user 16.11.26)"""
+    """random play order (user 07.12.26), playful (user 07.12.26: «noch zufälliger, spielerischer»): never to the
+    next card in reading order (i -> i+1), never to a direct neighbour (left/right/above/below) where the grid
+    allows it, no regular pattern (same jump twice in a row, only 1–2 different jumps); a random one of all orders
+    that pass. Never Ambient first (16.11.26)."""
+    import itertools
+    n = len(ps)
     rng = np.random.default_rng(seed)
-    idx = list(rng.permutation(len(ps)))
-    if ps[idx[0]].get("fam") == "Ambient":
-        alt = [i for i in idx if ps[i].get("fam") != "Ambient"]
-        if alt:
-            idx.remove(alt[0]); idx.insert(0, alt[0])
-    return [int(i) for i in idx]
+    pos = [(i % 2, i // 2) for i in range(n)]
+    amb_ok = all(p.get("fam") == "Ambient" for p in ps)
+
+    def ok(idx, strict):
+        if ps[idx[0]].get("fam") == "Ambient" and not amb_ok:
+            return False
+        steps = list(zip(idx, idx[1:]))
+        if any(b == a + 1 for a, b in steps):
+            return False
+        if strict and any(abs(pos[a][0] - pos[b][0]) + abs(pos[a][1] - pos[b][1]) <= 1 for a, b in steps):
+            return False
+        d = [b - a for a, b in steps]
+        if n >= 4 and (len(set(d)) <= 2 or any(d[k] == d[k + 1] for k in range(len(d) - 1))):
+            return False                                     # 3,0,4,1,5,2 looks like a pattern
+        return True
+
+    perms = list(itertools.permutations(range(n))) if n <= 7 else [tuple(rng.permutation(n)) for _ in range(5000)]
+    for strict in (n >= 6, False):
+        good = [p for p in perms if ok(p, strict)]
+        if good:
+            return [int(i) for i in good[int(rng.integers(len(good)))]]
+    return [int(i) for i in rng.permutation(n)]
 
 
 def render(ps, audios, seg_s, date_s, path, poster, total_today, play=None):
