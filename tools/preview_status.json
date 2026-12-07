@@ -1,8 +1,8 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "total": {
-  "records": 3553,
-  "tracks": 3454,
+  "records": 3556,
+  "tracks": 3457,
   "clip": 11,
   "none": 88
  },
@@ -38,8 +38,8 @@
    "none": 21
   },
   "Yoyaku": {
-   "records": 194,
-   "tracks": 192,
+   "records": 196,
+   "tracks": 194,
    "clip": 0,
    "none": 2
   },
@@ -86,8 +86,8 @@
    "none": 3
   },
   "Diggers.fr": {
-   "records": 152,
-   "tracks": 147,
+   "records": 153,
+   "tracks": 148,
    "clip": 0,
    "none": 5
   },
@@ -128,11 +128,11 @@
    "none": 4
   }
  },
- "pages_checked": 0,
+ "pages_checked": 68,
  "new_from_shop_pages": 0,
  "copied_from_other_shop": 0,
  "broken_clips_removed": 2,
- "clips_verified": 13800,
+ "clips_verified": 13804,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -166,7 +166,7 @@
    "sample": []
   },
   "diggers.fr": {
-   "clips": 816,
+   "clips": 820,
    "failed": 0,
    "sample": []
   },
@@ -220,17 +220,17 @@
   },
   "www.divertrecords.sk": {
    "clips": 6,
-   "failed": 0,
-   "sample": []
+   "failed": 6,
+   "sample": [
+    "https://www.divertrecords.sk/wp-content/uploads/2026/11/a-mishell-ivon-andrew-napoleon-a-million-reasons-air2nite-the-sleepers-recordz-tsrzv52-vinyl.mp3",
+    "https://www.divertrecords.sk/wp-content/uploads/2026/11/a1-doc-n-p1ll-rx-prescriptions-vol-2-serenity-now-recordings-s-now006-vinyl.mp3",
+    "https://www.divertrecords.sk/wp-content/uploads/2026/11/a2-doc-n-p1ll-rx-prescriptions-vol-2-serenity-now-recordings-s-now006-vinyl.mp3"
+   ]
   },
   "www.juno.co.uk": {
    "clips": 2629,
-   "failed": 2629,
-   "sample": [
-    "https://www.juno.co.uk/MP3/SF1009968-01-01-01.mp3",
-    "https://www.juno.co.uk/MP3/SF1009968-01-01-02.mp3",
-    "https://www.juno.co.uk/MP3/SF1009968-01-02-01.mp3"
-   ]
+   "failed": 0,
+   "sample": []
   },
   "www.sideone.pl": {
    "clips": 728,
@@ -255,6 +255,6 @@
  },
  "unverifiable_hosts": [
   "www.betinos.com",
-  "www.juno.co.uk"
+  "www.divertrecords.sk"
  ]
 }
