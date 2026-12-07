@@ -5,23 +5,17 @@
    "haruka|ptc5",
    "chris stussy|lost, found & forgotten",
    "flipsight|tangerine tide",
-   "simplr|downtown soul / those days",
-   "frenk dublin|echo ltd 011 ep",
    "marko nastic & bosko balos present mooshoo clan|a journey to hyperspace"
   ],
   "titles": [
    "Haruka – PTC5",
    "Chris Stussy – Lost, Found & Forgotten",
    "Flipsight – Tangerine Tide",
-   "Simplr – Downtown Soul / Those Days",
-   "Frenk Dublin – ECHO LTD 011 EP",
    "Marko Nastic & Bosko Balos Present Mooshoo Clan – A Journey To Hyperspace"
   ],
   "shops": [
    "Clone",
    "Vinyl Underground",
-   "Redeye",
-   "Clone",
    "Redeye",
    "Redeye"
   ],
@@ -30,39 +24,12 @@
    "fresh today"
   ],
   "dv": 12,
-  "reels": [
-   {
-    "key": "mdhl|your trip",
-    "title": "MDHL – Your Trip",
-    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261207-1.mp4",
-    "look": "poster916 130 bpm",
-    "v": 23,
-    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261207-1.jpg"
-   },
-   {
-    "key": "marcal|khaos theory",
-    "title": "Marcal – Khaos Theory",
-    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261207-2.mp4",
-    "look": "poster916 138 bpm",
-    "v": 23,
-    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261207-2.jpg"
-   },
-   {
-    "key": "riko|backside",
-    "title": "Riko – Backside",
-    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261207-3.mp4",
-    "look": "poster916 114 bpm",
-    "v": 23,
-    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261207-3.jpg"
-   }
-  ],
+  "reels": [],
   "reel": {
-   "key": "mdhl|your trip",
-   "title": "MDHL – Your Trip",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261207-1.mp4",
-   "look": "poster916 130 bpm",
-   "v": 23,
-   "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261207-1.jpg"
+   "key": "",
+   "title": "(none)",
+   "video": "",
+   "v": 23
   }
  },
  {
