@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "fx": {
   "CHF": 1,
   "EUR": 0.9143,
@@ -212240,6 +212240,71 @@
      "m": "2026-12",
      "first_seen": "2026-12-05",
      "st": "in"
+    },
+    {
+     "a": "Fort Romeau",
+     "t": "Sunlight EP",
+     "l": "Rawax",
+     "cat": "RAWAX0361",
+     "f": "12\"",
+     "p": 15.0,
+     "g": "House",
+     "url": "https://yoyaku.io/release/fort-romeau-sunlight-ep-rawax0361/",
+     "cover": "https://yoyaku.io/wp-content/uploads/2026/11/RAWAX0361-400x400.jpg",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "Sunlight",
+       "u": "https://www.juno.co.uk/MP3/SF1160075-01-01-01.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Hows Music?",
+       "u": "https://www.juno.co.uk/MP3/SF1160075-01-01-02.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Moonlight",
+       "u": "https://www.juno.co.uk/MP3/SF1160075-01-02-01.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-07"
+    },
+    {
+     "a": "Lis Sarroca",
+     "t": "Rare Ocassion",
+     "l": "Rawax",
+     "cat": "RAWAX030LTD",
+     "f": "12\"",
+     "p": 15.5,
+     "g": "Techno",
+     "url": "https://yoyaku.io/release/lis-sarroca-rare-ocassion-rawax030ltd/",
+     "cover": "https://yoyaku.io/wp-content/uploads/2026/11/RAWAX030LTD-400x400.jpg",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "Far & Between",
+       "u": "https://www.juno.co.uk/MP3/SF1175965-01-01-01.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "No Edge",
+       "u": "https://www.juno.co.uk/MP3/SF1175965-01-01-02.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Was I Wrong",
+       "u": "https://www.juno.co.uk/MP3/SF1175965-01-02-01.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Last Summer",
+       "u": "https://www.juno.co.uk/MP3/SF1175965-01-02-02.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-07"
     }
    ],
    "country": "FR"
@@ -343538,7 +343603,8 @@
      "tr": [],
      "st": "out",
      "m": "2026-12",
-     "first_seen": "2026-12-02"
+     "first_seen": "2026-12-02",
+     "cid": 330936
     },
     {
      "a": "KOOkY",
@@ -354103,7 +354169,7 @@
        "u": "https://diggers.fr/wp-content/uploads/Soon/2026/4826D/FLIRT002/FLIRT002-B3.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-11",
      "first_seen": "2026-11-28",
      "cid": 207843
@@ -354162,10 +354228,47 @@
        "yt": "7wPmqasYwbs"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-01",
      "cid": 207930
+    },
+    {
+     "a": "Lovebirds Feat. Stee Downes",
+     "t": "I Want You In My Soul – Remixes",
+     "l": "",
+     "cat": "ROAD036",
+     "f": "12\"",
+     "p": 18.99,
+     "g": "Deep House",
+     "url": "https://diggers.fr/lovebirds-feat-stee-downes-i-want-you-in-my-soul-remixes/",
+     "cid": 209176,
+     "cover": "https://diggers.fr/wp-content/uploads/Soon/2026/4926B/ROAD036/ROAD036 - FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/4926B/ROAD036/ROAD036-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/4926B/ROAD036/ROAD036-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/4926B/ROAD036/ROAD036-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/4926B/ROAD036/ROAD036-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-07"
     }
    ]
   },
