@@ -367,7 +367,7 @@ def cover_urls(arr):
             urls.append(u)
     return list(dict.fromkeys(urls))
 
-COVER_MIN = 480          # px: below this a cover gets soft in the 485 px grid (user 07.12.26: covers must be sharp)
+COVER_MIN = 300          # px: shown at 485 px in the grid; 300–350 px still look clean there, 240 px gets soft (user 07.12.26)
 
 def _ov_urls(key):
     try:

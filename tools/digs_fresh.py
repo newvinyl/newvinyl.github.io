@@ -5,7 +5,7 @@
           website's mobile spacing (44 / 22 px at 1080 px), date (grey) below. Fills the 9:16 screen.
           Frame 0 is the poster / profile-grid thumbnail.
   records play in a random order (not predictable which comes next; never Ambient first), a few seconds each:
-          the playing cover gets the yellow outline of the playing card on the website (no zoom), then turns over
+          the playing cover (no zoom, no outline) turns over
           like a card on the website (rotateY, perspective) and shows the back: artist, title, label + cat no. ·
           format, the tracklist with the playing track in yellow, «Available at <Shop>». Then it turns back,
           the next one starts.
@@ -246,7 +246,7 @@ def render(ps, audios, seg_s, date_s, path, poster, total_today, play=None):
         x0, y0 = int(round(cx - s / 2)), int(round(cy - s / 2))
         im.paste(BG, (cells[i][0], cells[i][1], cells[i][0] + CS, cells[i][1] + CS))   # behind the turning card
         if ang <= 90:
-            face = front_face(fronts_big[i], big, ol)
+            face = fronts_big[i]                      # no yellow outline (user 07.12.26)
             a = ang
         else:
             face = backs[i]
