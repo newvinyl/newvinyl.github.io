@@ -221720,6 +221720,36 @@
      "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-05"
+    },
+    {
+     "a": "Maus & Stolle",
+     "t": "Part 3",
+     "l": "Rawax",
+     "cat": "RX-MS-01",
+     "f": "12\"",
+     "p": 16.9,
+     "g": "House",
+     "url": "https://kompakt.fm/releases/part_3",
+     "cover": "https://s3.amazonaws.com/media.kompakt.fm/01/assets/releases/fitted/6a68ad3d8104d-6a6a04e9a8868-fitted.jpg?v=2",
+     "tr": [
+      {
+       "s": "01",
+       "n": "Extra Vergine",
+       "u": "https://media.hardwax.com/audio/26841_01.mp3"
+      },
+      {
+       "s": "02",
+       "n": "Concrete",
+       "u": "https://media.hardwax.com/audio/26841_02.mp3"
+      },
+      {
+       "s": "03",
+       "n": "Taxi",
+       "u": "https://media.hardwax.com/audio/26841_03.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-07"
     }
    ]
   },
