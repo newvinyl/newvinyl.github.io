@@ -1,5 +1,65 @@
 [
  {
+  "date": "2026-12-07",
+  "keys": [
+   "marcal|khaos theory",
+   "chris stussy|lost, found & forgotten",
+   "simplr|downtown soul / those days",
+   "haruka|ptc5"
+  ],
+  "titles": [
+   "Marcal – Khaos Theory",
+   "Chris Stussy – Lost, Found & Forgotten",
+   "Simplr – Downtown Soul / Those Days",
+   "Haruka – PTC5"
+  ],
+  "shops": [
+   "Redeye",
+   "Vinyl Underground",
+   "Clone",
+   "Clone"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261207.mp4",
+  "looks": [
+   "fresh today"
+  ],
+  "dv": 11,
+  "reels": [
+   {
+    "key": "frenk dublin|echo ltd 011 ep",
+    "title": "Frenk Dublin – ECHO LTD 011 EP",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261207-1.mp4",
+    "look": "poster916 108 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261207-1.jpg"
+   },
+   {
+    "key": "mdhl|your trip",
+    "title": "MDHL – Your Trip",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261207-2.mp4",
+    "look": "poster916 130 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261207-2.jpg"
+   },
+   {
+    "key": "riko|backside",
+    "title": "Riko – Backside",
+    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261207-3.mp4",
+    "look": "poster916 114 bpm",
+    "v": 23,
+    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261207-3.jpg"
+   }
+  ],
+  "reel": {
+   "key": "frenk dublin|echo ltd 011 ep",
+   "title": "Frenk Dublin – ECHO LTD 011 EP",
+   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261207-1.mp4",
+   "look": "poster916 108 bpm",
+   "v": 23,
+   "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261207-1.jpg"
+  }
+ },
+ {
   "date": "2026-12-06",
   "keys": [
    "bertie|nema veze",
@@ -2949,31 +3009,5 @@
    "m preis|my dreams are only nightmares",
    "translate|misdirection"
   ]
- },
- {
-  "date": "2026-10-08",
-  "keys": [
-   "dj fudge / soul avengerz / sparque / danny kane|fool's paradise sampler vol. 8",
-   "brs|time to shuff ep",
-   "speedy j / rødhåd / the department of almost|second office"
-  ],
-  "titles": [
-   "DJ FUDGE / SOUL AVENGERZ / SPARQUE / DANNY KANE – Fool's Paradise Sampler Vol. 8",
-   "BRS – Time To Shuff EP",
-   "Speedy J / Rødhåd / The Department Of Almost – Second Office"
-  ],
-  "shops": [
-   "Phonica",
-   "Redeye",
-   "Hardwax"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261008.mp4",
-  "reel": {
-   "key": "coyote|go with the tide",
-   "title": "COYOTE – Go With The Tide",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261008.mp4",
-   "scheme": "PK",
-   "v": 4
-  }
  }
 ]
