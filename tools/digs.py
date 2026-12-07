@@ -273,7 +273,7 @@ def rate_covers(cands, offline, limit=50):
             continue
         try:
             if "cover" not in c:
-                c["cover"] = get_cover(c["arr"], offline, 500 + n)
+                c["cover"] = get_cover_strict(c, offline, 500 + n)
             c["vis"] = 0 if offline else vis_level(c["cover"])
             c["art"] = c["cover"].info.get("art", 0.0)
         except Exception as e:
@@ -366,6 +366,48 @@ def cover_urls(arr):
                 urls.append(u.replace("/artwork/small/", "/artwork/large/"))
             urls.append(u)
     return list(dict.fromkeys(urls))
+
+COVER_MIN = 480          # px: below this a cover gets soft in the 485 px grid (user 07.12.26: covers must be sharp)
+
+def _ov_urls(key):
+    try:
+        return json.load(open(os.path.join(ROOT, "tools", "cover_override.json"), encoding="utf-8")).get(key) or []
+    except Exception:
+        return []
+
+def _same_picture(a, b):
+    """True if two covers show the same picture (user 07.12.26: the cover must always be identical to the shop's)"""
+    x = np.asarray(a.convert("RGB").resize((48, 48), Image.BILINEAR), dtype=float).ravel()
+    y = np.asarray(b.convert("RGB").resize((48, 48), Image.BILINEAR), dtype=float).ravel()
+    return np.corrcoef(x, y)[0, 1] >= 0.95
+
+def get_cover_strict(c, offline, seed):
+    """Cover for the digs (since 07.12.26): only the picture of the shop we name («Available at <shop>»),
+    in a sharp version (the shop's own if big enough, else a hand-found hi-res copy from tools/cover_override.json
+    that shows exactly the same picture), never a photo of the record itself (it would look like a disc in a sleeve)."""
+    if offline:
+        return get_cover(c["arr"], offline, seed)
+    own = [x for x in c["arr"] if x["shop"] == c["shop"]] or c["arr"][:1]
+    im = get_cover(own, offline, seed)
+    src = im.info.get("src")
+    if min(im.size) < COVER_MIN:
+        for u in _ov_urls(c["key"]):
+            try:
+                hi = Image.open(io.BytesIO(fetch(u))).convert("RGB")
+            except Exception as e:
+                log("override fail", u, e); continue
+            s = min(hi.size); l, t = (hi.width - s) // 2, (hi.height - s) // 2
+            hi = hi.crop((l, t, l + s, t + s))
+            if _same_picture(hi, im):
+                hi.info.update(im.info); hi.info["src"] = u
+                im = hi
+                break
+            log("override is a different picture than", c["shop"], "-", c["key"])
+    if min(im.size) < COVER_MIN:
+        raise RuntimeError("cover too small (%d px, %s)" % (min(im.size), src))
+    if coverlife.record_disc(im) is not None:
+        raise RuntimeError("cover shows the record itself")
+    return im
 
 def get_cover(arr, offline, seed):
     if offline:
@@ -766,7 +808,7 @@ RDUR = 45
 # Brand colour schemes for the reel (site colours: yellow, mint, coral on black). Never the same scheme twice in a row.
 GRN, PNK, BLK, YEL = (143, 211, 176), (239, 122, 109), (13, 13, 13), (251, 237, 79)   # mint #8fd3b0, coral #ef7a6d
 REEL_V = 23   # bump to re-render today's reel after a design change
-DIGS_V = 11   # bump to re-render today's digs video after a design change
+DIGS_V = 12   # bump to re-render today's digs video after a design change
 # One text colour per reel (type, play button, bars, progress all in that colour).
 # Black bg → yellow, mint or coral type (random) · coral, mint or yellow bg → black type (light brand colours need dark type).
 SCHEMES = {
@@ -1228,7 +1270,8 @@ def main():
     log(len(cands), "candidates for", day)
     rate_covers(cands, a.offline)
     banned, picks = set(), None
-    NP = int(reel_request(day).get("n") or 4)        # number of digs records (default 4 since 06.12.26, user)
+    NP = int(reel_request(day).get("n") or 6)        # number of digs records (6 since 07.12.26, user: screen nicely full)
+    NP_MIN = min(NP, 4)                              # fewer sharp covers today: 4 (2 × 2) rather than a soft cover
     if keep:
         return reel_only(a, data, day, date_s, ymd, history, keep, cands, fx, hist_p)
     want_keys = [k.lower() for k in (reel_request(day).get("keys") or [])]   # hand-picked digs in this order (user wish)
@@ -1245,6 +1288,10 @@ def main():
             combo = [by[k] for k in want_keys]
         else:
             combo = choose(cands, banned, NP)
+        if not combo and not want_keys and NP > NP_MIN:
+            NP -= 2
+            log("not enough records with sharp covers, trying", NP)
+            continue
         if not combo:
             raise SystemExit("not enough releases with previews for %s" % day)
         ok = []
@@ -1261,7 +1308,7 @@ def main():
                     if "audio" not in c:
                         raise RuntimeError("no audio")
                     if "cover" not in c:
-                        c["cover"] = get_cover(c["arr"], a.offline, n)
+                        c["cover"] = get_cover_strict(c, a.offline, n)
                 except Exception as e:
                     log("drop", c["key"], e)
                     banned.add(c["key"])
@@ -1276,18 +1323,23 @@ def main():
         p["audio"] = c["audio"]
         p["start"], _ = pick_start(c["audio"])
         p["cover"] = c["cover"]
+        p["fam"] = c["fam"]
+        p["tl"] = list(dict.fromkeys(t["n"] for t in c["tracks"] if t.get("named") and t["shop"] == c["shop"])) \
+            or list(dict.fromkeys(t["n"] for t in c["tracks"] if t.get("named")))
         P.append(p)
         log("pick", p["shop"], "|", p["a"], "–", p["t"], "|", p["genre"], "| start %.1fs" % p["start"], "| strict" if p["strict"] else "| newly listed at shop")
     fname = "todays-digs-%s.mp4" % ymd
     vpath = os.path.join(a.work, fname)
     poster = os.path.join(a.work, "todays-digs-%s.jpg" % ymd)
     seeds = [look_seed(ymd, p["key"], "digs") for p in P]
-    offs = [max(0.0, min(p["start"] - 1.0, len(p["audio"]) / SR - 15.5)) for p in P]
-    DSEG = 15 if NP <= 3 else 11 if NP == 4 else 10
-    import digs_fresh                                     # «Fresh today» design close to the website (since 06.12.26)
+    DSEG = 5.0                                            # a few seconds per record (user 07.12.26)
+    offs = [max(0.0, min(p["start"] - 0.5, len(p["audio"]) / SR - DSEG - 2.5)) for p in P]
+    import digs_fresh                                     # «Fresh today» design 2: start view stays, cards turn (07.12.26)
     d_ = dt.date.fromisoformat(day)
-    digs_fresh.render(P, [fade(seg(p["audio"], o, DSEG), 0.25, 0.6) for p, o in zip(P, offs)], DSEG,
-                      "%d %s %d" % (d_.day, MONTHS[d_.month - 1][:3].upper(), d_.year), vpath, poster, fresh_count(data, day))
+    play = digs_fresh.order(P, int(ymd))                  # random play order, never Ambient first
+    log("play order:", [P[i]["a"] for i in play])
+    digs_fresh.render(P, [seg(p["audio"], o, DSEG + 2.0) for p, o in zip(P, offs)], DSEG,
+                      "%d %s %d" % (d_.day, MONTHS[d_.month - 1][:3].upper(), d_.year), vpath, poster, fresh_count(data, day), play)
     looks = ["fresh today"]
     dhook = None                                          # text hook removed (26.10.26)
     base = "https://github.com/%s/releases/download/%s/" % (REPO, RELEASE_TAG)
