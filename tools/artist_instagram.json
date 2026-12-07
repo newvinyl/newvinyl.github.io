@@ -3696,5 +3696,80 @@
   "followers": 1869,
   "checked": "2026-12-06"
  },
- "death on wax": null
+ "death on wax": null,
+ "radial": {
+  "handle": "radial.records",
+  "kind": "artist",
+  "followers": 2774,
+  "checked": "2026-12-07",
+  "note": "Jeroen Liebregts (NL/Barcelona); RA links instagram.com/radial.records; @fusion_of_thought post tags him for A Cloudless Sky"
+ },
+ "fusion of thought": {
+  "handle": "fusion_of_thought",
+  "kind": "label",
+  "followers": 277,
+  "checked": "2026-12-07",
+  "note": "not taggable via API (personal account, is_professional/is_business false 07.12.26): mention only, no tags/collab"
+ },
+ "haruka": {
+  "handle": "haruka_ptc",
+  "kind": "artist",
+  "followers": 15282,
+  "checked": "2026-12-07",
+  "note": "bio: Tokyo-based DJ, @protection_rec, links protection1.bandcamp.com/album/ptc5"
+ },
+ "protection": {
+  "handle": "protection_rec",
+  "kind": "label",
+  "followers": 648,
+  "checked": "2026-12-07",
+  "note": "links protection1.bandcamp.com"
+ },
+ "night luv": {
+  "handle": "nightluvrec",
+  "kind": "label",
+  "followers": 19,
+  "checked": "2026-12-07",
+  "note": "bio: label founded by Simplr, links nightluv.bandcamp.com; not taggable via API (personal account, is_professional/is_business false 07.12.26): mention only, no tags/collab"
+ },
+ "riko": {
+  "handle": "riko_cep",
+  "kind": "artist",
+  "followers": 4414,
+  "checked": "2026-12-07",
+  "note": "head of @cep_records"
+ },
+ "cep records": {
+  "handle": "cep_records",
+  "kind": "label",
+  "followers": 1139,
+  "checked": "2026-12-07"
+ },
+ "cep": {
+  "handle": "cep_records",
+  "kind": "label",
+  "followers": 1139,
+  "checked": "2026-12-07"
+ },
+ "frenk dublin": {
+  "handle": "frenk_dublin",
+  "kind": "artist",
+  "followers": 3317,
+  "checked": "2026-12-07",
+  "note": "bio mentions ECHO LTD"
+ },
+ "frameworks": {
+  "handle": "frameworks_records",
+  "kind": "label",
+  "followers": 416,
+  "checked": "2026-12-07",
+  "note": "Rotterdam based record label"
+ },
+ "joey beltram": {
+  "handle": "joeybeltram",
+  "kind": "artist",
+  "followers": 28526,
+  "checked": "2026-12-07",
+  "note": "not taggable via API (personal account, is_professional/is_business false 07.12.26): mention only, no tags/collab"
+ }
 }
