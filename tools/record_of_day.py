@@ -38,7 +38,7 @@ def main():
         done.add(c["key"])
         x = c["feat"]
         s = ih.status(x["a"], x.get("l"))
-        if not (s["a"] and s["l"]):
+        if not (s["a"] or s["l"]):          # user 08.12.26: artist OR label taggable is enough
             continue
         names = []
         for t in x.get("tr") or []:

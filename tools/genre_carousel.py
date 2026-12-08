@@ -341,7 +341,7 @@ def main_fresh(want):
                 continue
             try:
                 cov = best_cover(c["arr"])
-                if cov is None or min(cov.size) < 450:
+                if cov is None or min(cov.size) < 300:   # user 08.12.26: 300 px is enough (was 450)
                     continue
                 aud = tr = None
                 for j, t in enumerate(c["tracks"][:3]):
@@ -509,7 +509,7 @@ def main():
             continue
         try:
             cov = best_cover(arr)
-            if cov is None or min(cov.size) < 450:
+            if cov is None or min(cov.size) < 300:   # user 08.12.26: 300 px is enough (was 450)
                 digs.log("skip small cover", k)
                 continue
             aud = tr = None

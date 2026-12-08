@@ -367,7 +367,7 @@ def cover_urls(arr):
             urls.append(u)
     return list(dict.fromkeys(urls))
 
-COVER_MIN = 500          # px: one view shows the playing cover at 584 px; smaller shop pictures get soft (user 07.12.26: quality must be perfect)
+COVER_MIN = 300          # px (user 08.12.26: rules relaxed again, 300 px is enough; was 500 / 300)
 
 def _ov_urls(key):
     try:
@@ -375,39 +375,39 @@ def _ov_urls(key):
     except Exception:
         return []
 
-def _same_picture(a, b):
-    """True if two covers show the same picture (user 07.12.26: the cover must always be identical to the shop's)"""
-    x = np.asarray(a.convert("RGB").resize((48, 48), Image.BILINEAR), dtype=float).ravel()
-    y = np.asarray(b.convert("RGB").resize((48, 48), Image.BILINEAR), dtype=float).ravel()
-    return np.corrcoef(x, y)[0, 1] >= 0.95
-
 def get_cover_strict(c, offline, seed):
-    """Cover for the digs (since 07.12.26): only the picture of the shop we name («Available at <shop>»),
-    in a sharp version (the shop's own if big enough, else a hand-found hi-res copy from tools/cover_override.json
-    that shows exactly the same picture), never a photo of the record itself (it would look like a disc in a sleeve)."""
+    """Cover for the digs. Since 08.12.26 (user: relax the rules) the sharpest picture of the same record is fine:
+    the named shop's own picture if big enough, else a hand-found hi-res copy from tools/cover_override.json, else the
+    best picture of any other shop that has the record. Never a photo of the record itself (it would spin)."""
     if offline:
         return get_cover(c["arr"], offline, seed)
     own = [x for x in c["arr"] if x["shop"] == c["shop"]] or c["arr"][:1]
-    im = get_cover(own, offline, seed)
-    src = im.info.get("src")
-    cmin = int(reel_request(str(dt.date.today())).get("cover_min") or COVER_MIN)   # one-day exception (e.g. 340 on 08.12.26, user)
-    if min(im.size) < cmin:
+    cands = []
+    try:
+        cands.append(get_cover(own, offline, seed))
+    except Exception as e:
+        log("own cover fail", c["key"], e)
+    if not cands or min(cands[0].size) < COVER_MIN:
         for u in _ov_urls(c["key"]):
             try:
                 hi = Image.open(io.BytesIO(fetch(u))).convert("RGB")
             except Exception as e:
                 log("override fail", u, e); continue
-            s = min(hi.size); l, t = (hi.width - s) // 2, (hi.height - s) // 2
-            hi = hi.crop((l, t, l + s, t + s))
-            if _same_picture(hi, im):
-                hi.info.update(im.info); hi.info["src"] = u
-                im = hi
-                break
-            log("override is a different picture than", c["shop"], "-", c["key"])
-    if min(im.size) < cmin:
-        raise RuntimeError("cover too small (%d px, %s)" % (min(im.size), src))
-    if coverlife.record_disc(im) is not None:
+            sq = min(hi.size); l, t = (hi.width - sq) // 2, (hi.height - sq) // 2
+            hi = hi.crop((l, t, l + sq, t + sq)); hi.info["src"] = u
+            cands.append(hi)
+        others = [x for x in c["arr"] if x["shop"] != c["shop"]]
+        if others:
+            try:
+                cands.append(get_cover(others, offline, seed + 1))
+            except Exception as e:
+                log("other shops cover fail", c["key"], e)
+    cands = [im for im in cands if coverlife.record_disc(im) is None]
+    if not cands:
         raise RuntimeError("cover shows the record itself")
+    im = max(cands, key=lambda im: min(im.size))
+    if min(im.size) < COVER_MIN:
+        raise RuntimeError("cover too small (%d px, %s)" % (min(im.size), im.info.get("src")))
     return im
 
 def get_cover(arr, offline, seed):

@@ -70,6 +70,14 @@ Discogs: kein früheres Vinyl, kein «repress»/«reissue»). Lässt sich das ni
 **Signature-Farbe Gelb #fbed4f (Nutzer, 06.12.26):** Gelb ist unsere Signature-Farbe, auf Instagram und auf der Website (Mint #8fd3b0 dort überall durch Gelb ersetzt, `--neon`). Kein Mint mehr in neuen Designs.
 **Karussell-Regel (Nutzer, 01.12.26):** nie weisser Hintergrund, Schrift immer gelb (`yellow_ground()` in genre_carousel.py).
 
+**REGELN GELOCKERT (Nutzer, 08.12.26: «sonst haben wir täglich Probleme») – gilt vor allen älteren Cover-Regeln unten:**
+- **Cover ab 300 px** überall (Digs `COVER_MIN` in digs.py, Karussell/Platte des Tages in genre_carousel.py; vorher 500 bzw. 450).
+- **Cover aus anderem Shop/Bandcamp erlaubt:** das schärfste Bild derselben Platte (eigener Shop, `cover_override.json`,
+  sonst ein anderer unserer Shops). Es muss NICHT mehr exakt das Bild des genannten Shops sein (`get_cover_strict`).
+- **Platte des Tages: Artist ODER Label markierbar** genügt (`record_of_day.py`), nicht mehr beide.
+- Weiterhin: keine Fotos der Platte/des Labels in schwarzer Hülle (nicht gelockert), keine Nachpressungen, kein Sony,
+  nur Fresh today, Qualität prüfen.
+
 **ZURÜCK ZUR VERSION VOM 4.12.26 (Nutzer, 08.12.26: «Die neue Idee funktioniert nicht»):** Today's Digs wieder im
 Design «one view» (`tools/digs_oneview.py`, `DIGS_V` 13): **3 Platten** à 15 s, drei verschiedene Labels, die laufende
 Platte gross, `known_first()` wieder aktiv (bekanntester markierbarer Artist vorne, nie Ambient). Die Designs «Fresh today»
