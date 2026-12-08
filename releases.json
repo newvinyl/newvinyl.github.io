@@ -57679,24 +57679,34 @@
      "cover": "https://clone.nl/platen/artwork/large/plaatimage84552.jpg",
      "tr": [
       {
-       "s": "01",
+       "s": "A1",
        "n": "Keep Pushing On (Carsten Jost Remix)",
-       "u": "https://clone.nl/platen/mp3/85482/1%20Keep%20Pushing%20On%20%28Carsten%20Jost%20Remix%29.mp3"
+       "u": "https://media.hardwax.com/audio/89923_A1.mp3"
       },
       {
-       "s": "02",
+       "s": "A2",
        "n": "Keep Living (Steffi Remix)",
-       "u": "https://clone.nl/platen/mp3/85482/2%20Keep%20Living%20%28Steffi%20Remix%29.mp3"
+       "u": "https://media.hardwax.com/audio/89923_A2.mp3"
       },
       {
-       "s": "03",
+       "s": "A3",
        "n": "Keep Pushing On (Ben Kaczor Ethernal Remix)",
-       "u": "https://clone.nl/platen/mp3/85482/3%20Keep%20Pushing%20On%20%28Ben%20Kaczor%20Ethernal%20Remix%29.mp3"
+       "u": "https://media.hardwax.com/audio/89923_A3.mp3"
       },
       {
-       "s": "04",
+       "s": "B1",
        "n": "Keep Healing (Martinou Remix)",
-       "u": "https://clone.nl/platen/mp3/85482/4%20Keep%20Healing%20%28Martinou%20Remix%29.mp3"
+       "u": "https://media.hardwax.com/audio/89923_B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Keep Bleeding (Marco Shuttle Remix)",
+       "u": "https://media.hardwax.com/audio/89923_B2.mp3"
+      },
+      {
+       "s": "B3",
+       "n": "Keep Pushing On (Ben Kaczor's Tool Remix)",
+       "u": "https://media.hardwax.com/audio/89923_B3.mp3"
       }
      ],
      "st": "in",
@@ -59685,24 +59695,29 @@
      "cover": "https://clone.nl/platen/artwork/large/plaatimage84477.jpg",
      "tr": [
       {
-       "s": "1",
+       "s": "A1",
        "n": "Prelude",
-       "u": "https://clone.nl/platen/mp3/85406/1%20Prelude.mp3"
+       "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/m/mfm089_over_there/a1._margaux_gazur_-_prelude.mp3"
       },
       {
-       "s": "2",
+       "s": "A2",
        "n": "Stella Louise",
-       "u": "https://clone.nl/platen/mp3/85406/2%20Stella%20Louise.mp3"
+       "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/m/mfm089_over_there/a2._margaux_gazur_-_stella_louise.mp3"
       },
       {
-       "s": "3",
+       "s": "A3",
        "n": "Over There",
-       "u": "https://clone.nl/platen/mp3/85406/3%20Over%20There.mp3"
+       "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/m/mfm089_over_there/a3._margaux_gazur_-_over_there.mp3"
       },
       {
-       "s": "4",
-       "n": "to the ones we love",
-       "u": "https://clone.nl/platen/mp3/85406/4%20to%20the%20ones%20we%20love.mp3"
+       "s": "B1",
+       "n": "Finding The Way",
+       "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/m/mfm089_over_there/b1._margaux_gazur_-_finding_the_way.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "To The Ones We Love",
+       "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/m/mfm089_over_there/b2._margaux_gazur_-_to_the_ones_we_love.mp3"
       }
      ],
      "st": "in",
@@ -193570,12 +193585,36 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Cyberspace",
        "u": "https://sounds.redeyerecords.co.uk/180459.mp3"
+      },
+      {
+       "s": "",
+       "n": "Waveride",
+       "u": "https://sounds.redeyerecords.co.uk/180459b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Time",
+       "u": "https://sounds.redeyerecords.co.uk/180459c.mp3"
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-08"
+     "first_seen": "2026-12-08",
+     "tl": [
+      {
+       "s": "",
+       "n": "Cyberspace"
+      },
+      {
+       "s": "",
+       "n": "Waveride"
+      },
+      {
+       "s": "",
+       "n": "Time"
+      }
+     ]
     },
     {
      "a": "Dr. Silberman",
@@ -193591,12 +193630,36 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Welcome To The Future",
        "u": "https://sounds.redeyerecords.co.uk/189021.mp3"
+      },
+      {
+       "s": "",
+       "n": "Welcome To The Future (Remix)",
+       "u": "https://sounds.redeyerecords.co.uk/189021b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Friends & Enemies",
+       "u": "https://sounds.redeyerecords.co.uk/189021c.mp3"
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-08"
+     "first_seen": "2026-12-08",
+     "tl": [
+      {
+       "s": "",
+       "n": "Welcome To The Future"
+      },
+      {
+       "s": "",
+       "n": "Welcome To The Future (Remix)"
+      },
+      {
+       "s": "",
+       "n": "Friends & Enemies"
+      }
+     ]
     },
     {
      "a": "Debit",
@@ -193611,13 +193674,107 @@
      "st": "in",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/189266.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/189266b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/189266c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/189266d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/189266e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/189266f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/189266g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/189266h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/189266i.mp3"
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-08"
+     "first_seen": "2026-12-08",
+     "tl": [
+      {
+       "s": "",
+       "n": "Referencepoint"
+      },
+      {
+       "s": "",
+       "n": "Assimilate"
+      },
+      {
+       "s": "",
+       "n": "2placesatonce"
+      },
+      {
+       "s": "",
+       "n": "Pero Like"
+      },
+      {
+       "s": "",
+       "n": "Encasadelciegoeltuerco"
+      },
+      {
+       "s": "",
+       "n": "Environmentofattention"
+      },
+      {
+       "s": "",
+       "n": "Dystrophica"
+      },
+      {
+       "s": "",
+       "n": "Ni De Aquialla"
+      },
+      {
+       "s": "",
+       "n": "Tuve Suerte"
+      },
+      {
+       "s": "",
+       "n": "Mojad0s"
+      },
+      {
+       "s": "",
+       "n": "Telosico"
+      },
+      {
+       "s": "",
+       "n": "Ididntasktobebornlatina"
+      },
+      {
+       "s": "",
+       "n": "Ke Te Valga"
+      }
+     ]
     },
     {
      "a": "Eclectic Journey",
@@ -193632,13 +193789,46 @@
      "st": "in",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A1",
+       "n": "Nativo - Gusaio",
        "u": "https://sounds.redeyerecords.co.uk/182874.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Pagenty - Og (Oriental Gangster)",
+       "u": "https://sounds.redeyerecords.co.uk/182874b.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Blinkduus Dischetto - Sino Calculis (Tribute)",
+       "u": "https://sounds.redeyerecords.co.uk/182874c.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Crâne De Poule (Lucky)",
+       "u": "https://sounds.redeyerecords.co.uk/182874d.mp3"
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-08"
+     "first_seen": "2026-12-08",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Nativo - Gusaio"
+      },
+      {
+       "s": "A2",
+       "n": "Pagenty - Og (Oriental Gangster)"
+      },
+      {
+       "s": "B1",
+       "n": "Blinkduus Dischetto - Sino Calculis (Tribute)"
+      },
+      {
+       "s": "B2",
+       "n": "Crâne De Poule (Lucky)"
+      }
+     ]
     },
     {
      "a": "Electrik Pulse Vol.2",
@@ -193653,13 +193843,46 @@
      "st": "in",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A1",
+       "n": "Rodrigue Darbon - Stereo Deluxe",
        "u": "https://sounds.redeyerecords.co.uk/186850.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Lungo - Feel Guilt",
+       "u": "https://sounds.redeyerecords.co.uk/186850b.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Solal Reyes - World Of Illuzion",
+       "u": "https://sounds.redeyerecords.co.uk/186850c.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Tibahuult - Inside (You Know You Wanna Do It)",
+       "u": "https://sounds.redeyerecords.co.uk/186850d.mp3"
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-08"
+     "first_seen": "2026-12-08",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Rodrigue Darbon - Stereo Deluxe"
+      },
+      {
+       "s": "A2",
+       "n": "Lungo - Feel Guilt"
+      },
+      {
+       "s": "B1",
+       "n": "Solal Reyes - World Of Illuzion"
+      },
+      {
+       "s": "B2",
+       "n": "Tibahuult - Inside (You Know You Wanna Do It)"
+      }
+     ]
     },
     {
      "a": "Lesette Wilson",
@@ -193675,12 +193898,27 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Caveman Boogie",
        "u": "https://sounds.redeyerecords.co.uk/193648.mp3"
+      },
+      {
+       "s": "",
+       "n": "Look Into Tomorrow",
+       "u": "https://sounds.redeyerecords.co.uk/193648b.mp3"
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-08"
+     "first_seen": "2026-12-08",
+     "tl": [
+      {
+       "s": "",
+       "n": "Caveman Boogie"
+      },
+      {
+       "s": "",
+       "n": "Look Into Tomorrow"
+      }
+     ]
     },
     {
      "a": "Mike De Leon Band",
@@ -193696,12 +193934,27 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "I Am Still In Love",
        "u": "https://sounds.redeyerecords.co.uk/193650.mp3"
+      },
+      {
+       "s": "",
+       "n": "Granada",
+       "u": "https://sounds.redeyerecords.co.uk/193650b.mp3"
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-08"
+     "first_seen": "2026-12-08",
+     "tl": [
+      {
+       "s": "",
+       "n": "I Am Still In Love"
+      },
+      {
+       "s": "",
+       "n": "Granada"
+      }
+     ]
     },
     {
      "a": "SPORTS CAFÉ",
@@ -193767,7 +194020,49 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-08"
+     "first_seen": "2026-12-08",
+     "tl": [
+      {
+       "s": "",
+       "n": "Sports Café"
+      },
+      {
+       "s": "",
+       "n": "Kodiak"
+      },
+      {
+       "s": "",
+       "n": "Same Space"
+      },
+      {
+       "s": "",
+       "n": "Ufa"
+      },
+      {
+       "s": "",
+       "n": "Sorry Queens (Don't Move Like That)"
+      },
+      {
+       "s": "",
+       "n": "Horsity"
+      },
+      {
+       "s": "",
+       "n": "Back Da Fuck Up"
+      },
+      {
+       "s": "",
+       "n": "Trip3000"
+      },
+      {
+       "s": "",
+       "n": "Geo"
+      },
+      {
+       "s": "",
+       "n": "Dewe"
+      }
+     ]
     }
    ],
    "country": "UK"
@@ -215024,8 +215319,63 @@
      "tr": [
       {
        "s": "",
-       "n": "Whole album on YouTube",
-       "ytl": "OLAK5uy_modowS--_W1yiwAvBXIR5HNGWR9PErbhw"
+       "n": "Big Shot",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/DE-185_1.mp3"
+      },
+      {
+       "s": "",
+       "n": "Surfside Sex",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/DE-185_2.mp3"
+      },
+      {
+       "s": "",
+       "n": "Hot Beach",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/DE-185_3.mp3"
+      },
+      {
+       "s": "",
+       "n": "The Runner",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/DE-185_4.mp3"
+      },
+      {
+       "s": "",
+       "n": "Furlough",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/DE-185_5.mp3"
+      },
+      {
+       "s": "",
+       "n": "One Hot Afternoon",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/DE-185_6.mp3"
+      },
+      {
+       "s": "",
+       "n": "Leather Bound",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/DE-185_7.mp3"
+      },
+      {
+       "s": "",
+       "n": "Bore & Stroke",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/DE-185_8.mp3"
+      },
+      {
+       "s": "",
+       "n": "Cycle Tuff",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/DE-185_9.mp3"
+      },
+      {
+       "s": "",
+       "n": "Jungle Orchids",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/DE-185_10.mp3"
+      },
+      {
+       "s": "",
+       "n": "Take A Little Trip",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/DE-185_11.mp3"
+      },
+      {
+       "s": "",
+       "n": "Love Come Set Me Free",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/DE-185_12.mp3"
       }
      ],
      "st": "in",
@@ -215238,8 +215588,43 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
-       "u": "https://sounds.redeyerecords.co.uk/184126.mp3"
+       "n": "Never Forget",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/ECHOSPACE3133LP2_1.mp3"
+      },
+      {
+       "s": "",
+       "n": "Love In Lofi",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/ECHOSPACE3133LP2_2.mp3"
+      },
+      {
+       "s": "",
+       "n": "A Night To Remember",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/ECHOSPACE3133LP2_3.mp3"
+      },
+      {
+       "s": "",
+       "n": "Ocean View",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/ECHOSPACE3133LP2_4.mp3"
+      },
+      {
+       "s": "",
+       "n": "Kingston’s Burning Dub",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/ECHOSPACE3133LP2_5.mp3"
+      },
+      {
+       "s": "",
+       "n": "De Lion’s Den",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/ECHOSPACE3133LP2_6.mp3"
+      },
+      {
+       "s": "",
+       "n": "Tswana Dub (Phase90 Restructure) Remastered (4:42)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/ECHOSPACE3133LP2_7.mp3"
+      },
+      {
+       "s": "",
+       "n": "Under The Ocean",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/ECHOSPACE3133LP2_8.mp3"
       }
      ],
      "st": "in",
@@ -307734,19 +308119,14 @@
      "d": "01.12.2026",
      "tr": [
       {
-       "s": "",
-       "n": "Planet Funk - Chase The Sun (Makebo Remix)",
-       "yt": "MIiI3U_3j2E"
-      },
-      {
        "s": "A1",
-       "n": "Planet Funk - Chase The Sun (Makebo Remix)",
-       "page": "https://www.deejay.de/Planet_Funk_%26_GPal_Shanti_Remixes_SMR40_Vinyl__1202746"
+       "n": "Planet Funk - Chase The Sun (Makebo remix)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=238370_48418_bfdb38232a1406a476327061f8b8abd4"
       },
       {
        "s": "B1",
-       "n": "G PAL - 3rd Of July (Simon Vuarambon Remix)",
-       "page": "https://www.deejay.de/Planet_Funk_%26_GPal_Shanti_Remixes_SMR40_Vinyl__1202746"
+       "n": "G. Pal - 3rd Of July (Simon Vuarambon Remix)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=238371_48418_9d4e7430f1c6609df5fc4f8d2ea626cd"
       }
      ],
      "st": "in",
