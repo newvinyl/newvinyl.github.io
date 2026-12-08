@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-08",
+  "keys": [
+   "andromeda|cyberspace ft. cole",
+   "unexpected context|controlled disorder ep",
+   "eclectic journey|va",
+   "mike de leon band|i am still in love"
+  ],
+  "titles": [
+   "Andromeda – Cyberspace Ft. Cole",
+   "Unexpected Context – Controlled Disorder Ep",
+   "Eclectic Journey – VA",
+   "Mike De Leon Band – I Am Still In Love"
+  ],
+  "shops": [
+   "Redeye",
+   "Ultrasuoni",
+   "Redeye",
+   "Redeye"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261208.mp4",
+  "looks": [
+   "fresh today"
+  ],
+  "dv": 12,
+  "reels": [],
+  "reel": {
+   "key": "",
+   "title": "(none)",
+   "video": "",
+   "v": 23
+  }
+ },
+ {
   "date": "2026-12-07",
   "keys": [
    "haruka|ptc5",
@@ -2941,46 +2974,5 @@
    "look": "painterly cover · background paintflow · alive: bloom+glint+breathe · melt: symbiosis",
    "v": 15
   }
- },
- {
-  "date": "2026-10-09",
-  "keys": [
-   "charonne|overload",
-   "cosmin trg|in your body",
-   "heavenphetamine|the sun on a winter day lp"
-  ],
-  "titles": [
-   "Charonne – Overload",
-   "Cosmin TRG – In Your Body",
-   "Heavenphetamine – The Sun On A Winter Day LP"
-  ],
-  "shops": [
-   "Redeye",
-   "Kompakt",
-   "Yoyaku"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261009.mp4",
-  "looks": [
-   "painterly cover · background continue · alive: sway+ripple+breathe · melt: swing",
-   "record cover · background kaleido · alive: spin+breathe+sweep · melt: illusion",
-   "graphic cover · background posterflow · alive: sweep+parallax+breathe · melt: glitch"
-  ],
-  "dv": 3,
-  "reel": {
-   "key": "translate|misdirection",
-   "title": "Translate – Misdirection",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261009.mp4",
-   "look": "dark cover · background echo · alive: sweep+grain+glint · melt: dissolve",
-   "v": 15
-  },
-  "reel_tried": [
-   "autokinetic|marcus awakens part two",
-   "futureslowdubdisco|natureconnection",
-   "im kellar|amoniac ep",
-   "jennifer loveless|familiar (lp)",
-   "jose cabrera|shadow warrior ep",
-   "m preis|my dreams are only nightmares",
-   "translate|misdirection"
-  ]
  }
 ]
