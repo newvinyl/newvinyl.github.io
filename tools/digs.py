@@ -390,7 +390,8 @@ def get_cover_strict(c, offline, seed):
     own = [x for x in c["arr"] if x["shop"] == c["shop"]] or c["arr"][:1]
     im = get_cover(own, offline, seed)
     src = im.info.get("src")
-    if min(im.size) < COVER_MIN:
+    cmin = int(reel_request(str(dt.date.today())).get("cover_min") or COVER_MIN)   # one-day exception (e.g. 340 on 08.12.26, user)
+    if min(im.size) < cmin:
         for u in _ov_urls(c["key"]):
             try:
                 hi = Image.open(io.BytesIO(fetch(u))).convert("RGB")
@@ -403,7 +404,7 @@ def get_cover_strict(c, offline, seed):
                 im = hi
                 break
             log("override is a different picture than", c["shop"], "-", c["key"])
-    if min(im.size) < COVER_MIN:
+    if min(im.size) < cmin:
         raise RuntimeError("cover too small (%d px, %s)" % (min(im.size), src))
     if coverlife.record_disc(im) is not None:
         raise RuntimeError("cover shows the record itself")
