@@ -70,7 +70,15 @@ Discogs: kein früheres Vinyl, kein «repress»/«reissue»). Lässt sich das ni
 **Signature-Farbe Gelb #fbed4f (Nutzer, 06.12.26):** Gelb ist unsere Signature-Farbe, auf Instagram und auf der Website (Mint #8fd3b0 dort überall durch Gelb ersetzt, `--neon`). Kein Mint mehr in neuen Designs.
 **Karussell-Regel (Nutzer, 01.12.26):** nie weisser Hintergrund, Schrift immer gelb (`yellow_ground()` in genre_carousel.py).
 
-**Design 2 «Fresh today» (Nutzer, 07.12.26, `tools/digs_fresh.py`, `DIGS_V` 12) – ersetzt das Design vom 06.12.26:**
+**ZURÜCK ZUR VERSION VOM 4.12.26 (Nutzer, 08.12.26: «Die neue Idee funktioniert nicht»):** Today's Digs wieder im
+Design «one view» (`tools/digs_oneview.py`, `DIGS_V` 13): **3 Platten** à 15 s, drei verschiedene Labels, die laufende
+Platte gross, `known_first()` wieder aktiv (bekanntester markierbarer Artist vorne, nie Ambient). Die Designs «Fresh today»
+(06.12.) und «Design 2» (07.12.) unten gelten NICHT mehr. Weiter gelten die Regeln vom 6./7.12. zur Qualität: nur die
+laufende Platte dreht, Zeilenabstand, Cover identisch mit dem Shop-Bild (`get_cover_strict`, mind. **500 px**, da das
+grosse Cover 584 px zeigt; sonst identische hochaufgelöste Quelle in `cover_override.json`), keine Platten-Fotos.
+Erster Lauf: 08.12.26 (Digs neu gerendert, Fresh-today-Video vom 8.12. nicht gepostet).
+
+**(Nicht mehr gültig seit 08.12.26) Design 2 «Fresh today» (Nutzer, 07.12.26, `tools/digs_fresh.py`, `DIGS_V` 12) – ersetzt das Design vom 06.12.26:**
 Die Startansicht bleibt stehen (nichts swipt, kein Zoom, keine gelbe Kontur, keine drehenden Platten): «Fresh today» +
 «N RECORDS», **6 Covers** im 2×3-Raster über den ganzen 9:16-Bildschirm (Website-Abstände 44/22 px), Datum darunter.
 Die Platten laufen in **zufälliger, spielerischer Reihenfolge** (`order()`: nie die nächste in Leserichtung, nie ein direkter

@@ -324,8 +324,8 @@ def known_first(combo):
     return combo
 
 def choose(cands, banned, n=3):
-    # no record is highlighted any more (user 06.12.26: all get the same attention) -> known_first() no longer used
-    return no_ambient_first(_choose(cands, banned, n))
+    # back to the one-view design of 04.12.26 (user 08.12.26): best-known taggable artist first, never Ambient first
+    return known_first(no_ambient_first(_choose(cands, banned, n)))
 
 def _choose(cands, banned, n=3):
     pool = [c for c in cands if c["key"] not in banned][:45]
@@ -367,7 +367,7 @@ def cover_urls(arr):
             urls.append(u)
     return list(dict.fromkeys(urls))
 
-COVER_MIN = 300          # px: shown at 485 px in the grid; 300–350 px still look clean there, 240 px gets soft (user 07.12.26)
+COVER_MIN = 500          # px: one view shows the playing cover at 584 px; smaller shop pictures get soft (user 07.12.26: quality must be perfect)
 
 def _ov_urls(key):
     try:
@@ -808,7 +808,7 @@ RDUR = 45
 # Brand colour schemes for the reel (site colours: yellow, mint, coral on black). Never the same scheme twice in a row.
 GRN, PNK, BLK, YEL = (143, 211, 176), (239, 122, 109), (13, 13, 13), (251, 237, 79)   # mint #8fd3b0, coral #ef7a6d
 REEL_V = 23   # bump to re-render today's reel after a design change
-DIGS_V = 12   # bump to re-render today's digs video after a design change
+DIGS_V = 13   # bump to re-render today's digs video after a design change
 # One text colour per reel (type, play button, bars, progress all in that colour).
 # Black bg → yellow, mint or coral type (random) · coral, mint or yellow bg → black type (light brand colours need dark type).
 SCHEMES = {
@@ -1270,8 +1270,8 @@ def main():
     log(len(cands), "candidates for", day)
     rate_covers(cands, a.offline)
     banned, picks = set(), None
-    NP = int(reel_request(day).get("n") or 6)        # number of digs records (6 since 07.12.26, user: screen nicely full)
-    NP_MIN = min(NP, 4)                              # fewer sharp covers today: 4 (2 × 2) rather than a soft cover
+    NP = int(reel_request(day).get("n") or 3)        # number of digs records (3 again since 08.12.26: back to the one view of 04.12.)
+    NP_MIN = NP                                      # never fewer
     if keep:
         return reel_only(a, data, day, date_s, ymd, history, keep, cands, fx, hist_p)
     want_keys = [k.lower() for k in (reel_request(day).get("keys") or [])]   # hand-picked digs in this order (user wish)
@@ -1332,15 +1332,14 @@ def main():
     vpath = os.path.join(a.work, fname)
     poster = os.path.join(a.work, "todays-digs-%s.jpg" % ymd)
     seeds = [look_seed(ymd, p["key"], "digs") for p in P]
-    DSEG = 5.0                                            # a few seconds per record (user 07.12.26)
-    offs = [max(0.0, min(p["start"] - 0.5, len(p["audio"]) / SR - DSEG - 2.5)) for p in P]
-    import digs_fresh                                     # «Fresh today» design 2: start view stays, cards turn (07.12.26)
+    # «Fresh today» (06.–07.12.26) did not work (user 08.12.26): back to the one view of 04.12.26
+    offs = [max(0.0, min(p["start"] - 1.0, len(p["audio"]) / SR - 15.5)) for p in P]
+    DSEG = 15 if NP <= 3 else 10
+    import digs_oneview                                   # one view, all three covers (since 26.10.26)
     d_ = dt.date.fromisoformat(day)
-    play = digs_fresh.order(P, int(ymd))                  # random play order, never Ambient first
-    log("play order:", [P[i]["a"] for i in play])
-    digs_fresh.render(P, [seg(p["audio"], o, DSEG + 2.0) for p, o in zip(P, offs)], DSEG,
-                      "%d %s %d" % (d_.day, MONTHS[d_.month - 1][:3].upper(), d_.year), vpath, poster, fresh_count(data, day), play)
-    looks = ["fresh today"]
+    digs_oneview.render(P, [fade(seg(p["audio"], o, DSEG), 0.25, 0.6) for p, o in zip(P, offs)], DSEG,
+                        "%d %s %d" % (d_.day, MONTHS[d_.month - 1][:3].upper(), d_.year), vpath, poster)
+    looks = ["one view"]
     dhook = None                                          # text hook removed (26.10.26)
     base = "https://github.com/%s/releases/download/%s/" % (REPO, RELEASE_TAG)
     cap = caption(P, date_s)
