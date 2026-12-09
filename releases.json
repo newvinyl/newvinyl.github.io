@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "fx": {
   "CHF": 1,
   "EUR": 0.9143,
@@ -18754,6 +18754,76 @@
      "m": "2026-12",
      "first_seen": "2026-12-08",
      "st": "in"
+    },
+    {
+     "a": "Pugilist",
+     "t": "Incarnate",
+     "l": "Control Freak",
+     "cat": "010",
+     "f": "12\"",
+     "p": 17.5,
+     "g": "Techno",
+     "url": "https://hardwax.com/89682/pugilist/incarnate/",
+     "cover": "https://media.hardwax.com/images/89682x.jpg",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "Pugilist & Pod: Galvanize",
+       "u": "https://media.hardwax.com/audio/89682_A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Hadron",
+       "u": "https://media.hardwax.com/audio/89682_A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Malice",
+       "u": "https://media.hardwax.com/audio/89682_B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Incarnate",
+       "u": "https://media.hardwax.com/audio/89682_B2.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Iti",
+     "t": "Delirium EP",
+     "l": "Fast At Work",
+     "cat": "006",
+     "f": "12\"",
+     "p": 17.5,
+     "g": "Techno",
+     "url": "https://hardwax.com/89685/iti/delirium-ep/",
+     "cover": "https://media.hardwax.com/images/89685a.jpg",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "Delirium",
+       "u": "https://media.hardwax.com/audio/89685_A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Black Rose",
+       "u": "https://media.hardwax.com/audio/89685_A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Okra",
+       "u": "https://media.hardwax.com/audio/89685_B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Okra (Mattias El Mansouri Remix)",
+       "u": "https://media.hardwax.com/audio/89685_B2.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
     }
    ],
    "country": "DE"
@@ -25013,19 +25083,9 @@
      "cover": "https://gfx9.decks.de/decks/gfx/co_mid/front/end_e/[cr5-e2].jpg",
      "tr": [
       {
-       "s": "A1",
-       "n": "Between Past and Present",
-       "page": "https://www.decks.de/track/barac-between_past_and_present/[cr5-e2]"
-      },
-      {
-       "s": "A2",
-       "n": "Between Past and Present (Electricano Remix)",
-       "page": "https://www.decks.de/track/barac-between_past_and_present/[cr5-e2]"
-      },
-      {
-       "s": "B1",
-       "n": "One Thing",
-       "page": "https://www.decks.de/track/barac-between_past_and_present/[cr5-e2]"
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/192425.mp3"
       }
      ],
      "d": "06.11.26",
@@ -25696,6 +25756,11 @@
        "s": "B3",
        "n": "Volpe Remix - Layers",
        "page": "https://www.decks.de/track/nesa_azadikhah-momentary_pleasure/[cr6-hm]"
+      },
+      {
+       "s": "",
+       "n": "Momentary Pleasure on Bandcamp",
+       "bcu": "https://nesaazadikhah.bandcamp.com/album/momentary-pleasure-seven7014"
       }
      ],
      "m": "2026-12",
@@ -25732,6 +25797,43 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-05"
+    },
+    {
+     "a": "Tiga & Zyntherius",
+     "t": "SUNGLASSES AT NIGHT (25TH ANNIVERSARY)",
+     "l": "ARMADA",
+     "cat": "ARMNWSV019",
+     "f": "12\"",
+     "p": null,
+     "g": "Electro / Techno / Tech House · Reissue",
+     "url": "https://www.decks.de/track/tiga_zyntherius-sunglasses_at_night/[cr5-79]",
+     "cover": "https://gfx9.decks.de/decks/gfx/co_mid/front/end_7/[cr5-79].jpg",
+     "d": "09.12.26",
+     "st": "in",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "Sunglasses At Night (Sniper Mode Remix)",
+       "page": "https://www.decks.de/track/tiga_zyntherius-sunglasses_at_night/[cr5-79]"
+      },
+      {
+       "s": "A2",
+       "n": "Sunglasses At Night (Alter Ego Extended Remix)",
+       "yt": "tfHQ_mIp0SI"
+      },
+      {
+       "s": "B1",
+       "n": "Sunglasses At Night (Raxon Extended Remix)",
+       "page": "https://www.decks.de/track/tiga_zyntherius-sunglasses_at_night/[cr5-79]"
+      },
+      {
+       "s": "B2",
+       "n": "Sunglasses At Night (Konrad Black Remix)",
+       "page": "https://www.decks.de/track/tiga_zyntherius-sunglasses_at_night/[cr5-79]"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
     }
    ],
    "country": "DE"
@@ -60393,6 +60495,178 @@
      "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-08"
+    },
+    {
+     "a": "Sascha Dive ft Robert Owens",
+     "t": "My Definition of House Music vol. 3",
+     "l": "Phonogramme",
+     "cat": "Phonogramme85",
+     "f": "12\"",
+     "p": 17.99,
+     "g": "House",
+     "st": "in",
+     "url": "https://clone.nl/item84852.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage83933.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "C??H??N?O (Three Six Nine)",
+       "u": "https://clone.nl/platen/mp3/84852/1%20C%3F%3FH%3F%3FN%3FO%20%28Three%20Six%20Nine%29%20.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Nite Grooves",
+       "u": "https://clone.nl/platen/mp3/84852/2%20Nite%20Grooves%20.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Black Sunlight",
+       "u": "https://clone.nl/platen/mp3/84852/3%20Black%20Sunlight.mp3"
+      },
+      {
+       "s": "4",
+       "n": "Somebody to Love feat. Robert Owens",
+       "u": "https://clone.nl/platen/mp3/84852/4%20Somebody%20to%20Love%20feat.%20Robert%20Owens.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Craig Alexander",
+     "t": "Soul Revival EP (Reissue)",
+     "l": "Phonogramme",
+     "cat": "Phonogramme83",
+     "f": "12\"",
+     "p": 17.99,
+     "g": "House · Reissue",
+     "st": "in",
+     "url": "https://clone.nl/item84850.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage83931.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Soul Revival",
+       "u": "https://clone.nl/platen/mp3/84850/1%20Soul%20Revival.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Lovin Feelin",
+       "u": "https://clone.nl/platen/mp3/84850/2%20Lovin%20Feelin.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Journey into Sound",
+       "u": "https://clone.nl/platen/mp3/84850/3%20Journey%20into%20Sound.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Elecktroids",
+     "t": "Kilohertz EP",
+     "l": "Clone Aqualung Series",
+     "cat": "",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Electro",
+     "url": "https://clone.nl/item53367.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage52774.jpg",
+     "tr": [
+      {
+       "s": "01",
+       "n": "Kilohertz",
+       "u": "https://clone.nl/platen/mp3/53367/01%20Kilohertz.mp3"
+      },
+      {
+       "s": "02",
+       "n": "Magnetic Field",
+       "u": "https://clone.nl/platen/mp3/53367/02%20Magnetic%20Field.mp3"
+      },
+      {
+       "s": "03",
+       "n": "Remote Control Hornet",
+       "u": "https://clone.nl/platen/mp3/53367/03%20Remote%20Control%20Hornet.mp3"
+      },
+      {
+       "s": "04",
+       "n": "Algorithm",
+       "u": "https://clone.nl/platen/mp3/53367/04%20Algorithm.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Lab Rat XL",
+     "t": "Mice or Cyborg",
+     "l": "Clone Aqualung Series",
+     "cat": "",
+     "f": "2LP",
+     "p": 32.99,
+     "g": "Electro",
+     "url": "https://clone.nl/item48336.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage47812.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Lab Rat 1",
+       "u": "https://clone.nl/platen/mp3/48336/1%20Lab%20Rat%201.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Lab Rat 6",
+       "u": "https://clone.nl/platen/mp3/48336/2%20Lab%20Rat%206.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Lab Rat 5",
+       "u": "https://clone.nl/platen/mp3/48336/3%20Lab%20Rat%205.mp3"
+      },
+      {
+       "s": "4",
+       "n": "Lab Rat 3",
+       "u": "https://clone.nl/platen/mp3/48336/4%20Lab%20Rat%203.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Der Zyklus",
+     "t": "... (Silver vinyl)",
+     "l": "Clone Aqualung Series",
+     "cat": "",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Electro",
+     "url": "https://clone.nl/item83308.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage82413.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "mxyzptlk",
+       "u": "https://clone.nl/platen/mp3/83308/1%20mxyzptlk.mp3"
+      },
+      {
+       "s": "2",
+       "n": "der tonimpulstest",
+       "u": "https://clone.nl/platen/mp3/83308/2%20der%20tonimpulstest.mp3"
+      },
+      {
+       "s": "3",
+       "n": "formenverwandler",
+       "u": "https://clone.nl/platen/mp3/83308/3%20formenverwandler.mp3"
+      },
+      {
+       "s": "4",
+       "n": "die dammerung von nanotech",
+       "u": "https://clone.nl/platen/mp3/83308/4%20die%20dammerung%20von%20nanotech.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
     }
    ],
    "country": "NL"
@@ -194063,6 +194337,328 @@
        "n": "Dewe"
       }
      ]
+    },
+    {
+     "a": "Ashford & Simpson",
+     "t": "Found A Cure",
+     "l": "Groovin Recordings",
+     "cat": "GR-12141",
+     "f": "",
+     "p": 17.48,
+     "g": "Disco / Edits",
+     "url": "https://www.redeyerecords.co.uk/vinyl/200126-gr-12141-ashford-and-simpson-found-a-cure/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/191782-2.jpg",
+     "st": "in",
+     "tr": [
+      {
+       "s": "A",
+       "n": "Tom Moulton Mix",
+       "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/g/gr_12141_found_a_cure_-_tom_moulton_joey_negro_mixes/gr12141a.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Joey Negro Found A Dub Mix",
+       "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/g/gr_12141_found_a_cure_-_tom_moulton_joey_negro_mixes/gr12141b.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09",
+     "gk": "ashfordsimpson|foundacuretommoultonjoeynegromixes"
+    },
+    {
+     "a": "Barac",
+     "t": "Between Past And Present",
+     "l": "Maono Records",
+     "cat": "MAO-V003",
+     "f": "",
+     "p": 15.01,
+     "g": "House",
+     "url": "https://www.redeyerecords.co.uk/vinyl/201211-mao-v003-barac-between-past-and-present/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/192425-2.jpg",
+     "st": "in",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/192425.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "CERRONE / THE REFLEX",
+     "t": "Hooked On You (The Reflex Revisions] (Yellow Vinyl 12\")",
+     "l": "Discolidays",
+     "cat": "DISCOREC-002R",
+     "f": "12\"",
+     "p": 17.78,
+     "g": "Disco / Edits",
+     "url": "https://www.redeyerecords.co.uk/vinyl/192927-discorec-002r-cerrone-the-reflex-hooked-on-you-the-reflex-revisions",
+     "cover": "https://www.redeyerecords.co.uk/imagery/188440-2.jpg",
+     "st": "in",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/188440.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Crazy P / Inland Knights",
+     "t": "25 Years Of Drop Music Special Edition PT1",
+     "l": "Drop Music",
+     "cat": "DROMSE-01",
+     "f": "",
+     "p": 14.04,
+     "g": "House",
+     "url": "https://www.redeyerecords.co.uk/vinyl/178469-dromse-01-crazy-p-inland-knights-25-years-of-drop-music-special-edition-pt1/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/179983-2.jpg",
+     "st": "in",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/179983.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Dam Swindle",
+     "t": "Open - 2LP",
+     "l": "Heist Recordings",
+     "cat": "HEISTLP03",
+     "f": "2×LP",
+     "p": 24.07,
+     "g": "House",
+     "url": "https://www.redeyerecords.co.uk/vinyl/181327-heistlp03-dam-swindle-open-2lp/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/181961-2.jpg",
+     "st": "in",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/181961.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Delwyn",
+     "t": "Codec EP",
+     "l": "Ba Dum Tish",
+     "cat": "DICELESS05",
+     "f": "",
+     "p": 14.18,
+     "g": "House",
+     "url": "https://www.redeyerecords.co.uk/vinyl/195498-diceless05-delwyn-codec-ep/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/188796-2.jpg",
+     "st": "in",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/188796.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Dino Sabatini & Luigi Tozzi",
+     "t": "XAMAN - 2x12\"",
+     "l": "Outis Music - Outis Opera Series",
+     "cat": "OOS005",
+     "f": "2×12\"",
+     "p": 35.62,
+     "g": "Techno",
+     "url": "https://www.redeyerecords.co.uk/vinyl/199004-oos005-dino-sabatini-and-luigi-tozzi-xaman-2x12/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/191067-2.jpg",
+     "st": "in",
+     "tr": [
+      {
+       "s": "",
+       "n": "Crossing",
+       "u": "https://imvbzrbcpbpwuwjizeyo.supabase.co/storage/v1/object/public/audio-previews/previews/dino-sabatini-luigi-tozzi-xaman/1_1_Dino_Sabatini_Luigi_Tozzi_-_Crossing.mp3"
+      },
+      {
+       "s": "",
+       "n": "Traces",
+       "u": "https://imvbzrbcpbpwuwjizeyo.supabase.co/storage/v1/object/public/audio-previews/previews/dino-sabatini-luigi-tozzi-xaman/1_2_Dino_Sabatini_Luigi_Tozzi_-_Traces.mp3"
+      },
+      {
+       "s": "",
+       "n": "Passage",
+       "u": "https://imvbzrbcpbpwuwjizeyo.supabase.co/storage/v1/object/public/audio-previews/previews/dino-sabatini-luigi-tozzi-xaman/1_3_Dino_Sabatini_Luigi_Tozzi_-_Passage.mp3"
+      },
+      {
+       "s": "",
+       "n": "Drift",
+       "u": "https://imvbzrbcpbpwuwjizeyo.supabase.co/storage/v1/object/public/audio-previews/previews/dino-sabatini-luigi-tozzi-xaman/1_4_Dino_Sabatini_Luigi_Tozzi_-_Drift.mp3"
+      },
+      {
+       "s": "",
+       "n": "Vision",
+       "u": "https://imvbzrbcpbpwuwjizeyo.supabase.co/storage/v1/object/public/audio-previews/previews/dino-sabatini-luigi-tozzi-xaman/1_5_Dino_Sabatini_Luigi_Tozzi_-_Vision.mp3"
+      },
+      {
+       "s": "",
+       "n": "Dissolve",
+       "u": "https://imvbzrbcpbpwuwjizeyo.supabase.co/storage/v1/object/public/audio-previews/previews/dino-sabatini-luigi-tozzi-xaman/1_6_Dino_Sabatini_Luigi_Tozzi_-_Dissolve.mp3"
+      },
+      {
+       "s": "",
+       "n": "Spell",
+       "u": "https://imvbzrbcpbpwuwjizeyo.supabase.co/storage/v1/object/public/audio-previews/previews/dino-sabatini-luigi-tozzi-xaman/1_7_Dino_Sabatini_Luigi_Tozzi_-_Spell.mp3"
+      },
+      {
+       "s": "",
+       "n": "Ascent",
+       "u": "https://imvbzrbcpbpwuwjizeyo.supabase.co/storage/v1/object/public/audio-previews/previews/dino-sabatini-luigi-tozzi-xaman/1_8_Dino_Sabatini_Luigi_Tozzi_-_Ascent.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "MARC LECLAIR",
+     "t": "MUSIQUE POUR 3 FEMMES ENCEINTES - 2x12\"",
+     "l": "Isc Hi-Fi Selects",
+     "cat": "ISCHFR-002",
+     "f": "2×12\"",
+     "p": 39.73,
+     "g": "Minimal House",
+     "url": "https://www.redeyerecords.co.uk/vinyl/195824-ischfr-002-marc-leclair-musique-pour-3-femmes-enceintes-2x12/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/188998-2.jpg",
+     "st": "in",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/188998.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Martin Buttrich, Bushwacka!, August Artier, The Dirty Tourists",
+     "t": "Special Edition Vinyl Sampler Vol. 2",
+     "l": "Vitalik Recordings",
+     "cat": "VIT040-2",
+     "f": "",
+     "p": 14.18,
+     "g": "Techno",
+     "url": "https://www.redeyerecords.co.uk/vinyl/201919-vit040-2-martin-buttrich-bushwacka!-august-artier-the-dirty-tourists-special-edition-vinyl-sampler-vol-2/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/192872-2.jpg",
+     "st": "in",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "The Dirty Tourists - \"Leaving Skid Row\"",
+       "u": "https://www.juno.co.uk/MP3/SF1184624-01-01-01.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "August Artier - \"The Field\"",
+       "u": "https://www.juno.co.uk/MP3/SF1184624-01-01-02.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Martin Buttrich - \"Space Babe\"",
+       "u": "https://www.juno.co.uk/MP3/SF1184624-01-02-01.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Bushwacka! - \"Dont Let Me Down\"",
+       "u": "https://www.juno.co.uk/MP3/SF1184624-01-02-02.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Max Underson",
+     "t": "Conservative Gradient - 2x12\"",
+     "l": "Sketches Records",
+     "cat": "SKT015-2",
+     "f": "2×12\"",
+     "p": 29.04,
+     "g": "Techno",
+     "url": "https://www.redeyerecords.co.uk/vinyl/199514-skt015-2-max-underson-conservative-gradient-2x12/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/191402-2.jpg",
+     "st": "in",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/191402.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Mimilocos",
+     "t": "Trulepa",
+     "l": "Cementerio Club",
+     "cat": "CC001",
+     "f": "",
+     "p": 17.82,
+     "g": "Techno",
+     "url": "https://www.redeyerecords.co.uk/vinyl/201710-cc001-mimilocos-trulepa/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/800757-2.jpg",
+     "st": "in",
+     "tr": [
+      {
+       "s": "",
+       "n": "A1. Joven Lanzallamas",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/CC001_9.mp3"
+      },
+      {
+       "s": "",
+       "n": "A2. En La Madrugada",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/CC001_10.mp3"
+      },
+      {
+       "s": "",
+       "n": "A3. Entre Si",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/CC001_11.mp3"
+      },
+      {
+       "s": "",
+       "n": "A4. Super Sabor",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/CC001_12.mp3"
+      },
+      {
+       "s": "",
+       "n": "B1. Alarmado",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/CC001_13.mp3"
+      },
+      {
+       "s": "",
+       "n": "B2. Amor Eterno",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/CC001_14.mp3"
+      },
+      {
+       "s": "",
+       "n": "B3. El Debutante",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/CC001_15.mp3"
+      },
+      {
+       "s": "",
+       "n": "B4. No Encontrarás Nada",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/CC001_16.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
     }
    ],
    "country": "UK"
@@ -214655,7 +215251,8 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-04",
-     "st": "in"
+     "st": "in",
+     "gk": "maxunderson|conservativegradient"
     },
     {
      "a": "Marius Acke",
@@ -215724,6 +216321,86 @@
      "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-08"
+    },
+    {
+     "a": "Severed Heads",
+     "t": "Lamborghini / Petrol",
+     "l": "Dark Entries",
+     "cat": "DE-104",
+     "f": "12\"",
+     "p": 22.0,
+     "g": "Techno / Minimal",
+     "url": "https://yoyaku.io/release/severed-heads-lamborghini-petrol-de-104/",
+     "cover": "https://yoyaku.io/wp-content/uploads/2026/12/DE-104-400x400.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Lamborghini (Petrol 1982) )",
+       "u": "https://dl.dropbox.com/scl/fi/6bb0s0kxhpvucr626hfj2/Lamborghini-Petrol-1982.mp3?rlkey=83y4ucxiq4ozbmzlpulmw84gq&st=m6s7nfsi&dl=0"
+      },
+      {
+       "s": "",
+       "n": "2. Petrol (Live At Metro July 1982",
+       "u": "https://dl.dropbox.com/scl/fi/2kuhx46wyksw6bgcaemvq/Petrol-live-at-Metro-July-1982.mp3?rlkey=p8dexe3ffz9u45pobm42ko9x6&st=ia38kivy&dl=0"
+      },
+      {
+       "s": "",
+       "n": "3. Petrol (Country & Western 1984)",
+       "u": "https://dl.dropbox.com/scl/fi/fx8jeygc0g2h7k8m9ajk5/Petrol-Country-Western-1984.mp3?rlkey=m0and0j8phkuszor6y8lohplm&st=1ca5o1yq&dl=0"
+      },
+      {
+       "s": "",
+       "n": "4 . Petrol (Version 1985)",
+       "u": "https://dl.dropbox.com/scl/fi/5nqi5aw8zagmy7hn8r77q/Petrol-version-1985.mp3?rlkey=18ehmum0rwncx29umh5z76wsz&st=skb4yrnt&dl=0"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Yoogie Van Bellen & Christian Linder",
+     "t": "Electric Nite / Atmospheric",
+     "l": "Phonica Records",
+     "cat": "PHONICA042",
+     "f": "12\"",
+     "p": 19.5,
+     "g": "Tech House / House",
+     "url": "https://yoyaku.io/release/yoogie-van-bellen-christian-linder-electric-nite-atmospheric-phonica042/",
+     "cover": "https://yoyaku.io/wp-content/uploads/2026/07/PHONICA042-400x400.jpg",
+     "tr": [
+      {
+       "s": "A",
+       "n": "Electric Nite",
+       "yt": "bTVufDDLm2g"
+      },
+      {
+       "s": "B",
+       "n": "Atmospheric",
+       "yt": "AfJvwzhSkCY"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Delwyn",
+     "t": "Codec EP",
+     "l": "Ba Dum Tish",
+     "cat": "DICELESS05",
+     "f": "12\"",
+     "p": 14.0,
+     "g": "Breakbeat",
+     "url": "https://yoyaku.io/release/delwyn-codec-ep-diceless05/",
+     "cover": "https://yoyaku.io/wp-content/uploads/2026/02/DICELESS05-macaron-featured-400x400.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/188796.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
     }
    ],
    "country": "FR"
@@ -225169,6 +225846,40 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-07"
+    },
+    {
+     "a": "Substance & Vainqueur",
+     "t": "Emerge",
+     "l": "Scion Versions",
+     "cat": "SCION VERSIONS 05",
+     "f": "12\"",
+     "p": 16.9,
+     "g": "Dub Techno",
+     "url": "https://kompakt.fm/releases/emerge",
+     "cover": "https://s3.amazonaws.com/media.kompakt.fm/01/assets/releases/fitted/6b17d2e9a83c6-6b17d5afe52d5-fitted.jpg?v=2",
+     "tr": [],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Substance",
+     "t": "Relish",
+     "l": "Scion Versions",
+     "cat": "SCION VERSIONS 06",
+     "f": "12\"",
+     "p": 16.9,
+     "g": "Dub Techno",
+     "url": "https://kompakt.fm/releases/relish",
+     "cover": "https://s3.amazonaws.com/media.kompakt.fm/01/assets/releases/fitted/6b17d2e99a388-6b17d6394a2ba-fitted.jpg?v=2",
+     "tr": [
+      {
+       "s": "",
+       "n": "Relish (Dub Edit)",
+       "yt": "y_Gz9ZdXHrs"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
     }
    ]
   },
@@ -332773,9 +333484,40 @@
        "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF1137708-01-02-02.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-08"
+    },
+    {
+     "a": "P Relief",
+     "t": "Fluff",
+     "l": "P&D",
+     "cat": "pd005",
+     "f": "12\"",
+     "p": 23.0,
+     "g": "Electro / House / Ambient",
+     "url": "https://www.vinylunderground.co.uk/products/p-relief-fluff",
+     "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/PD005_Front.jpg?v=1782990507&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "Fluff",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/PD005_-_01_Fluff.mp3"
+      },
+      {
+       "s": "",
+       "n": "Bar Out",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/PD005_-_02_Bar_Out.mp3"
+      },
+      {
+       "s": "",
+       "n": "Been On My Mind",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/PD005_-_03_Been_On_My_Mind.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
     }
    ]
   },
@@ -341693,6 +342435,247 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-02"
+    },
+    {
+     "a": "Sam Ruffillo",
+     "t": "Italianissimo EP",
+     "l": "Toy Tonics",
+     "cat": "TOYT 124V",
+     "f": "12\"",
+     "p": 14.0,
+     "g": "House",
+     "url": "https://www.betinos.com/disque/20383",
+     "cover": "https://www.betinos.com/sites/default/files/CS857618-01B-BIG.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Danza Organica",
+       "u": "https://www.betinos.com/sites/default/files/Danza Organicavvvcvcv.mp3"
+      },
+      {
+       "s": "",
+       "n": "Perfetta Cosi",
+       "u": "https://www.betinos.com/sites/default/files/Perfetta Cosidddds.mp3"
+      },
+      {
+       "s": "",
+       "n": "Es Buena",
+       "u": "https://www.betinos.com/sites/default/files/Es Buenadddd.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "COEO",
+     "t": "Piano Workout",
+     "l": "Toy Tonics",
+     "cat": "TOYT 114",
+     "f": "12\"",
+     "p": 14.0,
+     "g": "House",
+     "url": "https://www.betinos.com/disque/15902",
+     "cover": "https://www.betinos.com/sites/default/files/CS791093-01A-MED.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Sorry For The Late Reply",
+       "u": "https://www.betinos.com/sites/default/files/Sorry For The Late Replyvdw1.mp3"
+      },
+      {
+       "s": "",
+       "n": "Hyperactive",
+       "u": "https://www.betinos.com/sites/default/files/Hyperactivewfw2.mp3"
+      },
+      {
+       "s": "",
+       "n": "I Can Never Be Yours",
+       "u": "https://www.betinos.com/sites/default/files/I Can Never Be Yourswsf1.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Tour-Maubourg",
+     "t": "It's Time",
+     "l": "Alone Together",
+     "cat": "AT 001",
+     "f": "12\"",
+     "p": 22.0,
+     "g": "House",
+     "url": "https://www.betinos.com/disque/20336",
+     "cover": "https://www.betinos.com/sites/default/files/R-39182541-1795968760-6346.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Sax Track (feat Cyan Lu)",
+       "u": "https://www.betinos.com/sites/default/files/Sax Traceat Cyan Lu.mp3"
+      },
+      {
+       "s": "",
+       "n": "Flutes Of Luv",
+       "u": "https://www.betinos.com/sites/default/files/Flutes Of Luvghhgj.mp3"
+      },
+      {
+       "s": "",
+       "n": "It's Time",
+       "u": "https://www.betinos.com/sites/default/files/ItkkkkkTime.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Tour-Maubourg",
+     "t": "The Panorama Sessions Vol 2",
+     "l": "Pont Neuf Records",
+     "cat": "PN 035R",
+     "f": "12\"",
+     "p": 22.0,
+     "g": "House",
+     "url": "https://www.betinos.com/disque/20359",
+     "cover": "https://www.betinos.com/sites/default/files/CS1176505-01A-BIG.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Floating On Silence",
+       "u": "https://www.betinos.com/sites/default/files/Floating SoulFloating Soulbbng_0.mp3"
+      },
+      {
+       "s": "",
+       "n": "I Wanna",
+       "u": "https://www.betinos.com/sites/default/files/I Wannavdfd.mp3"
+      },
+      {
+       "s": "",
+       "n": "Just Believe",
+       "u": "https://www.betinos.com/sites/default/files/Just BelieveJust Believedfdf.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Mach-Jamm",
+     "t": "Dedication",
+     "l": "Parkwest",
+     "cat": "PKWST 07",
+     "f": "12\"",
+     "p": 25.0,
+     "g": "House",
+     "url": "https://www.betinos.com/disque/20344",
+     "cover": "https://www.betinos.com/sites/default/files/CS1178377-01A-BIG.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Dedication",
+       "u": "https://www.betinos.com/sites/default/files/DedicationDedicationbbbvDedication.mp3"
+      },
+      {
+       "s": "",
+       "n": "Good Love (Praise)",
+       "u": "https://www.betinos.com/sites/default/files/Good LovPraise.mp3"
+      },
+      {
+       "s": "",
+       "n": "Lost In The Maze",
+       "u": "https://www.betinos.com/sites/default/files/Lost In The Mazegggfdsazer.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Space Ghost",
+     "t": "Back From Reality",
+     "l": "Peace World Records",
+     "cat": "PWR 005",
+     "f": "LP",
+     "p": 33.0,
+     "g": "House",
+     "url": "https://www.betinos.com/disque/20348",
+     "cover": "https://www.betinos.com/sites/default/files/CS1172468-01A-BIG.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Sugar Cube",
+       "u": "https://www.betinos.com/sites/default/files/Sugar Cubegggfrt.mp3"
+      },
+      {
+       "s": "",
+       "n": "Floating Soul",
+       "u": "https://www.betinos.com/sites/default/files/Floating SoulFloating Soulbbng.mp3"
+      },
+      {
+       "s": "",
+       "n": "Back From Reality",
+       "u": "https://www.betinos.com/sites/default/files/Back From Realitybbvgeazz.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Tomos",
+     "t": "Cycles",
+     "l": "Noire & Blanche",
+     "cat": "NB 025",
+     "f": "12\"",
+     "p": 30.0,
+     "g": "House",
+     "url": "https://www.betinos.com/disque/20340",
+     "cover": "https://www.betinos.com/sites/default/files/CS1177356-01A-BIG.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Love Is Here",
+       "u": "https://www.betinos.com/sites/default/files/Love Is Herehjjhj.mp3"
+      },
+      {
+       "s": "",
+       "n": "Break Your Hearth",
+       "u": "https://www.betinos.com/sites/default/files/Break Your Hearthgkk.mp3"
+      },
+      {
+       "s": "",
+       "n": "Roguish",
+       "u": "https://www.betinos.com/sites/default/files/Roguishhjhoo.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "Fila Brazillia",
+     "t": "Maim That Tune (30th Anniversary Edition)",
+     "l": "Growing Bin Records",
+     "cat": "GBR 046",
+     "f": "LP",
+     "p": 38.0,
+     "g": "Electro",
+     "url": "https://www.betinos.com/disque/19200",
+     "cover": "https://www.betinos.com/sites/default/files/CS1086547-01A-BIG.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Dave Yang & Steve Yin",
+       "u": "https://www.betinos.com/sites/default/files/Dave YaSteve Yin.mp3"
+      },
+      {
+       "s": "",
+       "n": "A Zed & Two L's",
+       "u": "https://www.betinos.com/sites/default/files/A Zed Two .mp3"
+      },
+      {
+       "s": "",
+       "n": "Leggy",
+       "u": "https://www.betinos.com/sites/default/files/Leggybvbvbv.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-09",
+     "gk": "filabrazillia|maimthattune2lp30thanniversaryre2025rm"
     }
    ]
   },
@@ -344085,7 +345068,7 @@
        "u": "https://bordelloaparigi.com/wp-content/uploads/2023/04/sf803352-01-02-02.mp3"
       }
      ],
-     "st": "pre",
+     "st": "in",
      "m": "2026-10",
      "first_seen": "2026-10-22",
      "cid": 300343
@@ -344367,7 +345350,7 @@
        "u": "https://bordelloaparigi.com/wp-content/uploads/2026/10/b4turnthemusicon.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-10",
      "first_seen": "2026-10-28",
      "cid": 329955
@@ -347916,7 +348899,7 @@
        "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/b4talkaboutme.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-11",
      "first_seen": "2026-11-04",
      "cid": 330113
@@ -360123,7 +361106,13 @@
      "g": "House / Techno",
      "url": "https://shop.carpetandsnares.com/release/4369715915/nesa-azadikhah-momentary-pleasure",
      "cover": "https://creators-images-production.fra1.cdn.digitaloceanspaces.com/releases/9952392413/img-c-7024062163.jpeg",
-     "tr": [],
+     "tr": [
+      {
+       "s": "",
+       "n": "Momentary Pleasure on Bandcamp",
+       "bcu": "https://nesaazadikhah.bandcamp.com/album/momentary-pleasure-seven7014"
+      }
+     ],
      "m": "2026-10",
      "first_seen": "2026-10-26",
      "st": "out"
@@ -387555,6 +388544,139 @@
      "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-06"
+    },
+    {
+     "a": "Various Artists",
+     "t": "Marmo II",
+     "l": "Baroque Sunburst",
+     "cat": "XBSUN002",
+     "f": "12\"",
+     "p": 16.0,
+     "g": "Electro",
+     "url": "https://rubadub.co.uk/products/marmo-ii",
+     "cover": "https://cdn.shopify.com/s/files/1/0267/6952/2736/files/a4146003168_10.jpg?v=1796769604&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "A1 Nothus & Big Hands - 2OFU",
+       "u": "https://dl.dropbox.com/scl/fi/686idtifsqfr9mq0nr883/phantom-distribution-baroque-sunburst-xcpt-music-xbsun002-big-hands-nothus-soreab-marmo-II-a1.mp3?rlkey=igxqkedkqr1kihyzl54b5jgdi&st=4cw9m92j&dl=0"
+      },
+      {
+       "s": "",
+       "n": "A2 Nothus & Soreab - Kayoken",
+       "u": "https://dl.dropbox.com/scl/fi/rxbwhdnprdsdkdzmu59cn/phantom-distribution-baroque-sunburst-xcpt-music-xbsun002-big-hands-nothus-soreab-marmo-II-a2.mp3?rlkey=57papz14zoc5573x28j0nyueh&st=7phol9vq&dl=0"
+      },
+      {
+       "s": "",
+       "n": "B1 Big Hands & Nothus - Respiro",
+       "u": "https://dl.dropbox.com/scl/fi/3i16296b79c0999lsya0i/phantom-distribution-baroque-sunburst-xcpt-music-xbsun002-big-hands-nothus-soreab-marmo-II-b1.mp3?rlkey=b5dm59xmisfjsfnhitgx4ebqs&st=nwicxjrj&dl=0"
+      },
+      {
+       "s": "",
+       "n": "B2 Soreab & Nothus - Peakism",
+       "u": "https://dl.dropbox.com/scl/fi/yfnora4p8uzh9qj4pxrkk/phantom-distribution-baroque-sunburst-xcpt-music-xbsun002-big-hands-nothus-soreab-marmo-II-b2.mp3?rlkey=2untfy4nyecx4dgv8jdfxjziy&st=4i8ngu9l&dl=0"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "NikNak",
+     "t": "Azul",
+     "l": "Lapsus Records",
+     "cat": "LPS47",
+     "f": "12\"",
+     "p": 24.0,
+     "g": "Electro",
+     "url": "https://rubadub.co.uk/products/azul",
+     "cover": "https://cdn.shopify.com/s/files/1/0267/6952/2736/files/unnamed_9388be80-9c25-4fd0-86d8-b304df0edbed.jpg?v=1791990306&width=800",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "Azul",
+       "u": "https://dl.dropbox.com/scl/fi/52oicpv756qz1rt1v52w1/01.-NikNak-Azul-Snippet.mp3?rlkey=qm7c6vbzm3ngfxdankdhcyxry&st=jcsndcrx&dl=0"
+      },
+      {
+       "s": "A2",
+       "n": "Earthseed",
+       "u": "https://dl.dropbox.com/scl/fi/w5uu5wk5b0mu6axfia5vx/02.-NikNak-Earthseed-Snippet.mp3?rlkey=ff19rt5j3hd8gkbumw80oym8b&st=9ncd67xp&dl=0"
+      },
+      {
+       "s": "A3",
+       "n": "Eclipse",
+       "u": "https://dl.dropbox.com/scl/fi/cenorezkjx9nbrgvyk2b0/03.-NikNak-Eclipse-Snippet.mp3?rlkey=cyblgphztu1qv9x2zzibssnas&st=k2z3o6m9&dl=0"
+      },
+      {
+       "s": "A4",
+       "n": "Celestial Rift",
+       "u": "https://dl.dropbox.com/scl/fi/pe17whdymddso3967cc9s/04.-NikNak-Celestial-Rift-Snippet.mp3?rlkey=vk4d6yf8bj3ukzj1qp1a0p2au&st=9llblc2n&dl=0"
+      },
+      {
+       "s": "A5",
+       "n": "Tendrils",
+       "u": "https://dl.dropbox.com/scl/fi/icbvzmg7x5l8xme1lv1fw/05.-NikNak-Tendrils-Snippet.mp3?rlkey=jowly4yqps5j3dosrphm93lyl&st=94uxlla1&dl=0"
+      },
+      {
+       "s": "B1",
+       "n": "Dark Crest",
+       "u": "https://dl.dropbox.com/scl/fi/wk8qfbcjy2fv573hhe8q0/06.-NikNak-Dark-Crest-Snippet.mp3?rlkey=kmy8vv7wo0l47731djkqv41fs&st=thnzop1u&dl=0"
+      },
+      {
+       "s": "B2",
+       "n": "Blue-Shift",
+       "u": "https://dl.dropbox.com/scl/fi/lgwj1a9lf3fpv39ufg86h/07.-NikNak-Blue-Shift-Snippet.mp3?rlkey=hqgtstrbmkvxjnyjww26jp0wc&st=1zctqxap&dl=0"
+      },
+      {
+       "s": "B3",
+       "n": "Silver",
+       "u": "https://dl.dropbox.com/scl/fi/6lgfxnd8w34krjds70fbk/08.-NikNak-Sliver-Snippet.mp3?rlkey=t0vcbzkb8etwlrzckeuuzqcsh&st=6j986cjc&dl=0"
+      },
+      {
+       "s": "B4",
+       "n": "Ghosts in All Machines",
+       "u": "https://dl.dropbox.com/scl/fi/fi6g0o6kz7rl10qzwoj3c/09.-NikNak-Ghosts-in-All-Machines-Snippet.mp3?rlkey=6xpbqtaia9gfsraw8ulfd0oak&st=qademt5j&dl=0"
+      },
+      {
+       "s": "B5",
+       "n": "Yemaya",
+       "u": "https://dl.dropbox.com/scl/fi/n1w7qntp6dy7xf9m724bm/10.-NikNak-Yemaya-Snippet.mp3?rlkey=wnhq7rp7bltd7fv1xblp26svj&st=3q2g6zx2&dl=0"
+      },
+      {
+       "s": "B6",
+       "n": "Beached",
+       "u": "https://dl.dropbox.com/scl/fi/gwnucu5jvh7agvgdzdkx1/11.-NikNak-Beached-Snippet.mp3?rlkey=segi4vvgcbwy59b9tv66f91qe&st=2ekqi3uo&dl=0"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
+    },
+    {
+     "a": "R+L Productions",
+     "t": "Beyond The Garage Volume 3+4",
+     "l": "L.I.E.S",
+     "cat": "LIES-228-RS-02",
+     "f": "12\"",
+     "p": 25.0,
+     "g": "House",
+     "url": "https://rubadub.co.uk/products/beyond-the-garage-volume-3-4",
+     "cover": "https://cdn.shopify.com/s/files/1/0267/6952/2736/files/Screenshot_2026-12-08_at_16.22.50.png?v=1796746995&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "Excerpt 1",
+       "u": "https://dl.dropbox.com/scl/fi/l1k5or6u4d4rdwvdi3sk3/beyond1.mp3?rlkey=pbaqrqsuofuucoiv2d7d3dkxc&st=4wf8wy24&dl=0"
+      },
+      {
+       "s": "",
+       "n": "Excerpt 2",
+       "u": "https://dl.dropbox.com/scl/fi/wuxehyleu9r0231bunanp/beyond2.mp3?rlkey=23t4ed12u0jx4f7j1dpu8bpdw&st=otijzktk&dl=0"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-09"
     }
    ]
   },
