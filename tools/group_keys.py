@@ -51,7 +51,7 @@ def artist_core(a):
 
 
 def title_core(t):
-    t = keep_parts(t)
+    t = keep_parts(t).replace("×", "x")                  # "Titel LP 2×12″"
     t = re.sub(r"\(.*?\)|\[.*?\]", " ", t)
     t = re.split(r"\s[-–—]\s", t)[0]                    # "Titel - Green Vinyl", "Titel - 3x12\""
     t = re.sub(r"^.*?\bpresents?\b:?\s*", "", t)         # "Demuja Presents Dubmuja"
@@ -83,6 +83,22 @@ def label_key(r):
     return t + "@" + lab
 
 
+def cat_key(r):
+    """Gleiche Katalognummer: zusammen mit gleichem Titel oder gleichem Künstler dieselbe Platte (Künstler-Reihenfolge vertauscht, Titel im Künstlerfeld)."""
+    c = re.sub(r"[^\w]", "", fold(r.get("cat")))
+    return c if len(c) >= 4 and re.search(r"[a-z]", c) and re.search(r"\d", c) else None
+
+
+def cat_title_key(r):
+    c, t = cat_key(r), title_core(r.get("t"))
+    return c + "#" + t if c and len(t) >= 4 else None
+
+
+def cat_artist_key(r):
+    c, a, lab = cat_key(r), artist_core(r.get("a")), re.sub(r"[^\w]", "", fold(r.get("l")))
+    return c + "#" + a + "@" + lab if c and len(c) >= 5 and a and a != "various" and lab else None
+
+
 def assign_group_keys(data):
     items = [r for S in data.get("shops", []) for r in S.get("items", []) or []]
     parent = list(range(len(items)))
@@ -98,7 +114,7 @@ def assign_group_keys(data):
         if a != b:
             parent[max(a, b)] = min(a, b)
 
-    for keyf in (exact_key, fuzzy_key, label_key):
+    for keyf in (exact_key, fuzzy_key, label_key, cat_title_key, cat_artist_key):
         first = {}
         for i, r in enumerate(items):
             k = keyf(r)
