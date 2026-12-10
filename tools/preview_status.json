@@ -1,15 +1,15 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-10",
  "total": {
-  "records": 3699,
-  "tracks": 3590,
+  "records": 3735,
+  "tracks": 3627,
   "clip": 11,
-  "none": 98
+  "none": 97
  },
  "shops": {
   "Hardwax": {
-   "records": 238,
-   "tracks": 237,
+   "records": 240,
+   "tracks": 239,
    "clip": 0,
    "none": 1
   },
@@ -20,32 +20,32 @@
    "none": 0
   },
   "Decks.de": {
-   "records": 19,
-   "tracks": 15,
+   "records": 20,
+   "tracks": 17,
    "clip": 0,
-   "none": 4
+   "none": 3
   },
   "Clone": {
-   "records": 412,
-   "tracks": 412,
+   "records": 417,
+   "tracks": 417,
    "clip": 0,
    "none": 0
   },
   "Redeye Records": {
-   "records": 885,
-   "tracks": 859,
+   "records": 896,
+   "tracks": 870,
    "clip": 5,
    "none": 21
   },
   "Yoyaku": {
-   "records": 208,
-   "tracks": 205,
+   "records": 211,
+   "tracks": 208,
    "clip": 0,
    "none": 3
   },
   "Kompakt": {
-   "records": 93,
-   "tracks": 91,
+   "records": 95,
+   "tracks": 93,
    "clip": 0,
    "none": 2
   },
@@ -62,8 +62,8 @@
    "none": 32
   },
   "Vinyl Underground": {
-   "records": 379,
-   "tracks": 374,
+   "records": 380,
+   "tracks": 375,
    "clip": 0,
    "none": 5
   },
@@ -74,8 +74,8 @@
    "none": 0
   },
   "Betino's": {
-   "records": 21,
-   "tracks": 21,
+   "records": 29,
+   "tracks": 29,
    "clip": 0,
    "none": 0
   },
@@ -122,17 +122,17 @@
    "none": 0
   },
   "Rubadub": {
-   "records": 165,
-   "tracks": 161,
+   "records": 168,
+   "tracks": 164,
    "clip": 0,
    "none": 4
   }
  },
- "pages_checked": 12,
- "new_from_shop_pages": 9,
- "copied_from_other_shop": 3,
- "broken_clips_removed": 2,
- "clips_verified": 14232,
+ "pages_checked": 85,
+ "new_from_shop_pages": 11,
+ "copied_from_other_shop": 9,
+ "broken_clips_removed": 3,
+ "clips_verified": 14347,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -151,12 +151,12 @@
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 1724,
+   "clips": 1727,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1247,
+   "clips": 1257,
    "failed": 0,
    "sample": []
   },
@@ -171,22 +171,22 @@
    "sample": []
   },
   "dl.dropbox.com": {
-   "clips": 638,
+   "clips": 655,
    "failed": 0,
    "sample": []
   },
   "imvbzrbcpbpwuwjizeyo.supabase.co": {
-   "clips": 81,
+   "clips": 89,
    "failed": 0,
    "sample": []
   },
   "media.hardwax.com": {
-   "clips": 1250,
+   "clips": 1258,
    "failed": 0,
    "sample": []
   },
   "objectstore.true.nl": {
-   "clips": 220,
+   "clips": 222,
    "failed": 0,
    "sample": []
   },
@@ -196,22 +196,22 @@
    "sample": []
   },
   "s3.amazonaws.com": {
-   "clips": 19,
+   "clips": 21,
    "failed": 1,
    "sample": [
     "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3short/mop031-blue_hour_fantasy-01-blue_hour_fantasy.mp3"
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 2756,
+   "clips": 2793,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
    ]
   },
   "www.betinos.com": {
-   "clips": 31,
-   "failed": 29,
+   "clips": 55,
+   "failed": 48,
    "sample": [
     "https://www.betinos.com/sites/default/files/1_1_C.A.R. - Sunshine.mp3",
     "https://www.betinos.com/sites/default/files/1_2_C.A.R. - Step Outside.mp3",
@@ -243,7 +243,7 @@
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 584,
+   "clips": 588,
    "failed": 0,
    "sample": []
   },
