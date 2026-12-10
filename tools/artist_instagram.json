@@ -3826,5 +3826,31 @@
   "kind": "label",
   "followers": 2334,
   "checked": "2026-12-09"
+ },
+ "aspecto humano": {
+  "handle": "aspectohumano",
+  "kind": "label",
+  "followers": 3242,
+  "checked": "2026-12-10"
+ },
+ "cold blow": {
+  "handle": "coldblowrecords",
+  "kind": "label",
+  "followers": 2191,
+  "checked": "2026-12-10"
+ },
+ "lucas moinet": {
+  "handle": "lucasmoinet",
+  "kind": "artist",
+  "followers": 4334,
+  "checked": "2026-12-10",
+  "note": "not taggable via API (personal account): mention only, no tags/collab"
+ },
+ "marcus oakley": {
+  "handle": "marcus_oakley",
+  "kind": "cover designer",
+  "followers": 73467,
+  "checked": "2026-12-10",
+  "note": "not taggable via API (personal account): mention only, no tags/collab"
  }
 }
