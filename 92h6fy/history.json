@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-10",
+  "keys": [
+   "dexter|paradox",
+   "various artists|florida cancer edits ep",
+   "t.e.w.|iphiiunici 2/3"
+  ],
+  "titles": [
+   "DEXTER – Paradox",
+   "Various Artists – Florida Cancer Edits EP",
+   "T.E.W. – iPHiiUNiCi 2/3"
+  ],
+  "shops": [
+   "Vinyl Underground",
+   "Bordello A Parigi",
+   "Ultrasuoni"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261210.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 13,
+  "reels": [],
+  "reel": {
+   "key": "",
+   "title": "(none)",
+   "video": "",
+   "v": 23
+  }
+ },
+ {
   "date": "2026-12-09",
   "keys": [
    "niknak|azul",
@@ -2937,37 +2967,5 @@
   "reel_tried": [
    "rollo doherty|the jelly man"
   ]
- },
- {
-  "date": "2026-10-11",
-  "keys": [
-   "mike the connector|tessedits001",
-   "rene audiard|makes me feel",
-   "natural goofy|early hours ep"
-  ],
-  "titles": [
-   "MIKE THE CONNECTOR – TESSEDITS001",
-   "Rene AUDIARD – Makes Me Feel",
-   "NATURAL GOOFY – Early Hours EP"
-  ],
-  "shops": [
-   "Phonica",
-   "Juno",
-   "Juno"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261011.mp4",
-  "looks": [
-   "record cover · background posterflow · alive: spin+sweep+glint · melt: dive",
-   "record cover · background kaleido · alive: spin+accent+breathe · melt: pixelate",
-   "record cover · background posterflow · alive: spin+sweep+glint · melt: coexist"
-  ],
-  "dv": 3,
-  "reel": {
-   "key": "dc salas|create or combust",
-   "title": "DC SALAS – Create Or Combust",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261011.mp4",
-   "look": "organic cover · background paintflow · alive: ripple+bloom+glint+breathe · melt: dive",
-   "v": 15
-  }
  }
 ]
