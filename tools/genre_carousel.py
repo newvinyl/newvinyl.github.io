@@ -410,8 +410,12 @@ def main_pick():
             digs.log("not found", it); continue
         feat = next((x for x in arr if x["shop"] == it.get("shop")), arr[0])
         feat = dict(feat, a=it.get("artist") or feat["a"], t=it.get("title") or feat["t"])   # optional clean names
+        if it.get("g"):                                                       # optional: correct a wrong shop genre by hand
+            feat["g"] = it["g"]
         arr = [feat] + [x for x in arr if x["shop"] != feat["shop"]]
         tracks = digs.playable(arr)
+        if it.get("skip_tracks"):                                             # optional: leave out e.g. interludes
+            tracks = [t for t in tracks if it["skip_tracks"].lower() not in (t.get("n") or "").lower()]
         if it.get("track_has"):
             tracks.sort(key=lambda t: it["track_has"].lower() not in t["u"].lower())
         try:
