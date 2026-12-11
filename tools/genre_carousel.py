@@ -178,6 +178,8 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
     import math
     if style == "snacks":
         return snack_slide(R, cov, aud, start, seg_s, out)
+    if style == "fullzoom":
+        return fullzoom_slide(R, cov, aud, start, seg_s, date_s, out)
     import digs_oneview as ov
     seg = digs.fade(digs.seg(aud, start, seg_s), 0.3, 1.2)
     m = seg.mean(1); hop = SR // FPS; n = int(seg_s * FPS)
@@ -242,6 +244,65 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
         g = (n - f) / FPS
         if g < 0.6:
             im = Image.blend(Image.new("RGB", (W, H), BG), im, max(0.0, g / 0.6))
+        pr.stdin.write(im.tobytes())
+    pr.stdin.close()
+    if pr.wait() != 0:
+        raise RuntimeError("ffmpeg failed")
+    os.remove(wav)
+
+def fullzoom_slide(R, cov, aud, start, seg_s, date_s, out):
+    """Test design (user, 11.12.26): the record fills the full slide height, left/right may be cut off, nothing spins,
+    yellow type on a dark gradient at the bottom (artist, title, label/cat/date/format/genre, track, shop)."""
+    import math
+    import digs_oneview as ov
+    Y = INK_Y
+    seg = digs.fade(digs.seg(aud, start, seg_s), 0.3, 1.2)
+    m = seg.mean(1); hop = SR // FPS; n = int(seg_s * FPS)
+    levs = np.array([np.sqrt(np.mean(m[f * hop:(f + 1) * hop] ** 2)) if f * hop < len(m) else 0 for f in range(n)])
+    levs = np.minimum(1, levs / (levs.max() + 1e-9) * 1.15)
+    wav = out + ".f32"
+    seg.astype("<f4").tofile(wav)
+    side = min(cov.size)
+    sq = cov.convert("RGB").crop(((cov.width - side) // 2, (cov.height - side) // 2, (cov.width + side) // 2, (cov.height + side) // 2))
+    sq = sq.resize((H, H), Image.LANCZOS)
+    x0 = (H - W) // 2
+    base = sq.crop((x0, 0, x0 + W, H))
+    g = np.linspace(0, 1, H)[:, None]
+    a = np.clip((g - 0.55) / 0.45, 0, 1) ** 1.2 * 0.82
+    base = Image.fromarray((np.asarray(base).astype(float) * (1 - a[..., None])).astype("uint8"))
+    title = ov.clean_title(R["t"])
+    lab = R.get("l") if R.get("l") and not re.search(r"\.(com|co\.uk|net|fr|de|nl)$", R["l"], re.I) else ""
+    gen = (R.get("gfull") or "").split(" · ")[0].split(" / ")[0].strip()
+    meta = " · ".join(v for v in [digs.label_cat(lab, R.get("cat")), date_s, R.get("fmt"), gen] if v)
+    d = ImageDraw.Draw(base)
+    digs.txt(d, (60, 1050), R["a"], 76, Y, maxw=960)
+    fa_, ft_ = digs.fit(d, R["a"], 76, True, 960), digs.fit(d, title, 50, "title", 960)
+    yt = max(1116, 1050 + fa_.getbbox("gjpqy", anchor="ls")[3] + 10 - ft_.getbbox("ÉÀHdlfk", anchor="ls")[1])
+    digs.txt(d, (62, yt), title, 50, Y, bold="title", maxw=960)
+    digs.txt(d, (62, yt + 52), meta, 30, Y, bold=False, maxw=960)
+    d.polygon([(60, 1214), (60, 1238), (81, 1226)], fill=Y)
+    ftr = digs.fit(d, R["tname"], 34, False, 700)
+    d.text((97, 1240), R["tname"], font=ftr, fill=Y, anchor="ls")
+    bx = 97 + int(d.textlength(R["tname"], font=ftr)) + 22
+    digs.txt(d, (60, 1308), "Available at " + R["shop_full"], 36, Y, bold="strong", maxw=960)
+    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (W, H), "-r", str(FPS), "-i", "-",
+           "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", wav,
+           "-c:v", "libx264", "-profile:v", "high", "-level", "4.0", "-pix_fmt", "yuv420p", "-b:v", "6M", "-maxrate", "8M", "-bufsize", "12M",
+           "-g", "60", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2", "-movflags", "+faststart", "-shortest", out]
+    pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    for f in range(n):
+        im = base.copy()                                       # nichts dreht, kein Zoom (Nutzer, 11.12.26)
+        dd = ImageDraw.Draw(im)
+        dd.rectangle([60, 1330, 60 + 960 * (f + 1) / n, 1334], fill=Y)
+        for k in range(5):
+            ph = math.sin(f * 0.45 + k * 1.7) * 0.5 + 0.5
+            h = 6 + 22 * levs[f] * (0.4 + 0.6 * ph)
+            dd.rectangle([bx + k * 13, 1238 - h, bx + 8 + k * 13, 1238], fill=Y)
+        if f == 15:
+            im.save(out.replace(".mp4", ".jpg"), quality=90)
+        gg = (n - f) / FPS
+        if gg < 0.6:
+            im = Image.blend(Image.new("RGB", (W, H), (0, 0, 0)), im, max(0.0, gg / 0.6))
         pr.stdin.write(im.tobytes())
     pr.stdin.close()
     if pr.wait() != 0:
