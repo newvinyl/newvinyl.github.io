@@ -253,6 +253,8 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
 def fullzoom_slide(R, cov, aud, start, seg_s, date_s, out):
     """Test design (user, 11.12.26): the record fills the full slide height, left/right may be cut off, nothing spins,
     yellow type on a dark gradient at the bottom (artist, title, label/cat/date/format/genre, track, shop)."""
+    W, H = 1080, 1920                                          # full phone screen 9:16 (user, 11.12.26: «fullscreen»)
+    O = H - 1350 - 220                                         # text block above Instagram's bottom bar
     import math
     import digs_oneview as ov
     Y = INK_Y
@@ -275,16 +277,16 @@ def fullzoom_slide(R, cov, aud, start, seg_s, date_s, out):
     gen = (R.get("gfull") or "").split(" · ")[0].split(" / ")[0].strip()
     meta = " · ".join(v for v in [digs.label_cat(lab, R.get("cat")), date_s, R.get("fmt"), gen] if v)
     d = ImageDraw.Draw(base)
-    digs.txt(d, (60, 1050), R["a"], 76, Y, maxw=960)
+    digs.txt(d, (60, O + 1050), R["a"], 76, Y, maxw=960)
     fa_, ft_ = digs.fit(d, R["a"], 76, True, 960), digs.fit(d, title, 50, "title", 960)
-    yt = max(1116, 1050 + fa_.getbbox("gjpqy", anchor="ls")[3] + 10 - ft_.getbbox("ÉÀHdlfk", anchor="ls")[1])
+    yt = max(O + 1116, O + 1050 + fa_.getbbox("gjpqy", anchor="ls")[3] + 10 - ft_.getbbox("ÉÀHdlfk", anchor="ls")[1])
     digs.txt(d, (62, yt), title, 50, Y, bold="title", maxw=960)
     digs.txt(d, (62, yt + 52), meta, 30, Y, bold=False, maxw=960)
-    d.polygon([(60, 1214), (60, 1238), (81, 1226)], fill=Y)
+    d.polygon([(60, O + 1214), (60, O + 1238), (81, O + 1226)], fill=Y)
     ftr = digs.fit(d, R["tname"], 34, False, 700)
-    d.text((97, 1240), R["tname"], font=ftr, fill=Y, anchor="ls")
+    d.text((97, O + 1240), R["tname"], font=ftr, fill=Y, anchor="ls")
     bx = 97 + int(d.textlength(R["tname"], font=ftr)) + 22
-    digs.txt(d, (60, 1308), "Available at " + R["shop_full"], 36, Y, bold="strong", maxw=960)
+    digs.txt(d, (60, O + 1308), "Available at " + R["shop_full"], 36, Y, bold="strong", maxw=960)
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (W, H), "-r", str(FPS), "-i", "-",
            "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", wav,
            "-c:v", "libx264", "-profile:v", "high", "-level", "4.0", "-pix_fmt", "yuv420p", "-b:v", "6M", "-maxrate", "8M", "-bufsize", "12M",
@@ -293,11 +295,11 @@ def fullzoom_slide(R, cov, aud, start, seg_s, date_s, out):
     for f in range(n):
         im = base.copy()                                       # nichts dreht, kein Zoom (Nutzer, 11.12.26)
         dd = ImageDraw.Draw(im)
-        dd.rectangle([60, 1330, 60 + 960 * (f + 1) / n, 1334], fill=Y)
+        dd.rectangle([60, O + 1330, 60 + 960 * (f + 1) / n, O + 1334], fill=Y)
         for k in range(5):
             ph = math.sin(f * 0.45 + k * 1.7) * 0.5 + 0.5
             h = 6 + 22 * levs[f] * (0.4 + 0.6 * ph)
-            dd.rectangle([bx + k * 13, 1238 - h, bx + 8 + k * 13, 1238], fill=Y)
+            dd.rectangle([bx + k * 13, O + 1238 - h, bx + 8 + k * 13, O + 1238], fill=Y)
         if f == 15:
             im.save(out.replace(".mp4", ".jpg"), quality=90)
         gg = (n - f) / FPS
