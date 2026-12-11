@@ -402,10 +402,12 @@ def get_cover_strict(c, offline, seed):
                 cands.append(get_cover(others, offline, seed + 1))
             except Exception as e:
                 log("other shops cover fail", c["key"], e)
-    cands = [im for im in cands if coverlife.record_disc(im) is None]
+    # user 11.12.26: records without a printed cover (shop photo shows the record/label) are allowed again;
+    # a real cover still wins when there is one, the record photo spins at 33 1/3 rpm (digs_oneview)
     if not cands:
-        raise RuntimeError("cover shows the record itself")
-    im = max(cands, key=lambda im: min(im.size))
+        raise RuntimeError("no cover")
+    real = [im for im in cands if coverlife.record_disc(im) is None]
+    im = max(real or cands, key=lambda im: min(im.size))
     if min(im.size) < COVER_MIN:
         raise RuntimeError("cover too small (%d px, %s)" % (min(im.size), im.info.get("src")))
     return im

@@ -70,6 +70,11 @@ Discogs: kein früheres Vinyl, kein «repress»/«reissue»). Lässt sich das ni
 **Signature-Farbe Gelb #fbed4f (Nutzer, 06.12.26):** Gelb ist unsere Signature-Farbe, auf Instagram und auf der Website (Mint #8fd3b0 dort überall durch Gelb ersetzt, `--neon`). Kein Mint mehr in neuen Designs.
 **Karussell-Regel (Nutzer, 01.12.26):** nie weisser Hintergrund, Schrift immer gelb (`yellow_ground()` in genre_carousel.py).
 
+**PLATTEN OHNE COVER WIEDER ERLAUBT (Nutzer, 11.12.26: «Es dürfen auch Platten ohne Cover sein. Diese Regel wieder
+verwerfen.») – gilt vor allen älteren Regeln unten («keine Platten-Fotos», «keine Platte in schwarzer Hülle»):** Zeigt das
+Shop-Bild die Platte/das Label statt eines gedruckten Covers, darf die Platte ins Digs; sie dreht mit 33⅓ rpm. Ein echtes
+Cover hat Vorrang, wenn es eines gibt (`get_cover_strict`). Mindestgrösse 300 px bleibt.
+
 **REGELN GELOCKERT (Nutzer, 08.12.26: «sonst haben wir täglich Probleme») – gilt vor allen älteren Cover-Regeln unten:**
 - **Cover ab 300 px** überall (Digs `COVER_MIN` in digs.py, Karussell/Platte des Tages in genre_carousel.py; vorher 500 bzw. 450).
 - **Cover aus anderem Shop/Bandcamp erlaubt:** das schärfste Bild derselben Platte (eigener Shop, `cover_override.json`,
