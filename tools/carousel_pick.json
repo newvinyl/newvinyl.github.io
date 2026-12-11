@@ -1,13 +1,14 @@
 {
- "name": "record-2026-12-10",
+ "name": "record-2026-12-11",
  "seg": 30,
  "items": [
   {
-   "a": "nova exprexx",
-   "t": "underground revenge",
-   "shop": "Ultrasuoni",
-   "note": "10 Dec 2026",
-   "tracks": 10
+   "a": "toru katsuta",
+   "t": "securing the trajectory",
+   "shop": "Clone",
+   "note": "11 Dec 2026",
+   "tracks": 10,
+   "skip_tracks": "interlude"
   }
  ]
 }
