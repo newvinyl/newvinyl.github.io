@@ -72,8 +72,10 @@ Discogs: kein früheres Vinyl, kein «repress»/«reissue»). Lässt sich das ni
 
 **PLATTEN OHNE COVER WIEDER ERLAUBT (Nutzer, 11.12.26: «Es dürfen auch Platten ohne Cover sein. Diese Regel wieder
 verwerfen.») – gilt vor allen älteren Regeln unten («keine Platten-Fotos», «keine Platte in schwarzer Hülle»):** Zeigt das
-Shop-Bild die Platte/das Label statt eines gedruckten Covers, darf die Platte ins Digs; sie dreht mit 33⅓ rpm. Ein echtes
+Shop-Bild die Platte/das Label statt eines gedruckten Covers, darf die Platte ins Digs. Ein echtes
 Cover hat Vorrang, wenn es eines gibt (`get_cover_strict`). Mindestgrösse 300 px bleibt.
+**In Today's Digs dreht sich NIE eine Platte (Nutzer, 11.12.26)** – auch keine Platten-Fotos (z. B. Platte ohne Cover in
+quadratischer Fläche). Alles steht still (`digs_oneview.render`, `DIGS_V` 14). Ersetzt die Dreh-Regeln vom 02.12./06.12.26 für das Digs.
 
 **REGELN GELOCKERT (Nutzer, 08.12.26: «sonst haben wir täglich Probleme») – gilt vor allen älteren Cover-Regeln unten:**
 - **Cover ab 300 px** überall (Digs `COVER_MIN` in digs.py, Karussell/Platte des Tages in genre_carousel.py; vorher 500 bzw. 450).
