@@ -210,6 +210,11 @@ Nie Erfolg melden, ohne den Post gesehen zu haben.
 (Recherche, `carousel_pick.json`, Rendern, Vorschau). Im geplanten Lauf vom 25.11.26 darum **nur Today's Digs** vorlegen,
 `tools/carousel_pick.json` nicht anfassen und die Action «Genre carousel» nicht starten. Ab 26.11.26 gilt Abschnitt 5a normal.
 
+**TEST-Design «fullzoom» für die Platte des Tages (Nutzer, 11.12.26):** `"style": "fullzoom"` in `carousel_pick.json`.
+Slides 9:16 (1080 × 1920), die Platte füllt den ganzen Bildschirm (links/rechts abgeschnitten, Platten-Fotos auf Weiss etwas
+mehr gezoomt), nichts dreht, Text gelb unten auf dunklem Verlauf (über der Instagram-Leiste). Nur mit Covers ab ca. 1000 px.
+Gepostet als Karussell-Beitrag (alle Tracks nacheinander). Erster Post: SOST – SOST 1, https://www.instagram.com/p/Dg0SG62CtYJ/
+
 ## 5a. TEST 25.11.–8.12.26: «Platte des Tages» ersetzt das 10er-Karussell (Nutzer, 25.11.26)
 
 Auswertung vom 25.11.26: unsere 23 Karussells erreichten im Mittel 16 Konten (84 Follower), Today's Digs ca. 105, die
