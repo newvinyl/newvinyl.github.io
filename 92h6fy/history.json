@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-11",
+  "keys": [
+   "reagan ruler|trouble man ep",
+   "poseidon84|frontal system / nrg1",
+   "various artists|delusional biomes"
+  ],
+  "titles": [
+   "Reagan RULER – Trouble Man EP",
+   "Poseidon84 – Frontal System / NRG1",
+   "Various Artists – Delusional Biomes"
+  ],
+  "shops": [
+   "Vinyl Underground",
+   "Bordello A Parigi",
+   "Redeye"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261211.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 13,
+  "reels": [],
+  "reel": {
+   "key": "",
+   "title": "(none)",
+   "video": "",
+   "v": 23
+  }
+ },
+ {
   "date": "2026-12-10",
   "keys": [
    "type-303|enigmatic dreams",
@@ -2934,38 +2964,5 @@
    "look": "painterly cover · background continue · alive: ripple+accent+sway+breathe · melt: dissolve · type BK-Y",
    "v": 18
   }
- },
- {
-  "date": "2026-10-12",
-  "keys": [
-   "parker louis|lifted",
-   "maz & jp castro|all for you",
-   "millsart|drifter"
-  ],
-  "titles": [
-   "Parker LOUIS – Lifted",
-   "Maz & JP Castro – All For You",
-   "Millsart – Drifter"
-  ],
-  "shops": [
-   "Juno",
-   "Deejay.de",
-   "Kompakt"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261012.mp4",
-  "looks": [
-   "flat black"
-  ],
-  "dv": 5,
-  "reel": {
-   "key": "flying lotus|1983",
-   "title": "FLYING LOTUS – 1983",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261012.mp4",
-   "look": "painterly cover · background continue · alive: accent+glint+bloom+ripple · melt: flow · type BK-P",
-   "v": 18
-  },
-  "reel_tried": [
-   "rollo doherty|the jelly man"
-  ]
  }
 ]
