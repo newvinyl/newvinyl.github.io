@@ -1,10 +1,10 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "total": {
-  "records": 3735,
-  "tracks": 3627,
+  "records": 3838,
+  "tracks": 3733,
   "clip": 11,
-  "none": 97
+  "none": 94
  },
  "shops": {
   "Hardwax": {
@@ -26,26 +26,26 @@
    "none": 3
   },
   "Clone": {
-   "records": 417,
-   "tracks": 417,
+   "records": 439,
+   "tracks": 439,
    "clip": 0,
    "none": 0
   },
   "Redeye Records": {
-   "records": 896,
-   "tracks": 870,
+   "records": 905,
+   "tracks": 877,
    "clip": 5,
-   "none": 21
+   "none": 23
   },
   "Yoyaku": {
-   "records": 211,
-   "tracks": 208,
+   "records": 246,
+   "tracks": 245,
    "clip": 0,
-   "none": 3
+   "none": 1
   },
   "Kompakt": {
-   "records": 95,
-   "tracks": 93,
+   "records": 99,
+   "tracks": 97,
    "clip": 0,
    "none": 2
   },
@@ -57,19 +57,19 @@
   },
   "Deejay.de": {
    "records": 232,
-   "tracks": 194,
+   "tracks": 197,
    "clip": 6,
-   "none": 32
+   "none": 29
   },
   "Vinyl Underground": {
-   "records": 380,
-   "tracks": 375,
+   "records": 401,
+   "tracks": 396,
    "clip": 0,
    "none": 5
   },
   "Syncrophone": {
-   "records": 88,
-   "tracks": 88,
+   "records": 89,
+   "tracks": 89,
    "clip": 0,
    "none": 0
   },
@@ -80,14 +80,14 @@
    "none": 0
   },
   "Bordello A Parigi": {
-   "records": 98,
-   "tracks": 95,
+   "records": 100,
+   "tracks": 97,
    "clip": 0,
    "none": 3
   },
   "Diggers.fr": {
-   "records": 153,
-   "tracks": 148,
+   "records": 156,
+   "tracks": 151,
    "clip": 0,
    "none": 5
   },
@@ -116,8 +116,8 @@
    "none": 0
   },
   "Ultrasuoni": {
-   "records": 73,
-   "tracks": 73,
+   "records": 79,
+   "tracks": 79,
    "clip": 0,
    "none": 0
   },
@@ -128,11 +128,11 @@
    "none": 4
   }
  },
- "pages_checked": 85,
- "new_from_shop_pages": 11,
- "copied_from_other_shop": 9,
- "broken_clips_removed": 3,
- "clips_verified": 14347,
+ "pages_checked": 83,
+ "new_from_shop_pages": 7,
+ "copied_from_other_shop": 3,
+ "broken_clips_removed": 4,
+ "clips_verified": 14646,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -146,17 +146,17 @@
    "sample": []
   },
   "bordelloaparigi.com": {
-   "clips": 495,
+   "clips": 532,
    "failed": 0,
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 1727,
+   "clips": 1813,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1257,
+   "clips": 1352,
    "failed": 0,
    "sample": []
   },
@@ -166,7 +166,7 @@
    "sample": []
   },
   "diggers.fr": {
-   "clips": 834,
+   "clips": 849,
    "failed": 0,
    "sample": []
   },
@@ -181,17 +181,17 @@
    "sample": []
   },
   "media.hardwax.com": {
-   "clips": 1258,
+   "clips": 1262,
    "failed": 0,
    "sample": []
   },
   "objectstore.true.nl": {
-   "clips": 222,
+   "clips": 226,
    "failed": 0,
    "sample": []
   },
   "play.syncrophone.fr": {
-   "clips": 420,
+   "clips": 424,
    "failed": 0,
    "sample": []
   },
@@ -203,15 +203,15 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 2793,
+   "clips": 2799,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
    ]
   },
   "www.betinos.com": {
-   "clips": 55,
-   "failed": 48,
+   "clips": 43,
+   "failed": 39,
    "sample": [
     "https://www.betinos.com/sites/default/files/1_1_C.A.R. - Sunshine.mp3",
     "https://www.betinos.com/sites/default/files/1_2_C.A.R. - Step Outside.mp3",
@@ -224,8 +224,8 @@
    "sample": []
   },
   "www.juno.co.uk": {
-   "clips": 2647,
-   "failed": 2647,
+   "clips": 2661,
+   "failed": 2661,
    "sample": [
     "https://www.juno.co.uk/MP3/SF1009968-01-01-01.mp3",
     "https://www.juno.co.uk/MP3/SF1009968-01-01-02.mp3",
@@ -238,17 +238,17 @@
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 369,
+   "clips": 398,
    "failed": 0,
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 588,
+   "clips": 602,
    "failed": 0,
    "sample": []
   },
   "yydistribution.ams3.digitaloceanspaces.com": {
-   "clips": 15,
+   "clips": 18,
    "failed": 0,
    "sample": []
   }
