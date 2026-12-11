@@ -266,9 +266,14 @@ def fullzoom_slide(R, cov, aud, start, seg_s, date_s, out):
     seg.astype("<f4").tofile(wav)
     side = min(cov.size)
     sq = cov.convert("RGB").crop(((cov.width - side) // 2, (cov.height - side) // 2, (cov.width + side) // 2, (cov.height + side) // 2))
-    sq = sq.resize((H, H), Image.LANCZOS)
-    x0 = (H - W) // 2
-    base = sq.crop((x0, 0, x0 + W, H))
+    # record photo on a light background (round disc, white corners): zoom in until the record fills the screen
+    c = np.asarray(sq.resize((100, 100)).convert("L")).astype(float)
+    corners = np.mean([c[:8, :8].mean(), c[:8, -8:].mean(), c[-8:, :8].mean(), c[-8:, -8:].mean()])
+    z = 1.3 if corners > 215 else 1.0
+    S = int(H * z)
+    sq = sq.resize((S, S), Image.LANCZOS)
+    x0, y0 = (S - W) // 2, (S - H) // 2
+    base = sq.crop((x0, y0, x0 + W, y0 + H))
     g = np.linspace(0, 1, H)[:, None]
     a = np.clip((g - 0.55) / 0.45, 0, 1) ** 1.2 * 0.82
     base = Image.fromarray((np.asarray(base).astype(float) * (1 - a[..., None])).astype("uint8"))
