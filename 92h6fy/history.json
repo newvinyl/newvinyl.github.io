@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-12",
+  "keys": [
+   "dj split|can i tell you? ep",
+   "various artists|wph summer special 2026",
+   "flash fm|better late than never"
+  ],
+  "titles": [
+   "DJ Split – Can I Tell You? EP",
+   "VARIOUS ARTISTS – WPH SUMMER SPECIAL 2026",
+   "Flash FM – Better Late Than Never"
+  ],
+  "shops": [
+   "Redeye",
+   "Vinyl Underground",
+   "Ultrasuoni"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261212.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 14,
+  "reels": [],
+  "reel": {
+   "key": "",
+   "title": "(none)",
+   "video": "",
+   "v": 23
+  }
+ },
+ {
   "date": "2026-12-11",
   "keys": [
    "reagan ruler|trouble man ep",
@@ -2932,36 +2962,6 @@
    "title": "GINO – Alex Part One",
    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261014.mp4",
    "look": "organic cover · background kaleido · alive: bloom+breathe+sway · melt: symbiosis · type BK-G",
-   "v": 18
-  }
- },
- {
-  "date": "2026-10-13",
-  "keys": [
-   "sacred grove|sacred grove 2 ep",
-   "black tape for a blue girl|the rope",
-   "abacus|analog stories vol.9"
-  ],
-  "titles": [
-   "SACRED GROVE – Sacred Grove 2 EP",
-   "BLACK TAPE FOR A BLUE GIRL – The Rope",
-   "Abacus – Analog Stories Vol.9"
-  ],
-  "shops": [
-   "Phonica",
-   "Juno",
-   "Redeye"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261013.mp4",
-  "looks": [
-   "flat black"
-  ],
-  "dv": 5,
-  "reel": {
-   "key": "antoine bourachot|expand",
-   "title": "Antoine Bourachot – Expand",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261013.mp4",
-   "look": "painterly cover · background continue · alive: ripple+accent+sway+breathe · melt: dissolve · type BK-Y",
    "v": 18
   }
  }
