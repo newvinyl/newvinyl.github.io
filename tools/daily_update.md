@@ -212,6 +212,8 @@ a more specific subgenre (keep " · Reissue" / " · Repress").
 
 Track names corrected by hand (label/artist request) win over the shop text, also for new items of the same
 release in other shops: Skee Mask – Peacemanagement (Ilian Tape ISS013) B1 = "Messedub" (not "Messdub"; label, 27.11.26).
+Torre – "Amindoné/Dis-Moi" (Musiq Voyage MV 005; not "Amidoné" as in Betino's title), track "Amindoné"; hint from a
+listener, user 12.12.26. Same spelling for this release in every shop.
 
 ## 6. Make releases listenable
 
