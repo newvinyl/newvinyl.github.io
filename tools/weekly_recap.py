@@ -74,7 +74,7 @@ def best_cover(arr, offline, seed):
             l, t = (im.width - s) // 2, (im.height - s) // 2
             im = im.crop((l, t, l + s, t + s))
             art, why = coverlife.artwork_score(im)
-            k = (art, min(im.width, 1200))
+            k = (round(art), min(im.width, 1200))   # 13.12.26: tiny art-score gaps must not beat a sharp cover (Clone 140 px won over Bandcamp 1172 px)
             digs.log("cover", u, im.width, art, why)
             if bk is None or k > bk:
                 best, bk = im, k
