@@ -199,7 +199,11 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
     BG, INK, FAINT = cover_palette(cov)
     try:   # hand-picked background per record (user's choice, e.g. the colour of the cover's type): {"artist|title": [r, g, b]}
         fix = json.load(open(os.path.join(ROOT, "tools", "carousel_bg.json"), encoding="utf-8")).get(R.get("key", ""))
-        if fix:
+        if isinstance(fix, dict):   # exact colour, e.g. a yellow from the label print (user 13.12.26): ink black, as given
+            BG = tuple(int(v) for v in fix["bg"])
+            INK = tuple(int(v) for v in fix.get("ink", (17, 17, 17)))
+            FAINT = tuple(int(b_ + (c - b_) * .25) for b_, c in zip(BG, INK))
+        elif fix:
             BG = yellow_ground(fix)
             INK = INK_Y
             FAINT = tuple(int(b_ + (c - b_) * .25) for b_, c in zip(BG, INK))
