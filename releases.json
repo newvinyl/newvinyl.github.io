@@ -7569,7 +7569,7 @@
      ],
      "m": "2026-10",
      "first_seen": "2026-10-27",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Steffi",
@@ -12992,7 +12992,7 @@
      ],
      "m": "2026-11",
      "first_seen": "2026-11-18",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Arkajo",
@@ -16073,7 +16073,7 @@
        "u": "https://media.hardwax.com/audio/89207_B3.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-11",
      "first_seen": "2026-11-28"
     },
@@ -17277,7 +17277,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-04",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Portamento",
@@ -17503,7 +17503,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-04",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Asphalt DJ",
@@ -120531,7 +120531,7 @@
        "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/m/ml_9007_ice_castles/12_bongo.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "m": "2026-10",
      "first_seen": "2026-10-21",
      "tl": [
@@ -122732,7 +122732,7 @@
        "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/4526NE1/MM138/MM138-B2.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "g": "Techno",
      "m": "2026-10",
      "first_seen": "2026-10-22"
@@ -128314,7 +128314,7 @@
       }
      ],
      "d": "Exp. 2 Nov",
-     "st": "in",
+     "st": "out",
      "tl": [
       {
        "s": "",
@@ -130480,7 +130480,7 @@
        "u": "https://sounds.redeyerecords.co.uk/191155d.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-10",
      "first_seen": "2026-10-25",
      "tl": [
@@ -138565,7 +138565,7 @@
        "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/p/phonogramme_84_the_earthly_pleasures_ep/b2.crazy_hazy_dayz.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "g": "House · Reissue",
      "m": "2026-10",
      "first_seen": "2026-10-30",
@@ -138660,7 +138660,7 @@
        "u": "https://sounds.redeyerecords.co.uk/193331d.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "g": "House",
      "m": "2026-10",
      "first_seen": "2026-10-30",
@@ -140366,7 +140366,7 @@
        "u": "https://sounds.redeyerecords.co.uk/181588h.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "g": "Techno",
      "m": "2026-10",
      "first_seen": "2026-10-30",
@@ -140676,7 +140676,7 @@
        "u": "https://sounds.redeyerecords.co.uk/182513d.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "g": "House",
      "m": "2026-10",
      "first_seen": "2026-10-31",
@@ -141435,7 +141435,7 @@
        "u": "https://sounds.redeyerecords.co.uk/193367d.mp3"
       }
      ],
-     "st": "pre",
+     "st": "out",
      "g": "House",
      "d": "Exp. 30 Nov",
      "m": "2026-10",
@@ -144557,7 +144557,7 @@
        "u": "https://sounds.redeyerecords.co.uk/191861e.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-11",
      "first_seen": "2026-11-03",
      "tl": [
@@ -179802,7 +179802,7 @@
      "url": "https://www.redeyerecords.co.uk/vinyl/203228-phlp27-factory-floor-one-trip/",
      "cover": "https://www.redeyerecords.co.uk/imagery/193727-2.jpg",
      "g": "House",
-     "st": "out",
+     "st": "in",
      "tr": [
       {
        "s": "A",
@@ -180184,7 +180184,7 @@
      "url": "https://www.redeyerecords.co.uk/vinyl/198712-wsv-003-julian-sanza-lafrench-toast-beachball/",
      "cover": "https://www.redeyerecords.co.uk/imagery/190869-2.jpg",
      "g": "House",
-     "st": "pre",
+     "st": "out",
      "tr": [
       {
        "s": "",
@@ -180571,7 +180571,7 @@
      "url": "https://www.redeyerecords.co.uk/vinyl/186125-ooda3-caiv-lives-ep/",
      "cover": "https://www.redeyerecords.co.uk/imagery/184864-2.jpg",
      "g": "Techno",
-     "st": "out",
+     "st": "in",
      "tr": [
       {
        "s": "01",
@@ -183044,7 +183044,7 @@
       }
      ],
      "d": "Exp. 27 Nov",
-     "st": "out",
+     "st": "pre",
      "tl": [
       {
        "s": "",
@@ -184965,7 +184965,7 @@
       }
      ],
      "d": "Exp. 4 Dec",
-     "st": "pre",
+     "st": "out",
      "tl": [
       {
        "s": "",
@@ -185368,7 +185368,7 @@
       }
      ],
      "d": "Exp. 4 Dec",
-     "st": "out",
+     "st": "pre",
      "tl": [
       {
        "s": "",
@@ -185618,7 +185618,7 @@
       }
      ],
      "d": "Exp. 27 Nov",
-     "st": "in",
+     "st": "out",
      "tl": [
       {
        "s": "A1",
@@ -187886,7 +187886,7 @@
        "u": "https://sounds.redeyerecords.co.uk/3201537d.mp3"
       }
      ],
-     "st": "pre",
+     "st": "out",
      "g": "House",
      "tl": [
       {
@@ -194688,7 +194688,7 @@
        "u": "https://clone.nl/platen/mp3/85364/2%20Scale%20Invariance.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "g": "Electro",
      "m": "2026-12",
      "first_seen": "2026-12-03",
@@ -197524,7 +197524,7 @@
      "g": "Techno",
      "url": "https://www.redeyerecords.co.uk/vinyl/199004-oos005-dino-sabatini-and-luigi-tozzi-xaman-2x12/",
      "cover": "https://www.redeyerecords.co.uk/imagery/191067-2.jpg",
-     "st": "out",
+     "st": "pre",
      "tr": [
       {
        "s": "",
@@ -211176,7 +211176,7 @@
      "g": "Dub Techno · Repress",
      "m": "2026-10",
      "first_seen": "2026-10-30",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Niko Dalagelis",
@@ -212855,7 +212855,7 @@
      "g": "Acid Techno",
      "m": "2026-11",
      "first_seen": "2026-11-01",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Atonal",
@@ -215253,7 +215253,7 @@
      ],
      "m": "2026-11",
      "first_seen": "2026-11-18",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Trinidadian Deep",
@@ -216334,7 +216334,7 @@
      ],
      "m": "2026-11",
      "first_seen": "2026-11-27",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Michelle",
@@ -219111,7 +219111,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-02",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Jan Rezelman",
@@ -220469,7 +220469,7 @@
        "u": "https://media.hardwax.com/audio/89725_04.mp3"
       }
      ],
-     "st": "in",
+     "st": "pre",
      "bpm": 2,
      "m": "2026-12",
      "first_seen": "2026-12-08"
@@ -221202,7 +221202,7 @@
      "g": "House",
      "url": "https://yoyaku.io/release/larry-heard-ice-castles-lp-2x12-ml9007/",
      "cover": "https://yoyaku.io/wp-content/uploads/2026/09/ML9007-400x400.jpg",
-     "st": "in",
+     "st": "pre",
      "tr": [
       {
        "s": "01",
@@ -221624,7 +221624,7 @@
      "g": "Deep Techno",
      "url": "https://yoyaku.io/release/sub-basics-wavelengths-2-anima21/",
      "cover": "https://yoyaku.io/wp-content/uploads/2026/10/ANIMA21-400x400.jpg",
-     "st": "in",
+     "st": "pre",
      "tr": [
       {
        "s": "1",
@@ -221727,7 +221727,7 @@
      "g": "Tech House",
      "url": "https://yoyaku.io/release/voodoos-taboos-sempre-sognar-ep-alt029/",
      "cover": "https://yoyaku.io/wp-content/uploads/2026/10/ALT029-400x400.jpg",
-     "st": "in",
+     "st": "pre",
      "tr": [
       {
        "s": "1",
@@ -355690,7 +355690,7 @@
        "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/1_9_J.D.-Slater-Mercy.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-11",
      "first_seen": "2026-11-21",
      "cid": 330589
@@ -389779,7 +389779,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/12/1_6_Pedronium-Nixe.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-08"
     },
