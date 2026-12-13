@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-13",
+  "keys": [
+   "various artists|purveyor underground limited all stars vol 1",
+   "various artists|x2",
+   "life force|funky mama & slow dancer"
+  ],
+  "titles": [
+   "Various Artists – Purveyor Underground Limited All Stars Vol 1",
+   "VARIOUS ARTISTS – X2",
+   "Life Force – Funky Mama & Slow Dancer"
+  ],
+  "shops": [
+   "Vinyl Underground",
+   "Ultrasuoni",
+   "Rubadub"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261213.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 14,
+  "reels": [],
+  "reel": {
+   "key": "",
+   "title": "(none)",
+   "video": "",
+   "v": 23
+  }
+ },
+ {
   "date": "2026-12-12",
   "keys": [
    "torre|amidoné/dis-moi",
@@ -2932,36 +2962,6 @@
    "title": "Picture – Eeeeeeee - Repress",
    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261015.mp4",
    "look": "painterly cover · background paintflow · alive: sway+bloom+accent+breathe · melt: adapt · type BK-P",
-   "v": 18
-  }
- },
- {
-  "date": "2026-10-14",
-  "keys": [
-   "eddie richards|destiny",
-   "moodymann|mahogany brown lp",
-   "reedale rise|eternal return (black vinyl)"
-  ],
-  "titles": [
-   "Eddie RICHARDS – Destiny",
-   "Moodymann – Mahogany Brown LP",
-   "Reedale Rise – Eternal Return (Black Vinyl)"
-  ],
-  "shops": [
-   "Vinyl Underground",
-   "Vinyl Underground",
-   "Vinyl Underground"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261014.mp4",
-  "looks": [
-   "flat black"
-  ],
-  "dv": 5,
-  "reel": {
-   "key": "gino|alex part one",
-   "title": "GINO – Alex Part One",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261014.mp4",
-   "look": "organic cover · background kaleido · alive: bloom+breathe+sway · melt: symbiosis · type BK-G",
    "v": 18
   }
  }
