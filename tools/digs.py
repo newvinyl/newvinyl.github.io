@@ -457,7 +457,11 @@ def get_audio(track, offline, work, seed):
         x = (np.sin(2 * np.pi * (110 + seed * 40) * t) * 0.3 + np.sin(2 * np.pi * 2 * t) ** 8 * 0.4) * env
         return np.stack([x, x], 1).astype("float32")
     p = os.path.join(work, "a_%d.mp3" % seed)
-    open(p, "wb").write(fetch(track["u"], timeout=90))
+    u = track["u"]
+    if "dropbox.com/" in u:                     # share links (www.dropbox.com …&dl=0) serve an HTML page, not the mp3
+        u = re.sub(r"//(www\.)?dropbox\.com/", "//dl.dropbox.com/", u)
+        u = re.sub(r"([?&])dl=0\b", r"\1dl=1", u)
+    open(p, "wb").write(fetch(u, timeout=90))
     a = decode(p)
     if len(a) < SR * 10:
         raise RuntimeError("audio too short")
