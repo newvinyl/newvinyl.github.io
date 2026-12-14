@@ -1,8 +1,8 @@
 {
  "date": "2026-12-14",
  "total": {
-  "records": 3986,
-  "tracks": 3883,
+  "records": 3991,
+  "tracks": 3888,
   "clip": 12,
   "none": 91
  },
@@ -86,8 +86,8 @@
    "none": 3
   },
   "Diggers.fr": {
-   "records": 157,
-   "tracks": 153,
+   "records": 162,
+   "tracks": 158,
    "clip": 0,
    "none": 4
   },
@@ -128,11 +128,11 @@
    "none": 3
   }
  },
- "pages_checked": 26,
- "new_from_shop_pages": 13,
- "copied_from_other_shop": 3,
- "broken_clips_removed": 3,
- "clips_verified": 15073,
+ "pages_checked": 0,
+ "new_from_shop_pages": 0,
+ "copied_from_other_shop": 0,
+ "broken_clips_removed": 2,
+ "clips_verified": 15090,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -156,7 +156,7 @@
    "sample": []
   },
   "clone.nl": {
-   "clips": 1476,
+   "clips": 1472,
    "failed": 0,
    "sample": []
   },
@@ -166,7 +166,7 @@
    "sample": []
   },
   "diggers.fr": {
-   "clips": 849,
+   "clips": 872,
    "failed": 0,
    "sample": []
   },
@@ -176,7 +176,7 @@
    "sample": []
   },
   "imvbzrbcpbpwuwjizeyo.supabase.co": {
-   "clips": 98,
+   "clips": 96,
    "failed": 0,
    "sample": []
   },
