@@ -3965,5 +3965,69 @@
   "kind": "artist",
   "followers": 2820,
   "checked": "2026-12-13"
+ },
+ "chronicles diary": {
+  "handle": "chronicles_diary_",
+  "kind": "label",
+  "followers": 638,
+  "checked": "2026-12-14"
+ },
+ "time traveler": {
+  "handle": "timetraveleruk",
+  "kind": "artist",
+  "followers": 1028,
+  "checked": "2026-12-14"
+ },
+ "time traveler (uk)": {
+  "handle": "timetraveleruk",
+  "kind": "artist",
+  "followers": 1028,
+  "checked": "2026-12-14"
+ },
+ "mmss": {
+  "handle": "mmss_srg",
+  "kind": "artist",
+  "followers": 4069,
+  "checked": "2026-12-14"
+ },
+ "conrad van orton": {
+  "handle": "cvo1",
+  "kind": "artist",
+  "followers": 6587,
+  "checked": "2026-12-14"
+ },
+ "developer": {
+  "handle": "modularz",
+  "kind": "artist",
+  "followers": 21465,
+  "checked": "2026-12-14",
+  "note": "not taggable via API (not professional account), mention only"
+ },
+ "vil": {
+  "handle": "vil_hayes",
+  "kind": "artist",
+  "followers": 22673,
+  "checked": "2026-12-14"
+ },
+ "retropolis": {
+  "handle": "samwhitedj",
+  "kind": "artist",
+  "followers": 1271,
+  "checked": "2026-12-14",
+  "note": "Sam White = Retropolis/Pianohead, owner of Octotrax"
+ },
+ "pianohead": {
+  "handle": "samwhitedj",
+  "kind": "artist",
+  "followers": 1271,
+  "checked": "2026-12-14",
+  "note": "Sam White = Retropolis/Pianohead, owner of Octotrax"
+ },
+ "octotrax": {
+  "handle": "samwhitedj",
+  "kind": "label",
+  "followers": 1271,
+  "checked": "2026-12-14",
+  "note": "owner account (linked from octotrax.co.uk), no own label account"
  }
 }
