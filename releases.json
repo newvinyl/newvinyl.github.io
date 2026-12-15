@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "fx": {
   "CHF": 1,
   "EUR": 0.9287,
@@ -18934,6 +18934,36 @@
      "m": "2026-12",
      "first_seen": "2026-12-11",
      "st": "in"
+    },
+    {
+     "a": "Connecting Dots",
+     "t": "Sunshine",
+     "l": "Connecting Dots",
+     "cat": "001",
+     "f": "12\"",
+     "p": 24.0,
+     "g": "Detroit House",
+     "url": "https://hardwax.com/89636/connecting-dots/sunshine/",
+     "cover": "https://media.hardwax.com/images/89636a.jpg",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "Sunshine",
+       "u": "https://media.hardwax.com/audio/89636_A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Step Outside",
+       "u": "https://media.hardwax.com/audio/89636_A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "All My Love",
+       "u": "https://media.hardwax.com/audio/89636_B1.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
     }
    ],
    "country": "DE"
@@ -24419,6 +24449,42 @@
      "d": "W 50 - 2026",
      "m": "2026-12",
      "first_seen": "2026-12-11"
+    },
+    {
+     "a": "1MORNING",
+     "t": "I’D RATHER BE HERE NOW",
+     "l": "ILIAN TAPE",
+     "cat": "IT 081",
+     "f": "12\"",
+     "p": null,
+     "g": "Techno",
+     "url": "https://www.rushhour.nl/record/vinyl/i%E2%80%99d-rather-be-here-now",
+     "cover": "https://objectstore.true.nl/rushhourrecords:files/styles/cover_medium/storage-api-public/it081_a.jpg?itok=siPKP-fA",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/i/it_081_id_rather_be_here_now/phantom-distribution-ilian-tape-it081-1morning-a1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/i/it_081_id_rather_be_here_now/phantom-distribution-ilian-tape-it081-1morning-a2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/i/it_081_id_rather_be_here_now/phantom-distribution-ilian-tape-it081-1morning-b1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://objectstore.true.nl/rushhourrecords:files/tracks/i/it_081_id_rather_be_here_now/phantom-distribution-ilian-tape-it081-1morning-b2.mp3"
+      }
+     ],
+     "d": "W 50 - 2026",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
     }
    ],
    "country": "NL"
@@ -63504,6 +63570,150 @@
      "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-12"
+    },
+    {
+     "a": "Vril",
+     "t": "Miami Mall Incident (incl. Rene Wise Remix)",
+     "l": "The Third Room",
+     "cat": "T3R030",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Techno",
+     "url": "https://clone.nl/item85569.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84640.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Miami Mall Incident",
+       "u": "https://clone.nl/platen/mp3/85569/1%20Miami%20Mall%20Incident.mp3"
+      },
+      {
+       "s": "2",
+       "n": "In Via (Rene Wise Remix)",
+       "u": "https://clone.nl/platen/mp3/85569/2%20In%20Via%20%28Rene%20Wise%20Remix%29.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Torus Inversion Grid",
+       "u": "https://clone.nl/platen/mp3/85569/3%20Torus%20Inversion%20Grid.mp3"
+      },
+      {
+       "s": "4",
+       "n": "Torus XXXII (Vrils 2026 Rework)",
+       "u": "https://clone.nl/platen/mp3/85569/4%20Torus%20XXXII%20%28Vrils%202026%20Rework%29.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Exzakt x Hollow GraphiK x One Way",
+     "t": "Torture Netzwerk",
+     "l": "Shipwrec",
+     "cat": "Ship079",
+     "f": "12\"",
+     "p": 14.49,
+     "g": "Electro",
+     "url": "https://clone.nl/item85442.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84512.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Exzakt x Hollow GraphiK - Torture Netzwerk",
+       "u": "https://clone.nl/platen/mp3/85442/1%20Exzakt%20x%20Hollow%20GraphiK%20-%20Torture%20Netzwerk.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Exzakt x Hollow GraphiK - Stupid Humans",
+       "u": "https://clone.nl/platen/mp3/85442/2%20Exzakt%20x%20Hollow%20GraphiK%20-%20Stupid%20Humans.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Exzakt x One Way - Persistence Beats Resistance",
+       "u": "https://clone.nl/platen/mp3/85442/3%20Exzakt%20x%20One%20Way%20-%20Persistence%20Beats%20Resistance.mp3"
+      },
+      {
+       "s": "4",
+       "n": "Exzakt x One Way - Part Human",
+       "u": "https://clone.nl/platen/mp3/85442/4%20Exzakt%20x%20One%20Way%20-%20Part%20Human.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Echoplex",
+     "t": "Activate EP",
+     "l": "Primordial State",
+     "cat": "PS11",
+     "f": "12\"",
+     "p": 14.49,
+     "g": "Techno",
+     "url": "https://clone.nl/item85355.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84427.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "In The Mids Of",
+       "u": "https://clone.nl/platen/mp3/85355/1%20In%20The%20Mids%20Of.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Activate",
+       "u": "https://clone.nl/platen/mp3/85355/2%20Activate.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Submarine Drive",
+       "u": "https://clone.nl/platen/mp3/85355/3%20Submarine%20Drive.mp3"
+      },
+      {
+       "s": "4",
+       "n": "Tension Relief",
+       "u": "https://clone.nl/platen/mp3/85355/4%20Tension%20Relief.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Ronin",
+     "t": "Rhythm Provide EP",
+     "l": "Vibestate",
+     "cat": "VSR002",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House · Reissue",
+     "url": "https://clone.nl/item84240.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage83309.jpg",
+     "tr": [
+      {
+       "s": "1.",
+       "n": "Lights Out",
+       "u": "https://clone.nl/platen/mp3/84240/1.%20Lights%20Out.mp3"
+      },
+      {
+       "s": "2.",
+       "n": "Faithful",
+       "u": "https://clone.nl/platen/mp3/84240/2.%20Faithful.mp3"
+      },
+      {
+       "s": "3.",
+       "n": "Cosmic Fonk",
+       "u": "https://clone.nl/platen/mp3/84240/3.%20Cosmic%20Fonk.mp3"
+      },
+      {
+       "s": "4.",
+       "n": "Reunited",
+       "u": "https://clone.nl/platen/mp3/84240/4.%20Reunited.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
     }
    ],
    "country": "NL"
@@ -199917,6 +200127,241 @@
        "n": "Advertiser"
       }
      ]
+    },
+    {
+     "a": "Various Artists",
+     "t": "12 Inch Lovers 4",
+     "l": "541 Label",
+     "cat": "541967",
+     "f": "2×12\"",
+     "p": 31.31,
+     "g": "House",
+     "url": "https://www.redeyerecords.co.uk/vinyl/138774-541967-12-inch-lovers-4-various-artists-2x12/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/156083-2.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/156083.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "AI Robot",
+     "t": "Sapphires EP",
+     "l": "Moving In Silence",
+     "cat": "MIS003",
+     "f": "",
+     "p": 15.8,
+     "g": "House",
+     "url": "https://www.redeyerecords.co.uk/vinyl/201685-mis003-ai-robot-sapphires-ep/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/192725-2.jpg",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "Omen",
+       "u": "https://www.juno.co.uk/MP3/SF1183964-01-01-01.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Sapphires",
+       "u": "https://www.juno.co.uk/MP3/SF1183964-01-01-02.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Set It Out",
+       "u": "https://www.juno.co.uk/MP3/SF1183964-01-02-01.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Rascals",
+       "u": "https://www.juno.co.uk/MP3/SF1183964-01-02-02.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Chez Damier",
+     "t": "Can You Feel It Underground Resistance Remixes",
+     "l": "Balance",
+     "cat": "B0001",
+     "f": "",
+     "p": 15.79,
+     "g": "House",
+     "url": "https://www.redeyerecords.co.uk/vinyl/201036-b0001-chez-damier-can-you-feel-it-underground-resistance-remixes/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/192300-2.jpg",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "Can You Feel It",
+       "u": "https://play.syncrophone.fr/syncro/b0001a1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Can You Feel It New York Dub",
+       "u": "https://play.syncrophone.fr/syncro/b0001a2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Can You Feel It Underground Resistance Club Mix",
+       "u": "https://play.syncrophone.fr/syncro/b0001b1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Can You Feel It Underground Resistance Radio Active Mix",
+       "u": "https://play.syncrophone.fr/syncro/b0001b2.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15",
+     "gk": "chezdamier|canyoufeelit"
+    },
+    {
+     "a": "Dub Specialists",
+     "t": "Dubplate #13 : Loop To Loop",
+     "l": "Mysticisms",
+     "cat": "MYD013",
+     "f": "",
+     "p": 18.14,
+     "g": "Disco / Edits",
+     "url": "https://www.redeyerecords.co.uk/vinyl/199804-myd013-dub-specialists-dubplate-13-loop-to-loop/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/191576-2.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/191576.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Gunnter, Coral O'Connor, Toby Simpson, Yahzi",
+     "t": "Various Vol.4",
+     "l": "Rutilance",
+     "cat": "RUTI033",
+     "f": "",
+     "p": 14.15,
+     "g": "House",
+     "url": "https://www.redeyerecords.co.uk/vinyl/201093-ruti033-gunnter-coral-oconnor-toby-simpson-yahzi-various-vol-4/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/192340-2.jpg",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "Toby Simpson - Deep Motion",
+       "u": "https://play.syncrophone.fr/syncro/ruti033a1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Coral O'Connor - Turtle Beach",
+       "u": "https://play.syncrophone.fr/syncro/ruti033a2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Yahzi - Kiss The World",
+       "u": "https://play.syncrophone.fr/syncro/ruti033b1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Gunnter - Sensation",
+       "u": "https://play.syncrophone.fr/syncro/ruti033b2.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Inner City Sound Archives",
+     "t": "Inner City Sound Archives #1",
+     "l": "Inner City Sound Archives",
+     "cat": "ISCA001",
+     "f": "",
+     "p": 14.15,
+     "g": "Disco",
+     "url": "https://www.redeyerecords.co.uk/vinyl/186815-isca001-inner-city-sound-archives-1/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/185282-2.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/185282.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Inner City Sound Archives",
+     "t": "Unreleased NYC Loft Cuts (1978–1983)",
+     "l": "Inner City Sound Archives",
+     "cat": "ISCA002",
+     "f": "",
+     "p": 14.15,
+     "g": "Disco",
+     "url": "https://www.redeyerecords.co.uk/vinyl/195666-isca002-inner-city-sound-archives-2-unreleased-nyc-loft-cuts-1978–1983/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/188894-2.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/188894.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "E.R.P",
+     "t": "Microcentric (Convextion Remix)",
+     "l": "Syncrophone",
+     "cat": "SYNCRO68",
+     "f": "",
+     "p": 16.62,
+     "g": "Electro",
+     "url": "https://www.redeyerecords.co.uk/vinyl/186053-syncro68-e-r-p-microcentric-convextion-remix/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/184830-2.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/184830.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Johannes Volk",
+     "t": "Inner Fusion",
+     "l": "Syncrophone",
+     "cat": "SYNCRO53",
+     "f": "",
+     "p": 16.62,
+     "g": "Techno",
+     "url": "https://www.redeyerecords.co.uk/vinyl/174163-syncro53-johannes-volk-inner-fusion/",
+     "cover": "https://www.redeyerecords.co.uk/imagery/176847-2.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://sounds.redeyerecords.co.uk/176847.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
     }
    ],
    "country": "UK"
@@ -223187,6 +223632,56 @@
      "m": "2026-12",
      "first_seen": "2026-12-11",
      "st": "in"
+    },
+    {
+     "a": "Various Artists",
+     "t": "Tanoshikatta Volume 1",
+     "l": "Ottagono Design Of Music",
+     "cat": "TR002",
+     "f": "12\"",
+     "p": 23.8,
+     "g": "Ambient / Balearic",
+     "url": "https://yoyaku.io/release/various-artists-tanoshikatta-volume-1-tr002/",
+     "cover": "https://yoyaku.io/wp-content/uploads/2026/12/TR002_product-face_label_a_848ac0c5a8b87bfe7e5bd2e7c9f2e6728cd8514e6fa58388cb61b95ee18847bf-400x400.jpg",
+     "tr": [],
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Claudio Mate",
+     "t": "天 (Ten)",
+     "l": "Ottagono Design Of Music",
+     "cat": "CMR001JP",
+     "f": "12\"",
+     "p": 17.35,
+     "g": "Dub Techno / Techno",
+     "url": "https://yoyaku.io/release/claudio-mate-%e5%a4%a9-ten-cmr001jp/",
+     "cover": "https://yoyaku.io/wp-content/uploads/2026/11/CMR001_product-face_label_b_46e4b97e1f839a93162bb36b157947f815b31107c50efe09ade565e754cd4e81-400x400.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "? - Ocean Blue Path",
+       "u": "https://sounds.redeyerecords.co.uk/193903.mp3"
+      },
+      {
+       "s": "",
+       "n": "? - Ii.i Version",
+       "u": "https://sounds.redeyerecords.co.uk/193903b.mp3"
+      },
+      {
+       "s": "",
+       "n": "? - I.i Version",
+       "u": "https://sounds.redeyerecords.co.uk/193903c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Atarashi Hi (A New Day)",
+       "u": "https://sounds.redeyerecords.co.uk/193903d.mp3"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-15",
+     "gk": "claudiomate|"
     }
    ],
    "country": "FR"
@@ -315985,23 +316480,23 @@
      "tr": [
       {
        "s": "A1",
-       "n": "Dream Architect - Maze Of The Null Sun",
-       "page": "https://www.deejay.de/Shkedul_Dani_Labb_Dream_Architect_Jovi_Alessandro_Doors_Of_Deception_Vol_1_UX-B002_Vinyl__1253821"
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/UX-B002/UX-B002-A1.mp3"
       },
       {
        "s": "A2",
-       "n": "Shkedul - Mad Things",
-       "page": "https://www.deejay.de/Shkedul_Dani_Labb_Dream_Architect_Jovi_Alessandro_Doors_Of_Deception_Vol_1_UX-B002_Vinyl__1253821"
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/UX-B002/UX-B002-A2.mp3"
       },
       {
        "s": "B1",
-       "n": "Jovi & Alessandro - Horror Film",
-       "page": "https://www.deejay.de/Shkedul_Dani_Labb_Dream_Architect_Jovi_Alessandro_Doors_Of_Deception_Vol_1_UX-B002_Vinyl__1253821"
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/UX-B002/UX-B002-B1.mp3"
       },
       {
        "s": "B2",
-       "n": "Dani Labb - Horror Film Remix",
-       "page": "https://www.deejay.de/Shkedul_Dani_Labb_Dream_Architect_Jovi_Alessandro_Doors_Of_Deception_Vol_1_UX-B002_Vinyl__1253821"
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/UX-B002/UX-B002-B2.mp3"
       }
      ],
      "st": "in",
@@ -316670,23 +317165,23 @@
      "tr": [
       {
        "s": "A1",
-       "n": "RWN - Visible Future",
-       "page": "https://www.deejay.de/RWN_Minube_Chris_Llopis_Dikka_ZFV002_ZFV002_Vinyl__1214918"
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/ZFV002/ZFV002-A1.mp3"
       },
       {
        "s": "A2",
-       "n": "Minube - Automatic 380",
-       "page": "https://www.deejay.de/RWN_Minube_Chris_Llopis_Dikka_ZFV002_ZFV002_Vinyl__1214918"
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/ZFV002/ZFV002-A2.mp3"
       },
       {
        "s": "B1",
-       "n": "Chris Llopis - Slider",
-       "page": "https://www.deejay.de/RWN_Minube_Chris_Llopis_Dikka_ZFV002_ZFV002_Vinyl__1214918"
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/ZFV002/ZFV002-B1.mp3"
       },
       {
        "s": "B2",
-       "n": "Dikka - Blacklist",
-       "page": "https://www.deejay.de/RWN_Minube_Chris_Llopis_Dikka_ZFV002_ZFV002_Vinyl__1214918"
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/ZFV002/ZFV002-B2.mp3"
       }
      ],
      "st": "in",
@@ -319175,7 +319670,7 @@
      "l": "Cryovac",
      "cat": "CRYOVAC023",
      "f": "12\"",
-     "p": 16.0,
+     "p": 18.0,
      "g": "Detroit House / Techno",
      "url": "https://www.vinylunderground.co.uk/products/brian-kage-andy-garcia-mike-kretsch-aliens-in-the-d-ep",
      "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/CS763695-01A-BIG.jpg?v=1791989029&width=800",
@@ -326342,7 +326837,7 @@
      "l": "Up The Stuss",
      "cat": "UTS12V",
      "f": "12\"",
-     "p": 18.0,
+     "p": 21.0,
      "g": "Deep House",
      "url": "https://www.vinylunderground.co.uk/products/malin-genie-phaethon",
      "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/UTS12.jpg?v=1772275774&width=800",
@@ -342729,6 +343224,316 @@
      "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-13"
+    },
+    {
+     "a": "Ladymonix",
+     "t": "Track 39",
+     "l": "Frizner Electric",
+     "cat": "FE002",
+     "f": "12\"",
+     "p": 21.0,
+     "g": "Deep House / Detroit House / Electro",
+     "url": "https://www.vinylunderground.co.uk/products/ladymonix-track-39",
+     "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/products/CS733156-01A-BIG.jpg?v=1637602590&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "Track 39 (feat Rashida)",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF733156-01-01-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Track 39 (dub)",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF733156-01-01-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "Moments In Paris",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF733156-01-02-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Put It Up",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF733156-01-02-02.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Ladymonix",
+     "t": "This & That EP",
+     "l": "Frizner Electric",
+     "cat": "FE008",
+     "f": "12\"",
+     "p": 21.0,
+     "g": "Deep House / Detroit House / Electro",
+     "url": "https://www.vinylunderground.co.uk/products/ladymonix-this-that-ep",
+     "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/unnamed_79078921-bb12-4b11-a3df-43f9c5ce324c.png?v=1751521469&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "Burnin' Up",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/Burnin_Up.mp3"
+      },
+      {
+       "s": "",
+       "n": "This & That",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/This_That.mp3"
+      },
+      {
+       "s": "",
+       "n": "Don't Ya",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/Don_t_Ya.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Brian KAGE",
+     "t": "Dubz On 12 EP",
+     "l": "Michigander",
+     "cat": "MM12",
+     "f": "12\"",
+     "p": 21.0,
+     "g": "Deep House / Detroit House / Electro",
+     "url": "https://www.vinylunderground.co.uk/products/brian-kage-dubz-on-12-ep",
+     "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/CS1113802-01A-BIG-2.jpg?v=1764086787&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "Reels For The Wheels",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF1113802-01-01-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Oberdub",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF1113802-01-01-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "Learn To Surrender (Funk D'Void remix)",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF1113802-01-02-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Dubz On 12",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF1113802-01-02-02.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "SOLID GOLD PLAYAZ",
+     "t": "The Black Gold EP",
+     "l": "Moods & Grooves",
+     "cat": "MG-070",
+     "f": "12\"",
+     "p": 19.0,
+     "g": "Deep House / Detroit House / Electro",
+     "url": "https://www.vinylunderground.co.uk/products/solid-gold-playaz-the-black-gold-ep-copy",
+     "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/CS1076403-01A-BIG.jpg?v=1747395447&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "I Choose You",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF1076403-01-01-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Who Didn't Know",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF1076403-01-01-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "For Pleasure",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF1076403-01-02-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "I Am The Sun",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF1076403-01-02-02.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Delano Smith & Brian Kage",
+     "t": "Keep 'Em Movin’ Remixed",
+     "l": "Michigander",
+     "cat": "MM16",
+     "f": "12\"",
+     "p": 23.0,
+     "g": "Deep House / Detroit House",
+     "url": "https://www.vinylunderground.co.uk/products/delano-smith-brian-kage-keep-em-movin-remixed",
+     "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/40f5f415-6854-4704-bd40-514e592ddf9c.jpg?v=1797267265&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "Keep 'Em Movin (Oliver $ Remix)",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/A1_-_Brian_Kage_and_Delano_Smith_-_Keep_Em_Movin_-_Oliver_Remix_-_DIGITAL_SNIP.mp3"
+      },
+      {
+       "s": "",
+       "n": "D-Spirit (Norm Talley Remix)",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/A2_-_Delano_Smith_Brian_Kage_-_D_Spirit_-_Norm_Talley_Remix_-_DIGITAL_SNIP.mp3"
+      },
+      {
+       "s": "",
+       "n": "For the Music (Gari Romalis Remix)",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/B1_-_Delano_Smith_Brian_Kage_-_For_the_Music_-_Gari_Romalis_Remix_SNIP.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Satoshi Tomiie",
+     "t": "Tri Dub",
+     "l": "Phonogramme",
+     "cat": "PHONOGRAMME035",
+     "f": "12\"",
+     "p": 21.0,
+     "g": "Dub Techno / Electro / Techno",
+     "url": "https://www.vinylunderground.co.uk/products/satoshi-tomiie-tri-dub",
+     "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/phonogramme35_artwork.jpg?v=1780069418&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "Proody-106",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/A1.Proody-106.mp3"
+      },
+      {
+       "s": "",
+       "n": "A32",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/B1.A32.mp3"
+      },
+      {
+       "s": "",
+       "n": "DJBL Dub",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/B2.DJBL_Dub.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "3RU / Antonio Ocasio",
+     "t": "Pasillos Silenciosos",
+     "l": "Organized Disorder Music",
+     "cat": "ODMU007",
+     "f": "12\"",
+     "p": 28.0,
+     "g": "Deep House / Electro / Techno",
+     "url": "https://www.vinylunderground.co.uk/products/3ru-antonio-ocasio-pasillos-silenciosos",
+     "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/unnamed-2_e903ce99-5b40-41e3-8ca3-1df1901da5fb.png?v=1789038750&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "Pasillos Silenciosos (Original Mix)",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/01_PASILLOS_SILENCIOSOS_Original_Mix__clip.mp3"
+      },
+      {
+       "s": "",
+       "n": "Pasillos Silenciosos (Antonio Ocasio Remix)",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/02_PASILLOS_SILENCIOSOS_Antonio_Ocasio_Remix__clip.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15",
+     "gk": "3ru|pasillossilenciosos"
+    },
+    {
+     "a": "E LIVE",
+     "t": "Boogie For Life",
+     "l": "Star Creature",
+     "cat": "SC1223",
+     "f": "12\"",
+     "p": 32.0,
+     "g": "Disco / Electro",
+     "url": "https://www.vinylunderground.co.uk/products/e-live-boogie-for-life",
+     "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/CS764080-01A-BIG.jpg?v=1756815726&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "Boogie For Life",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF764080-01-01-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Sunny Side Up",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF764080-01-01-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "Shimmering Waters",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF764080-01-01-03.mp3"
+      },
+      {
+       "s": "",
+       "n": "Rollin' Steady",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF764080-01-02-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Case Of The Shakes",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF764080-01-02-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "Brazao",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF764080-01-02-03.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Miss Kittin & The Hacker",
+     "t": "Lost Tracks Vol. 2",
+     "l": "Dark Entries",
+     "cat": "DE-216",
+     "f": "12\"",
+     "p": 26.0,
+     "g": "Electro / House / Techno",
+     "url": "https://www.vinylunderground.co.uk/products/miss-kittin-the-hacker-lost-tracks-vol-2",
+     "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/46601cd74ba49d7ab8e43bc66df14831ed534073.jpg?v=1797246897&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "Upstart",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/upstart.mp3"
+      },
+      {
+       "s": "",
+       "n": "Love on 26",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/love_on_26.mp3"
+      },
+      {
+       "s": "",
+       "n": "Snuff Movies",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/snuff_movies.mp3"
+      },
+      {
+       "s": "",
+       "n": "The Building",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/the_building.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
     }
    ]
   },
@@ -346519,7 +347324,8 @@
      ],
      "st": "in",
      "m": "2026-10",
-     "first_seen": "2026-10-31"
+     "first_seen": "2026-10-31",
+     "gk": "chezdamier|canyoufeelit"
     },
     {
      "a": "Mindreaders",
@@ -350059,7 +350865,8 @@
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-04"
+     "first_seen": "2026-12-04",
+     "gk": "innercitysoundarchives|unreleasednycloftcuts"
     },
     {
      "a": "Federsen",
@@ -370928,6 +371735,230 @@
      "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-14"
+    },
+    {
+     "a": "Minube",
+     "t": "Zfv002",
+     "l": "Chris Llopis",
+     "cat": "ZFV002",
+     "f": "12\"",
+     "p": 13.99,
+     "g": "Tech House",
+     "url": "https://diggers.fr/minube-zfv002/",
+     "cid": 210916,
+     "cover": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/ZFV002/ZFV002-BACKCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/ZFV002/ZFV002-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/ZFV002/ZFV002-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/ZFV002/ZFV002-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/ZFV002/ZFV002-B2.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15",
+     "gk": "rwnminubechrisllopisdikka|zfv002"
+    },
+    {
+     "a": "Shkedul",
+     "t": "Doors Of Deception Vol. 1",
+     "l": "Alessandro",
+     "cat": "UX-B002",
+     "f": "12\"",
+     "p": 13.99,
+     "g": "Acid Techno / Electro / House",
+     "url": "https://diggers.fr/shkedul-doors-of-deception-vol-1/",
+     "cid": 210914,
+     "cover": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/UX-B002/UX-B002-BACKCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/UX-B002/UX-B002-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/UX-B002/UX-B002-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/UX-B002/UX-B002-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/UX-B002/UX-B002-B2.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15",
+     "gk": "shkeduldanilabbdreamarchitectjovialessandro|doorsofdeceptionvol1"
+    },
+    {
+     "a": "Max Kernmayer",
+     "t": "Proper Bassline Ep",
+     "l": "",
+     "cat": "TULTD012",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "House",
+     "url": "https://diggers.fr/max-kernmayer-proper-bassline-ep/",
+     "cid": 210913,
+     "cover": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TULTD012/TULTD012-BACKCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TULTD012/TULTD012-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TULTD012/TULTD012-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TULTD012/TULTD012-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TULTD012/TULTD012-B2.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Existencia Pasajera & Dismal",
+     "t": "Ladies Night At The Crop Cricles",
+     "l": "",
+     "cat": "TP001",
+     "f": "12\"",
+     "p": 13.99,
+     "g": "Breakbeat / House / Techno",
+     "url": "https://diggers.fr/existencia-pasajera-dismal-ladies-night-at-the-crop-cricles/",
+     "cid": 210912,
+     "cover": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TP001/TP001-BACKCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TP001/TP001-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TP001/TP001-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TP001/TP001-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TP001/TP001-B2.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Podolskyi",
+     "t": "Controlled Warp Ep",
+     "l": "",
+     "cat": "TNCD010",
+     "f": "12\"",
+     "p": 17.49,
+     "g": "Electro / House / Minimal Techno",
+     "url": "https://diggers.fr/podolskyi-controlled-warp-ep/",
+     "cid": 210911,
+     "cover": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TNCD010/TNCD010-BACKCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TNCD010/TNCD010-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TNCD010/TNCD010-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TNCD010/TNCD010-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/TNCD010/TNCD010-B2.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
+    },
+    {
+     "a": "Vlad Dinu",
+     "t": "Black Jaguar Ep",
+     "l": "",
+     "cat": "SUM001",
+     "f": "12\"",
+     "p": 13.99,
+     "g": "Electro / House / Minimal Techno",
+     "url": "https://diggers.fr/vlad-dinu-black-jaguar-ep/",
+     "cid": 210910,
+     "cover": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/SUM001/SUM001-BACKCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/SUM001/SUM001-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/SUM001/SUM001-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/SUM001/SUM001-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Soon/2026/5026VF/SUM001/SUM001-B2.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-15"
     }
    ]
   },
