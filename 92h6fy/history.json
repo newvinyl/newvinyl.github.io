@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-15",
+  "keys": [
+   "e live|boogie for life",
+   "miss kittin & the hacker|lost tracks vol. 2",
+   "various artists|12 inch lovers 4"
+  ],
+  "titles": [
+   "E LIVE – Boogie For Life",
+   "Miss Kittin & The Hacker – Lost Tracks Vol. 2",
+   "Various Artists – 12 Inch Lovers 4"
+  ],
+  "shops": [
+   "Vinyl Underground",
+   "Vinyl Underground",
+   "Redeye"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261215.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 14,
+  "reels": [],
+  "reel": {
+   "key": "",
+   "title": "(none)",
+   "video": "",
+   "v": 23
+  }
+ },
+ {
   "date": "2026-12-14",
   "keys": [
    "various artists|wayf vol 03",
@@ -2934,35 +2964,5 @@
   "reel_tried": [
    "paul johnson|get get down"
   ]
- },
- {
-  "date": "2026-10-16",
-  "keys": [
-   "beat boys (peter slaghuis & michiel van der kuy)|space dream ep",
-   "keith tucker|automaton ep",
-   "maxim vukovic / tils|mp11"
-  ],
-  "titles": [
-   "Beat Boys (Peter Slaghuis & Michiel Van Der Kuy) – Space Dream EP",
-   "Keith TUCKER – Automaton EP",
-   "Maxim Vukovic / Tils – MP11"
-  ],
-  "shops": [
-   "Redeye",
-   "Vinyl Underground",
-   "Hardwax"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261016.mp4",
-  "looks": [
-   "flat black"
-  ],
-  "dv": 5,
-  "reel": {
-   "key": "tm404|syra",
-   "title": "TM404 – Syra",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261016.mp4",
-   "look": "graphic cover · background posterflow · alive: accent+parallax+wobble+breathe · melt: glitch · type BK-Y",
-   "v": 18
-  }
  }
 ]
