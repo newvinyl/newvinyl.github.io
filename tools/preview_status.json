@@ -1,21 +1,21 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "total": {
-  "records": 3991,
-  "tracks": 3888,
+  "records": 4023,
+  "tracks": 3922,
   "clip": 12,
-  "none": 91
+  "none": 89
  },
  "shops": {
   "Hardwax": {
-   "records": 243,
-   "tracks": 242,
+   "records": 244,
+   "tracks": 243,
    "clip": 0,
    "none": 1
   },
   "Rush Hour": {
-   "records": 19,
-   "tracks": 19,
+   "records": 20,
+   "tracks": 20,
    "clip": 0,
    "none": 0
   },
@@ -26,20 +26,20 @@
    "none": 3
   },
   "Clone": {
-   "records": 478,
-   "tracks": 478,
+   "records": 482,
+   "tracks": 482,
    "clip": 0,
    "none": 0
   },
   "Redeye Records": {
-   "records": 933,
-   "tracks": 905,
+   "records": 942,
+   "tracks": 914,
    "clip": 5,
    "none": 23
   },
   "Yoyaku": {
-   "records": 249,
-   "tracks": 248,
+   "records": 251,
+   "tracks": 250,
    "clip": 0,
    "none": 1
   },
@@ -57,13 +57,13 @@
   },
   "Deejay.de": {
    "records": 232,
-   "tracks": 197,
+   "tracks": 199,
    "clip": 6,
-   "none": 29
+   "none": 27
   },
   "Vinyl Underground": {
-   "records": 420,
-   "tracks": 415,
+   "records": 429,
+   "tracks": 424,
    "clip": 0,
    "none": 5
   },
@@ -86,8 +86,8 @@
    "none": 3
   },
   "Diggers.fr": {
-   "records": 162,
-   "tracks": 158,
+   "records": 168,
+   "tracks": 164,
    "clip": 0,
    "none": 4
   },
@@ -128,11 +128,11 @@
    "none": 3
   }
  },
- "pages_checked": 0,
- "new_from_shop_pages": 0,
- "copied_from_other_shop": 0,
+ "pages_checked": 18,
+ "new_from_shop_pages": 7,
+ "copied_from_other_shop": 1,
  "broken_clips_removed": 2,
- "clips_verified": 15090,
+ "clips_verified": 15214,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -151,12 +151,12 @@
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 1879,
+   "clips": 1912,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1472,
+   "clips": 1488,
    "failed": 0,
    "sample": []
   },
@@ -166,7 +166,7 @@
    "sample": []
   },
   "diggers.fr": {
-   "clips": 872,
+   "clips": 896,
    "failed": 0,
    "sample": []
   },
@@ -181,17 +181,17 @@
    "sample": []
   },
   "media.hardwax.com": {
-   "clips": 1274,
+   "clips": 1277,
    "failed": 0,
    "sample": []
   },
   "objectstore.true.nl": {
-   "clips": 241,
+   "clips": 245,
    "failed": 0,
    "sample": []
   },
   "play.syncrophone.fr": {
-   "clips": 437,
+   "clips": 441,
    "failed": 0,
    "sample": []
   },
@@ -203,7 +203,7 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 2897,
+   "clips": 2928,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
@@ -243,7 +243,7 @@
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 602,
+   "clips": 611,
    "failed": 0,
    "sample": []
   },
