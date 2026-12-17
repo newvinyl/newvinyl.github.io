@@ -102,29 +102,20 @@ L = ["none+tile", "bars+row", "rings+hero", "grid+column", "none+tile5", "stripe
 
 
 def slots(beats, off, dur, last, li):
-    """One segment (one track). User 17.12.26: lively but not ecstatic - a cut on every beat from the start, eighths only
-    in the last quarter, no sixteenths, one accent on the landing. The last segment lands on the cover alone.
+    """One segment (one track). User 17.12.26: a cut on every beat, the same pace from start to end. No build-up, no
+    landing, no climax: the reel is not a story, the track simply stops (otherwise we falsify the track).
     li = layout counter across segments."""
     per = beats[1] - beats[0]
     out = [[round(off, 4), "disc+hero", 0]]
-    nb = len(beats)
-    hold = 4 if last else 0
-    use = max(4, nb - hold - 1)
-    quarters = int(round(use * 0.75))
 
-    def add(t, flash=0):
+    def add(t):
         nonlocal li
-        out.append([round(off + t, 4), L[li % len(L)], flash])
+        out.append([round(off + t, 4), L[li % len(L)], 0])
         li += 1
-    k = 1
-    for j in range(quarters):
-        add(beats[0] + (k + j) * per)
-    k += quarters
-    for j in range((use - quarters) * 2):
-        add(beats[0] + k * per + j * per / 2)
-    k += use - quarters
-    if last:
-        out.append([round(off + beats[0] + k * per, 4), "disc+hero", 1])
+    t = beats[0] + per
+    while t < dur - 0.05:
+        add(t)
+        t += per
     return out, li
 
 
@@ -150,7 +141,7 @@ def main():
         d, st = float(g["dur"]), float(g.get("start") or 0)
         wv, m4 = os.path.join(work, "a%d.wav" % n), os.path.join(work, "a%d.wav" % n).replace(".wav", "_s.wav")
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(st), "-t", str(d), "-i", mp3, "-ac", "1", "-ar", "22050", wv], check=True)
-        fade_out = 0.7 if n == len(segs) - 1 else 0.12
+        fade_out = 0.04   # no fade-out: the track simply stops (user 17.12.26)
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(st), "-t", str(d), "-i", mp3, "-ac", "2", "-ar", "44100",
                         "-af", "afade=t=in:d=0.03,afade=t=out:st=%.2f:d=%.2f" % (d - fade_out, fade_out), m4], check=True)
         parts.append(m4)
