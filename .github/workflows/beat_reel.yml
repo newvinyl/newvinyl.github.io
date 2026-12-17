@@ -36,13 +36,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          W="$RUNNER_TEMP/w"; mkdir -p "$W"
-          python3 tools/beat_reel/prepare.py "$W"
-          NAME=$(python3 -c "import json;print(json.load(open('tools/beat_reel/request.json'))['name'])")
-          NODE_PATH="$RUNNER_TEMP/n/node_modules" node tools/beat_reel/render.js "$W" tools/fonts "$W/silent.mp4"
-          ffmpeg -loglevel error -y -i "$W/silent.mp4" -i "$W/audio.m4a" -map 0:v -map 1:a -c:v copy -c:a copy -shortest -movflags +faststart "$W/$NAME.mp4"
-          ffmpeg -loglevel error -y -i "$W/$NAME.mp4" -frames:v 1 -q:v 2 "$W/$NAME.jpg"
-          ffmpeg -loglevel error -y -i "$W/$NAME.mp4" -vf "fps=1,scale=270:-1,tile=10x1" -frames:v 1 "$W/$NAME-sheet.jpg"
-          cp "$W/meta.json" "$W/$NAME-meta.json"
           gh release view beat-reel >/dev/null 2>&1 || gh release create beat-reel --prerelease --title "Beat reel" --notes "Graphic beat reels. Not for linking."
-          gh release upload beat-reel --clobber "$W/$NAME.mp4" "$W/$NAME.jpg" "$W/$NAME-sheet.jpg" "$W/$NAME-meta.json"
+          N=$(python3 -c "import json;print(len(json.load(open('tools/beat_reel/request.json'))['reels']))")
+          for i in $(seq 0 $((N-1))); do
+            W="$RUNNER_TEMP/w$i"; mkdir -p "$W"
+            python3 tools/beat_reel/prepare.py "$W" $i
+            NAME=$(python3 -c "import json;print(json.load(open('tools/beat_reel/request.json'))['reels'][$i]['name'])")
+            NODE_PATH="$RUNNER_TEMP/n/node_modules" node tools/beat_reel/render.js "$W" tools/fonts "$W/silent.mp4"
+            ffmpeg -loglevel error -y -i "$W/silent.mp4" -i "$W/audio.m4a" -map 0:v -map 1:a -c:v copy -c:a copy -shortest -movflags +faststart "$W/$NAME.mp4"
+            ffmpeg -loglevel error -y -i "$W/$NAME.mp4" -frames:v 1 -q:v 2 "$W/$NAME.jpg"
+            ffmpeg -loglevel error -y -i "$W/$NAME.mp4" -vf "fps=1/2,scale=216:-1,tile=10x2" -frames:v 1 "$W/$NAME-sheet.jpg"
+            cp "$W/meta.json" "$W/$NAME-meta.json"
+            gh release upload beat-reel --clobber "$W/$NAME.mp4" "$W/$NAME.jpg" "$W/$NAME-sheet.jpg" "$W/$NAME-meta.json"
+          done

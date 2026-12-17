@@ -1,9 +1,11 @@
 """Beat reel (user 17.12.26): fetch cover and preview, find the beat, write the work dir for render.js.
 
-Usage: python3 tools/beat_reel/prepare.py <workdir>
-Reads tools/beat_reel/request.json:
-  {"key": "artist|title" (as in releases.json, lower case), "shop": "Yoyaku",
-   "cover": optional hi-res URL of the same picture, "audio": optional preview URL, "start": seconds into the preview}
+Usage: python3 tools/beat_reel/prepare.py <workdir> <index>
+Reads reel <index> of tools/beat_reel/request.json {"reels": [...]}, each:
+  {"name": release asset name, "key": "artist|title" (as in releases.json, lower case), "shop": "Yoyaku",
+   "cover": optional hi-res URL of the same picture,
+   "segments": [{"audio": preview URL, "start": seconds into the preview, "dur": seconds}, ...]}
+One segment = one track; each is measured for its own beat, cuts build up per track.
 Artist, title, label line and shop come from releases.json (shop spelling, nothing invented).
 """
 import io
@@ -17,7 +19,6 @@ import numpy as np
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-DUR = 10.0
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
 
 
@@ -37,7 +38,7 @@ def find_release(key, shop):
     raise SystemExit("release not found: %s at %s" % (key, shop))
 
 
-def beats_and_bands(wav, sr):
+def beats_and_bands(wav, sr, dur):
     hop, n = 256, 1024
     win = np.hanning(n)
     frames = np.array([wav[i:i + n] * win for i in range(0, len(wav) - n, hop)])
@@ -50,18 +51,22 @@ def beats_and_bands(wav, sr):
     per = float(lags[m][np.argmax(ac[m])])
     best = None
     for off in np.arange(0, per, 0.005):
-        idx = (np.arange(off, DUR, per) * sr / hop).astype(int)
+        idx = (np.arange(off, dur, per) * sr / hop).astype(int)
         idx = idx[idx < len(flux)]
         sc = flux[idx].sum()
         if best is None or sc > best[0]:
             best = (sc, float(off))
-    beats = [round(float(b), 3) for b in np.arange(best[1], DUR, per)]
-    # 16 log bands per video frame (30 fps), normalised per band
+    beats = [round(float(b), 3) for b in np.arange(best[1], dur, per)]
+    return 60 / per, beats
+
+
+def bands_for(wav, sr, dur):
+    """16 log bands per video frame (30 fps), normalised per band."""
     fps, n2 = 30, 2048
     edges = np.geomspace(40, 12000, 17)
     fr = np.fft.rfftfreq(n2, 1 / sr)
     out = []
-    for k in range(int(DUR * fps)):
+    for k in range(int(round(dur * fps))):
         c = int(k / fps * sr)
         seg = wav[max(0, c - n2 // 2):c + n2 // 2]
         if len(seg) < n2:
@@ -70,7 +75,7 @@ def beats_and_bands(wav, sr):
         out.append([float(np.log1p(sp[(fr >= edges[i]) & (fr < edges[i + 1])].mean() * 20)) for i in range(16)])
     a = np.array(out)
     a = (a - a.min(0)) / (a.max(0) - a.min(0) + 1e-9)
-    return 60 / per, beats, np.round(a, 3).tolist()
+    return np.round(a, 3).tolist()
 
 
 def palette(im):
@@ -92,35 +97,43 @@ def palette(im):
     return {"bg": hex_(dark), "fg": hex_(light), "mono": bool(mono)}
 
 
-def slots(beats):
-    """Cuts get denser towards the end: quarters, eighths, sixteenths, then the cover alone (user 17.12.26: more dynamics)."""
+L = ["none+tile", "bars+row", "rings+hero", "grid+column", "none+tile5", "stripes+strips", "frame+hero", "disc+cross",
+     "none+diag", "bars+strips", "rings+row", "grid+cross", "stripes+diag", "none+tile5", "bars+column", "disc+strips"]
+
+
+def slots(beats, off, dur, last, li):
+    """One segment (one track): starts on the cover alone, then cuts get denser - quarters, eighths, sixteenths
+    (user 17.12.26: more dynamics). The last segment lands on the cover alone. li = layout counter across segments."""
     per = beats[1] - beats[0]
-    t0 = beats[0]
-    L = ["none+tile", "bars+row", "rings+hero", "grid+column", "none+tile5", "stripes+strips", "frame+hero", "disc+cross",
-         "none+diag", "bars+strips", "rings+row", "grid+cross", "stripes+diag", "none+tile5", "bars+column", "disc+strips"]
-    out = [[0, "disc+hero", 0]]
-    i = 0
+    out = [[round(off, 4), "disc+hero", 1]]
+    nb = len(beats)
+    hold = 4 if last else 0
+    use = max(4, nb - hold - 1)
+    q = int(round(use * 0.5)); e8 = int(round(use * 0.3)); s16 = use - q - e8
 
     def add(t, flash=0):
-        nonlocal i
-        out.append([round(t, 4), L[i % len(L)], flash])
-        i += 1
-    for k in range(8):
-        add(t0 + k * per, 1 if k % 4 == 0 else 0)
-    for k in range(8):
-        add(t0 + 8 * per + k * per / 2, 1 if k == 0 else 0)
-    for k in range(6):
-        add(t0 + 12 * per + k * per / 2, 1 if k == 0 else 0)
-    for k in range(4):
-        add(t0 + 15 * per + k * per / 4)
-    out.append([round(t0 + 16 * per, 4), "disc+hero", 1])
-    return out
+        nonlocal li
+        out.append([round(off + t, 4), L[li % len(L)], flash])
+        li += 1
+    k = 1
+    for j in range(q):
+        add(beats[0] + (k + j) * per, 1 if (k + j) % 4 == 0 else 0)
+    k += q
+    for j in range(e8 * 2):
+        add(beats[0] + k * per + j * per / 2, 1 if j == 0 else 0)
+    k += e8
+    for j in range(s16 * 4):
+        add(beats[0] + k * per + j * per / 4)
+    k += s16
+    if last:
+        out.append([round(off + beats[0] + k * per, 4), "disc+hero", 1])
+    return out, li
 
 
 def main():
-    work = sys.argv[1]
+    work, idx = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 0
     os.makedirs(work, exist_ok=True)
-    req = json.load(open(os.path.join(ROOT, "tools", "beat_reel", "request.json"), encoding="utf-8"))
+    req = json.load(open(os.path.join(ROOT, "tools", "beat_reel", "request.json"), encoding="utf-8"))["reels"][idx]
     it = find_release(req["key"], req["shop"])
     cover_url = req.get("cover") or it["cover"]
     im = Image.open(io.BytesIO(fetch(cover_url))).convert("RGB")
@@ -129,26 +142,43 @@ def main():
     if sq < 300:
         raise SystemExit("cover too small: %d px" % sq)
     im.save(os.path.join(work, "cover.png"))
-    audio_url = req.get("audio") or next(t["u"] for t in it["tr"] if t.get("u"))
-    open(os.path.join(work, "preview.mp3"), "wb").write(fetch(audio_url))
-    start = float(req.get("start") or 0)
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(start), "-t", str(DUR), "-i", os.path.join(work, "preview.mp3"),
-                    "-ac", "1", "-ar", "22050", os.path.join(work, "a.wav")], check=True)
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(start), "-t", str(DUR), "-i", os.path.join(work, "preview.mp3"),
-                    "-af", "afade=t=in:d=0.05,afade=t=out:st=%.2f:d=0.7" % (DUR - 0.7), "-c:a", "aac", "-b:a", "192k",
-                    os.path.join(work, "audio.m4a")], check=True)
     import wave
-    w = wave.open(os.path.join(work, "a.wav"))
-    sr = w.getframerate()
-    x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768
-    bpm, beats, bands = beats_and_bands(x, sr)
-    json.dump({"bpm": bpm, "beats": beats}, open(os.path.join(work, "beats.json"), "w"))
+    segs = req.get("segments") or [{"audio": next(t["u"] for t in it["tr"] if t.get("u")), "start": 0, "dur": 10}]
+    total = sum(float(g["dur"]) for g in segs)
+    all_slots, li, off, wavs, parts, info = [], 0, 0.0, [], [], []
+    for n, g in enumerate(segs):
+        mp3 = os.path.join(work, "p%d.mp3" % n)
+        open(mp3, "wb").write(fetch(g["audio"]))
+        d, st = float(g["dur"]), float(g.get("start") or 0)
+        wv, m4 = os.path.join(work, "a%d.wav" % n), os.path.join(work, "a%d.wav" % n).replace(".wav", "_s.wav")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(st), "-t", str(d), "-i", mp3, "-ac", "1", "-ar", "22050", wv], check=True)
+        fade_out = 0.7 if n == len(segs) - 1 else 0.12
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(st), "-t", str(d), "-i", mp3, "-ac", "2", "-ar", "44100",
+                        "-af", "afade=t=in:d=0.03,afade=t=out:st=%.2f:d=%.2f" % (d - fade_out, fade_out), m4], check=True)
+        parts.append(m4)
+        w = wave.open(wv)
+        sr = w.getframerate()
+        x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768
+        x = np.pad(x, (0, max(0, int(d * sr) - len(x))))[:int(d * sr)]
+        bpm, beats = beats_and_bands(x, sr, d)
+        sl, li = slots(beats, off, d, n == len(segs) - 1, li)
+        all_slots += sl
+        wavs.append(x)
+        info.append({"audio": g["audio"], "bpm": round(bpm, 1), "beats": len(beats)})
+        off += d
+    lst = os.path.join(work, "parts.txt")
+    open(lst, "w").write("".join("file '%s'\n" % p for p in parts))
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c:a", "aac", "-b:a", "192k",
+                    os.path.join(work, "audio.m4a")], check=True)
+    bands = bands_for(np.concatenate(wavs), sr, total)
+    json.dump({"bpm": info[0]["bpm"], "beats": [0, 0.5]}, open(os.path.join(work, "beats.json"), "w"))
     json.dump(bands, open(os.path.join(work, "bands.json"), "w"))
-    meta = {"duration": DUR, "artistFull": it["a"], "title": it["t"], "label": it.get("l") or "", "shop": req["shop"],
-            "slots": slots(beats)}
+    meta = {"duration": total, "artistFull": it["a"], "title": it["t"], "label": it.get("l") or "", "shop": req["shop"],
+            "slots": all_slots}
     meta.update(palette(im))
     json.dump(meta, open(os.path.join(work, "meta.json"), "w"), ensure_ascii=False)
-    print(json.dumps({"bpm": round(bpm, 1), "beats": len(beats), "cover_px": sq, "audio": audio_url, "bg": meta["bg"], "fg": meta["fg"], "mono": meta["mono"]}))
+    print(json.dumps({"name": req["name"], "duration": total, "segments": info, "cover_px": sq,
+                      "bg": meta["bg"], "fg": meta["fg"], "mono": meta["mono"]}))
 
 
 if __name__ == "__main__":
