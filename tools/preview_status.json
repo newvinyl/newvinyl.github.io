@@ -1,10 +1,10 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "total": {
-  "records": 4089,
-  "tracks": 3988,
-  "clip": 12,
-  "none": 89
+  "records": 4192,
+  "tracks": 4071,
+  "clip": 14,
+  "none": 107
  },
  "shops": {
   "Hardwax": {
@@ -26,20 +26,20 @@
    "none": 3
   },
   "Clone": {
-   "records": 489,
-   "tracks": 489,
+   "records": 496,
+   "tracks": 496,
    "clip": 0,
    "none": 0
   },
   "Redeye Records": {
-   "records": 956,
-   "tracks": 928,
-   "clip": 5,
+   "records": 973,
+   "tracks": 943,
+   "clip": 7,
    "none": 23
   },
   "Yoyaku": {
-   "records": 251,
-   "tracks": 250,
+   "records": 263,
+   "tracks": 262,
    "clip": 0,
    "none": 1
   },
@@ -56,20 +56,20 @@
    "none": 9
   },
   "Deejay.de": {
-   "records": 232,
-   "tracks": 199,
+   "records": 267,
+   "tracks": 217,
    "clip": 6,
-   "none": 27
+   "none": 44
   },
   "Vinyl Underground": {
-   "records": 431,
-   "tracks": 426,
+   "records": 441,
+   "tracks": 435,
    "clip": 0,
-   "none": 5
+   "none": 6
   },
   "Syncrophone": {
-   "records": 93,
-   "tracks": 93,
+   "records": 97,
+   "tracks": 97,
    "clip": 0,
    "none": 0
   },
@@ -80,8 +80,8 @@
    "none": 0
   },
   "Bordello A Parigi": {
-   "records": 103,
-   "tracks": 100,
+   "records": 105,
+   "tracks": 102,
    "clip": 0,
    "none": 3
   },
@@ -116,23 +116,23 @@
    "none": 0
   },
   "Ultrasuoni": {
-   "records": 97,
-   "tracks": 97,
+   "records": 105,
+   "tracks": 105,
    "clip": 0,
    "none": 0
   },
   "Rubadub": {
-   "records": 176,
-   "tracks": 173,
+   "records": 184,
+   "tracks": 181,
    "clip": 0,
    "none": 3
   }
  },
- "pages_checked": 14,
- "new_from_shop_pages": 6,
- "copied_from_other_shop": 7,
- "broken_clips_removed": 2,
- "clips_verified": 15519,
+ "pages_checked": 33,
+ "new_from_shop_pages": 21,
+ "copied_from_other_shop": 11,
+ "broken_clips_removed": 4,
+ "clips_verified": 15767,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -146,17 +146,17 @@
    "sample": []
   },
   "bordelloaparigi.com": {
-   "clips": 540,
+   "clips": 553,
    "failed": 0,
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 1917,
+   "clips": 1936,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1524,
+   "clips": 1538,
    "failed": 0,
    "sample": []
   },
@@ -171,7 +171,7 @@
    "sample": []
   },
   "dl.dropbox.com": {
-   "clips": 666,
+   "clips": 707,
    "failed": 0,
    "sample": []
   },
@@ -191,7 +191,7 @@
    "sample": []
   },
   "play.syncrophone.fr": {
-   "clips": 441,
+   "clips": 454,
    "failed": 0,
    "sample": []
   },
@@ -203,7 +203,7 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 2954,
+   "clips": 3027,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
@@ -238,12 +238,12 @@
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 490,
+   "clips": 530,
    "failed": 0,
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 611,
+   "clips": 646,
    "failed": 0,
    "sample": []
   },
