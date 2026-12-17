@@ -1287,8 +1287,12 @@ def main():
     while True:
         if want_keys:
             by = {}
+            pref = {k.lower(): v for k, v in (reel_request(day).get("shops") or {}).items()}   # key -> shop, e.g. when one shop's data is wrong
             for c in cands:
-                by.setdefault(c["key"], c)
+                if pref.get(c["key"]) == c["shop"]:
+                    by[c["key"]] = c
+                elif c["key"] not in pref or pref[c["key"]] not in {x["shop"] for x in c["arr"]}:
+                    by.setdefault(c["key"], c)
             missing = [k for k in want_keys if k not in by or k in banned]
             if missing:
                 raise SystemExit("requested digs not available: %s" % ", ".join(missing))
