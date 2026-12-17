@@ -1,0 +1,48 @@
+name: Beat reel
+
+# Graphic beat reel for one record (user 17.12.26): tools/beat_reel/request.json -> release «beat-reel».
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/beat_reel/**, .github/workflows/beat_reel.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: beat-reel
+  cancel-in-progress: true
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install tools
+        run: |
+          timeout 300 sudo apt-get update -qq || true
+          timeout 300 sudo apt-get install -y -qq ffmpeg >/dev/null || true
+          pip install -q numpy pillow
+          mkdir -p "$RUNNER_TEMP/n" && cd "$RUNNER_TEMP/n" && npm init -y >/dev/null && npm i -s playwright@1.49.1
+          npx playwright install --with-deps chromium >/dev/null
+      - name: Render
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          W="$RUNNER_TEMP/w"; mkdir -p "$W"
+          python3 tools/beat_reel/prepare.py "$W"
+          NAME=$(python3 -c "import json;print(json.load(open('tools/beat_reel/request.json'))['name'])")
+          NODE_PATH="$RUNNER_TEMP/n/node_modules" node tools/beat_reel/render.js "$W" tools/fonts "$W/silent.mp4"
+          ffmpeg -loglevel error -y -i "$W/silent.mp4" -i "$W/audio.m4a" -map 0:v -map 1:a -c:v copy -c:a copy -shortest -movflags +faststart "$W/$NAME.mp4"
+          ffmpeg -loglevel error -y -i "$W/$NAME.mp4" -frames:v 1 -q:v 2 "$W/$NAME.jpg"
+          ffmpeg -loglevel error -y -i "$W/$NAME.mp4" -vf "fps=1,scale=270:-1,tile=10x1" -frames:v 1 "$W/$NAME-sheet.jpg"
+          cp "$W/meta.json" "$W/$NAME-meta.json"
+          gh release view beat-reel >/dev/null 2>&1 || gh release create beat-reel --prerelease --title "Beat reel" --notes "Graphic beat reels. Not for linking."
+          gh release upload beat-reel --clobber "$W/$NAME.mp4" "$W/$NAME.jpg" "$W/$NAME-sheet.jpg" "$W/$NAME-meta.json"

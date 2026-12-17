@@ -1,0 +1,137 @@
+"""Beat reel (user 17.12.26): fetch cover and preview, find the beat, write the work dir for render.js.
+
+Usage: python3 tools/beat_reel/prepare.py <workdir>
+Reads tools/beat_reel/request.json:
+  {"key": "artist|title" (as in releases.json, lower case), "shop": "Yoyaku",
+   "cover": optional hi-res URL of the same picture, "audio": optional preview URL, "start": seconds into the preview}
+Artist, title, label line and shop come from releases.json (shop spelling, nothing invented).
+"""
+import io
+import json
+import os
+import subprocess
+import sys
+import urllib.request
+
+import numpy as np
+from PIL import Image
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DUR = 10.0
+UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
+
+
+def fetch(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+        return r.read()
+
+
+def find_release(key, shop):
+    data = json.load(open(os.path.join(ROOT, "releases.json"), encoding="utf-8"))
+    for s in data["shops"]:
+        if s["shop"] != shop:
+            continue
+        for it in s.get("items") or []:
+            if (it["a"] + "|" + it["t"]).lower().strip() == key:
+                return it
+    raise SystemExit("release not found: %s at %s" % (key, shop))
+
+
+def beats_and_bands(wav, sr):
+    hop, n = 256, 1024
+    win = np.hanning(n)
+    frames = np.array([wav[i:i + n] * win for i in range(0, len(wav) - n, hop)])
+    S = np.abs(np.fft.rfft(frames, axis=1))
+    flux = np.maximum(0, np.diff(np.log1p(S), axis=0)).sum(1)
+    f = flux - flux.mean()
+    ac = np.correlate(f, f, "full")[len(f) - 1:]
+    lags = np.arange(len(ac)) * hop / sr
+    m = (lags > 60 / 180) & (lags < 60 / 80)
+    per = float(lags[m][np.argmax(ac[m])])
+    best = None
+    for off in np.arange(0, per, 0.005):
+        idx = (np.arange(off, DUR, per) * sr / hop).astype(int)
+        idx = idx[idx < len(flux)]
+        sc = flux[idx].sum()
+        if best is None or sc > best[0]:
+            best = (sc, float(off))
+    beats = [round(float(b), 3) for b in np.arange(best[1], DUR, per)]
+    # 16 log bands per video frame (30 fps), normalised per band
+    fps, n2 = 30, 2048
+    edges = np.geomspace(40, 12000, 17)
+    fr = np.fft.rfftfreq(n2, 1 / sr)
+    out = []
+    for k in range(int(DUR * fps)):
+        c = int(k / fps * sr)
+        seg = wav[max(0, c - n2 // 2):c + n2 // 2]
+        if len(seg) < n2:
+            seg = np.pad(seg, (0, n2 - len(seg)))
+        sp = np.abs(np.fft.rfft(seg * np.hanning(n2)))
+        out.append([float(np.log1p(sp[(fr >= edges[i]) & (fr < edges[i + 1])].mean() * 20)) for i in range(16)])
+    a = np.array(out)
+    a = (a - a.min(0)) / (a.max(0) - a.min(0) + 1e-9)
+    return 60 / per, beats, np.round(a, 3).tolist()
+
+
+def slots(beats):
+    """Cuts get denser towards the end: quarters, eighths, sixteenths, then the cover alone (user 17.12.26: more dynamics)."""
+    per = beats[1] - beats[0]
+    t0 = beats[0]
+    L = ["none+tile", "bars+row", "rings+hero", "grid+column", "none+tile5", "stripes+strips", "frame+hero", "disc+cross",
+         "none+diag", "bars+strips", "rings+row", "grid+cross", "stripes+diag", "none+tile5", "bars+column", "disc+strips"]
+    out = [[0, "disc+hero", 0]]
+    i = 0
+
+    def add(t, flash=0):
+        nonlocal i
+        out.append([round(t, 4), L[i % len(L)], flash])
+        i += 1
+    for k in range(8):
+        add(t0 + k * per, 1 if k % 4 == 0 else 0)
+    for k in range(8):
+        add(t0 + 8 * per + k * per / 2, 1 if k == 0 else 0)
+    for k in range(6):
+        add(t0 + 12 * per + k * per / 2, 1 if k == 0 else 0)
+    for k in range(4):
+        add(t0 + 15 * per + k * per / 4)
+    out.append([round(t0 + 16 * per, 4), "disc+hero", 1])
+    return out
+
+
+def main():
+    work = sys.argv[1]
+    os.makedirs(work, exist_ok=True)
+    req = json.load(open(os.path.join(ROOT, "tools", "beat_reel", "request.json"), encoding="utf-8"))
+    it = find_release(req["key"], req["shop"])
+    cover_url = req.get("cover") or it["cover"]
+    im = Image.open(io.BytesIO(fetch(cover_url))).convert("RGB")
+    sq = min(im.size)
+    im = im.crop(((im.width - sq) // 2, (im.height - sq) // 2, (im.width + sq) // 2, (im.height + sq) // 2))
+    if sq < 300:
+        raise SystemExit("cover too small: %d px" % sq)
+    im.save(os.path.join(work, "cover.png"))
+    audio_url = req.get("audio") or next(t["u"] for t in it["tr"] if t.get("u"))
+    open(os.path.join(work, "preview.mp3"), "wb").write(fetch(audio_url))
+    start = float(req.get("start") or 0)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(start), "-t", str(DUR), "-i", os.path.join(work, "preview.mp3"),
+                    "-ac", "1", "-ar", "22050", os.path.join(work, "a.wav")], check=True)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(start), "-t", str(DUR), "-i", os.path.join(work, "preview.mp3"),
+                    "-af", "afade=t=in:d=0.05,afade=t=out:st=%.2f:d=0.7" % (DUR - 0.7), "-c:a", "aac", "-b:a", "192k",
+                    os.path.join(work, "audio.m4a")], check=True)
+    import wave
+    w = wave.open(os.path.join(work, "a.wav"))
+    sr = w.getframerate()
+    x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768
+    bpm, beats, bands = beats_and_bands(x, sr)
+    json.dump({"bpm": bpm, "beats": beats}, open(os.path.join(work, "beats.json"), "w"))
+    json.dump(bands, open(os.path.join(work, "bands.json"), "w"))
+    genre = (it.get("g") or "").split("/")[0].split("·")[0].strip()
+    label_line = " · ".join(p for p in [" ".join(p for p in [it.get("l") or "", it.get("cat") or ""] if p), it.get("f") or "", genre] if p)
+    meta = {"duration": DUR, "artistFull": it["a"], "title": it["t"], "labelLine": label_line, "shop": req["shop"],
+            "slots": slots(beats)}
+    json.dump(meta, open(os.path.join(work, "meta.json"), "w"), ensure_ascii=False)
+    print(json.dumps({"bpm": round(bpm, 1), "beats": len(beats), "cover_px": sq, "audio": audio_url, "label_line": label_line}))
+
+
+if __name__ == "__main__":
+    main()
