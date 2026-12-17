@@ -102,29 +102,27 @@ L = ["none+tile", "bars+row", "rings+hero", "grid+column", "none+tile5", "stripe
 
 
 def slots(beats, off, dur, last, li):
-    """One segment (one track): starts on the cover alone, then cuts get denser - quarters, eighths, sixteenths
-    (user 17.12.26: more dynamics). The last segment lands on the cover alone. li = layout counter across segments."""
+    """One segment (one track), cool and smooth (user 17.12.26: «nicht so extatisch, eher cool und smoove»):
+    a cut every two beats, every beat only in the last quarter, no eighths or sixteenths, a single soft accent at the
+    start and on the landing. The last segment lands on the cover alone. li = layout counter across segments."""
     per = beats[1] - beats[0]
-    out = [[round(off, 4), "disc+hero", 1]]
+    out = [[round(off, 4), "disc+hero", 0]]
     nb = len(beats)
     hold = 4 if last else 0
     use = max(4, nb - hold - 1)
-    q = int(round(use * 0.5)); e8 = int(round(use * 0.3)); s16 = use - q - e8
+    every2 = int(use * 0.75) // 2 * 2
 
     def add(t, flash=0):
         nonlocal li
         out.append([round(off + t, 4), L[li % len(L)], flash])
         li += 1
     k = 1
-    for j in range(q):
-        add(beats[0] + (k + j) * per, 1 if (k + j) % 4 == 0 else 0)
-    k += q
-    for j in range(e8 * 2):
-        add(beats[0] + k * per + j * per / 2, 1 if j == 0 else 0)
-    k += e8
-    for j in range(s16 * 4):
-        add(beats[0] + k * per + j * per / 4)
-    k += s16
+    for j in range(0, every2, 2):
+        add(beats[0] + (k + j) * per)
+    k += every2
+    for j in range(use - every2):
+        add(beats[0] + (k + j) * per)
+    k += use - every2
     if last:
         out.append([round(off + beats[0] + k * per, 4), "disc+hero", 1])
     return out, li

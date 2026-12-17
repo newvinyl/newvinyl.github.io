@@ -73,25 +73,25 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
       },
     };
     const SL = M.slots;
-    const snap = (u) => 1 - Math.pow(1 - Math.min(1, u), 4) + 0.15 * u;
+    const snap = (u) => 0.5 - 0.5 * Math.cos(Math.PI * Math.min(1, u));   // smooth in and out (user 17.12.26: cool, not ecstatic)
     const plate = (x, y, s, pad) => { ctx.fillStyle = K; ctx.fillRect(x - pad, y - pad, s + 2 * pad, s + 2 * pad); ctx.drawImage(img, x, y, s, s); };
     // cover systems: the artwork is always drawn whole and unchanged, only repeated, lined up and moved
     const C_ = {
       none() {},
-      hero(e) { const k = low(e) * 26; plate(left, top - k, CS, 14); },
+      hero(e) { const k = low(e) * 8; plate(left, top - k, CS, 14); },
       tile(e, bi, u, cols) {           // wall of covers, rows shift sideways in opposite directions
         const s = W / cols, gap = 10, rows = Math.ceil(H / s) + 2;
         for (let r = -1; r < rows; r++) {
-          const dir = r % 2 ? 1 : -1, off = ((snap(u) * 0.9 + bi * 0.5) * s * dir) % s;
+          const dir = r % 2 ? 1 : -1, off = ((snap(u) * 0.5 + bi * 0.5) * s * dir) % s;
           for (let c = -1; c <= cols; c++) plate(c * s + off + gap / 2, r * s + gap / 2, s - gap, 0);
         }
       },
       row(e, bi, u) {                  // one band of covers running through the centre, beyond both edges
-        const s = 520, gap = 24, step = s + gap, off = -((snap(u) * 1.4 + bi * 0.37) * step) % step;
+        const s = 520, gap = 24, step = s + gap, off = -((snap(u) * 0.6 + bi * 0.37) * step) % step;
         for (let x = off - step; x < W + step; x += step) plate(x, CY - s / 2, s, 12);
       },
       column(e, bi, u) {               // vertical stack running up through the screen
-        const s = 640, gap = 24, step = s + gap, off = -((snap(u) * 1.4 + bi * 0.5) * step) % step;
+        const s = 640, gap = 24, step = s + gap, off = -((snap(u) * 0.6 + bi * 0.5) * step) % step;
         for (let y = off - step; y < H + step; y += step) plate(CX - s / 2, y, s, 12);
       },
       cross(e) {                       // centre plus four covers half outside the frame, size from the kick
@@ -103,12 +103,12 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
         const s = 400, gap = 20, step = s + gap;
         for (let r = 0; r < 4; r++) {
           const dir = r % 2 ? 1 : -1, y = -80 + r * (s + 60);
-          const off = ((snap(u) * 1.6 + bi * 0.41 + r * 0.33) * step * dir) % step;
+          const off = ((snap(u) * 0.6 + bi * 0.41 + r * 0.33) * step * dir) % step;
           for (let x = off - 2 * step; x < W + 2 * step; x += step) plate(x, y, s, 10);
         }
       },
       diag(e, bi, u) {                 // covers stepping diagonally across the screen
-        const s = 460, step = 340, off = ((snap(u) * 1.2 + bi * 0.3) * step) % step;
+        const s = 460, step = 340, off = ((snap(u) * 0.5 + bi * 0.3) * step) % step;
         for (let k = -3; k < 9; k++) plate(-260 + k * step + off, -260 + k * step + off, s, 12);
       },
     };
@@ -119,11 +119,11 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
       const e = B[Math.min(B.length - 1, fi)];
       const [gk, ck] = SL[si][1].split('+');
       ctx.setTransform(1, 0, 0, 1, 0, 0);
-      const flash = SL[si][2] && t - SL[si][0] < 1.5 / 30;     // 1-2 frame yellow flash on downbeats
+      const flash = SL[si][2] && t - SL[si][0] < 1 / 30;       // one soft accent frame, only on the landing
       ctx.fillStyle = flash ? Y : K; ctx.fillRect(0, 0, W, H);
       ctx.fillStyle = flash ? K : Y; ctx.strokeStyle = flash ? K : Y;
       // whole graphic layer jolts on each cut, settles fast
-      const jolt = (1 - Math.min(1, u * 4)) * 40 * (si % 2 ? 1 : -1);
+      const jolt = 0;                                           // no jolt any more (user 17.12.26)
       ctx.translate(jolt, 0);
       if (gk !== 'none') G_[gk](e, si);
       ctx.setTransform(1, 0, 0, 1, 0, 0);
