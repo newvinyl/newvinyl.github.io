@@ -73,6 +73,25 @@ def beats_and_bands(wav, sr):
     return 60 / per, beats, np.round(a, 3).tolist()
 
 
+def palette(im):
+    """Colours from the cover (user 17.12.26): background = its dark tone, graphics = its light tone, or its strongest
+    colour when the cover is colourful. mono = the cover is (nearly) black and white."""
+    a = np.asarray(im.convert("RGB").resize((120, 120)), float) / 255
+    px = a.reshape(-1, 3)
+    mx, mn = px.max(1), px.min(1)
+    sat = np.where(mx > 0, (mx - mn) / np.maximum(mx, 1e-6), 0)
+    lum = px @ np.array([0.2126, 0.7152, 0.0722])
+    hex_ = lambda c: "#%02X%02X%02X" % tuple(int(round(v * 255)) for v in np.clip(c, 0, 1))
+    dark = px[lum <= np.percentile(lum, 15)].mean(0)
+    mono = float(np.percentile(sat, 80)) < 0.18
+    if mono:
+        light = px[lum >= np.percentile(lum, 95)].mean(0)
+    else:
+        strong = px[(sat >= np.percentile(sat, 85)) & (lum > 0.25)]
+        light = strong.mean(0) if len(strong) else px[lum >= np.percentile(lum, 95)].mean(0)
+    return {"bg": hex_(dark), "fg": hex_(light), "mono": bool(mono)}
+
+
 def slots(beats):
     """Cuts get denser towards the end: quarters, eighths, sixteenths, then the cover alone (user 17.12.26: more dynamics)."""
     per = beats[1] - beats[0]
@@ -125,12 +144,11 @@ def main():
     bpm, beats, bands = beats_and_bands(x, sr)
     json.dump({"bpm": bpm, "beats": beats}, open(os.path.join(work, "beats.json"), "w"))
     json.dump(bands, open(os.path.join(work, "bands.json"), "w"))
-    genre = (it.get("g") or "").split("/")[0].split("·")[0].strip()
-    label_line = " · ".join(p for p in [" ".join(p for p in [it.get("l") or "", it.get("cat") or ""] if p), it.get("f") or "", genre] if p)
-    meta = {"duration": DUR, "artistFull": it["a"], "title": it["t"], "labelLine": label_line, "shop": req["shop"],
+    meta = {"duration": DUR, "artistFull": it["a"], "title": it["t"], "label": it.get("l") or "", "shop": req["shop"],
             "slots": slots(beats)}
+    meta.update(palette(im))
     json.dump(meta, open(os.path.join(work, "meta.json"), "w"), ensure_ascii=False)
-    print(json.dumps({"bpm": round(bpm, 1), "beats": len(beats), "cover_px": sq, "audio": audio_url, "label_line": label_line}))
+    print(json.dumps({"bpm": round(bpm, 1), "beats": len(beats), "cover_px": sq, "audio": audio_url, "bg": meta["bg"], "fg": meta["fg"], "mono": meta["mono"]}))
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 // Beat reel (user 17.12.26): graphic only, cut hard on the beat of the preview. The cover is always drawn whole and
 // unchanged; it may be repeated, lined up and moved (user 17.12.26). Text = only the shop data (artist, title, label line,
-// shop), static, never invented copy (user 17.12.26). Usage: node render.js <workdir> <fontsdir> <out.mp4>
+// shop), static, never invented copy (user 17.12.26). Later the same day: colours from the cover, text = artist, title, label only. Usage: node render.js <workdir> <fontsdir> <out.mp4>
 // <workdir> holds cover.png, meta.json, beats.json, bands.json (written by prepare.py).
 const { chromium } = require('playwright');
 const fs = require('fs');
@@ -29,7 +29,7 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
     const img = new Image(); img.src = 'data:image/png;base64,' + a.cover; await img.decode();
     const M = a.meta, BEATS = a.beats.beats, B = a.bands;
     const ctx = document.getElementById('c').getContext('2d');
-    const Y = '#FBED4F', K = '#0D0D0D', G = '#8A8A8A';
+    const Y = M.fg, K = M.bg;   // colours taken from the cover (user 17.12.26: always match the cover)
     const W = 1080, H = 1920, TAU = Math.PI * 2;
     const CS = 760, CX = 540, CY = 720;           // cover: fixed, whole, unchanged
     const top = CY - CS / 2, bot = CY + CS / 2, left = CX - CS / 2, right = CX + CS / 2;
@@ -128,19 +128,20 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
       if (gk !== 'none') G_[gk](e, si);
       ctx.setTransform(1, 0, 0, 1, 0, 0);
       C_[ck === 'tile5' ? 'tile' : ck](e, si, u, ck === 'tile5' ? 5 : 3);
-      // factual block, static (data from the shop)
-      // text sits on top of the moving graphics; a black outline keeps it readable on yellow
-      const say = (txt, x, y) => { ctx.lineJoin = 'round'; ctx.lineWidth = 14; ctx.strokeStyle = K; ctx.strokeText(txt, x, y); ctx.fillText(txt, x, y); };
+      // shop data only: artist, title, label (user 17.12.26: no genre, no shop, no outline, larger).
+      // Monochrome covers: the text inverts against the graphics underneath (difference), so it stays readable without an outline.
       ctx.setTransform(1, 0, 0, 1, 0, 0);
-      ctx.fillStyle = Y; ctx.textBaseline = 'top'; ctx.font = '54px Archivo';
+      if (M.mono) { ctx.globalCompositeOperation = 'difference'; ctx.fillStyle = '#FFFFFF'; } else ctx.fillStyle = Y;
+      ctx.textBaseline = 'top'; ctx.font = '80px Archivo';
       const words = M.artistFull.split(' '); const lines = []; let l = '';
       for (const w of words) { const t2 = l ? l + ' ' + w : w; if (ctx.measureText(t2).width > 960 && l) { lines.push(l); l = w; } else l = t2; }
       if (l) lines.push(l);
-      lines.forEach((ln, k) => say(ln, 60, 1430 + k * 68));
-      const yy = 1430 + lines.length * 68 + 10;
-      ctx.font = 'italic 58px Libre'; say(M.title, 60, yy);
-      ctx.fillStyle = '#D6D6D6'; ctx.font = '32px HankenR'; say(M.labelLine, 60, yy + 90);
-      ctx.fillStyle = Y; ctx.font = '32px HankenB'; say('Available at ' + M.shop, 60, yy + 140);
+      const y0 = 1450 - (lines.length - 1) * 98;
+      lines.forEach((ln, k) => ctx.fillText(ln, 60, y0 + k * 98));
+      const yy = y0 + lines.length * 98 + 6;
+      ctx.font = 'italic 76px Libre'; ctx.fillText(M.title, 60, yy);
+      ctx.font = '44px HankenB'; ctx.fillText(M.label, 60, yy + 120);
+      ctx.globalCompositeOperation = 'source-over';
       return document.getElementById('c').toDataURL('image/png');
     };
   }, { archivo: f64('ArchivoBlack-Regular.ttf'), libre: f64('LibreBaskerville-Italic.ttf'), hb: f64('HankenGrotesk-Bold.ttf'), hr: f64('HankenGrotesk-Regular.ttf'), cover: b64('cover.png'), meta, beats, bands });
