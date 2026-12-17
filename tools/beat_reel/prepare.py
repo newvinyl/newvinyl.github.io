@@ -102,20 +102,15 @@ L = ["none+tile", "bars+row", "rings+hero", "grid+column", "none+tile5", "stripe
 
 
 def slots(beats, off, dur, last, li):
-    """One segment (one track). User 17.12.26: a cut on every beat, the same pace from start to end. No build-up, no
-    landing, no climax: the reel is not a story, the track simply stops (otherwise we falsify the track).
-    li = layout counter across segments."""
-    per = beats[1] - beats[0]
+    """One segment (one track). User 17.12.26: a cut on every beat from start to end, the same pace throughout.
+    No build-up, no climax, no landing: the reel is no story, it simply stops when the time is up, like the preview
+    (otherwise we would falsify the track). li = layout counter across segments."""
     out = [[round(off, 4), "disc+hero", 0]]
-
-    def add(t):
-        nonlocal li
-        out.append([round(off + t, 4), L[li % len(L)], 0])
+    for b in beats[1:]:
+        if b >= dur:
+            break
+        out.append([round(off + b, 4), L[li % len(L)], 0])
         li += 1
-    t = beats[0] + per
-    while t < dur - 0.05:
-        add(t)
-        t += per
     return out, li
 
 
