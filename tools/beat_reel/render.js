@@ -140,11 +140,12 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
         for (let j = 0; j < 24; j++) { const y = VP.y + (H - VP.y) * Math.pow(q, j - f); if (y > H || y < 0) continue; line(0, y, W, y); }
         const CS2 = 5 * U, FX = side > 0 ? U : W - U - CS2, FY = 6 * U;
         const n = Math.round(3 + 4 * p);
-        for (let k = n; k >= 0; k--) {
+        for (let k = n; k >= 1; k--) {     // the copies behind step forward; the front cover stays (never into the text)
           const s = Math.pow(q, k - f), size = CS2 * s;
           const cx = VP.x + (FX + CS2 / 2 - VP.x) * s, cy = VP.y + (FY + CS2 / 2 - VP.y) * s;
           cover(cx - size / 2, cy - size / 2, size);
         }
+        cover(FX, FY, CS2);
       },
       bands(st, p, si) {          // vertical bands (round: rings) shifting per beat; covers ride in two bands
         const local = st.local;
