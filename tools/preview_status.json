@@ -128,11 +128,11 @@
    "none": 3
   }
  },
- "pages_checked": 25,
- "new_from_shop_pages": 14,
- "copied_from_other_shop": 12,
+ "pages_checked": 0,
+ "new_from_shop_pages": 0,
+ "copied_from_other_shop": 0,
  "broken_clips_removed": 2,
- "clips_verified": 16241,
+ "clips_verified": 16216,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -151,12 +151,12 @@
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 1992,
+   "clips": 1989,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1619,
+   "clips": 1607,
    "failed": 0,
    "sample": []
   },
@@ -203,15 +203,15 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 3058,
+   "clips": 3051,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
    ]
   },
   "www.betinos.com": {
-   "clips": 52,
-   "failed": 46,
+   "clips": 49,
+   "failed": 43,
    "sample": [
     "https://www.betinos.com/sites/default/files/1_1_C.A.R. - Sunshine.mp3",
     "https://www.betinos.com/sites/default/files/1_2_C.A.R. - Step Outside.mp3",
