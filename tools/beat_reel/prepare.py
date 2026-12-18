@@ -113,6 +113,27 @@ def palette(im, mode=None):
     return {"bg": hex_(dark), "fg": hex_(light), "mono": bool(mono)}
 
 
+def shape_of(im):
+    """'round' when the picture is a disc (record/label photo): the four corners share one colour that is almost absent
+    inside the inscribed circle. Otherwise 'square' (user 18.12.26: angular cover = only angular graphics)."""
+    a = np.asarray(im.convert("RGB").resize((100, 100)), float)
+    yy, xx = np.mgrid[0:100, 0:100]
+    r = np.hypot(xx - 49.5, yy - 49.5) / 100
+    corners = np.concatenate([a[:8, :8].reshape(-1, 3), a[:8, -8:].reshape(-1, 3), a[-8:, :8].reshape(-1, 3), a[-8:, -8:].reshape(-1, 3)])
+    if corners.std(0).max() > 18:
+        return "square"
+    cc = corners.mean(0)
+    near = np.linalg.norm(a - cc, axis=2) < 30
+    inside, outside = near[r < 0.43].mean(), near[r > 0.53].mean()
+    th = np.arctan2(yy - 49.5, xx - 49.5)
+    ring = (r > 0.36) & (r < 0.5)
+    fa = near[ring & (np.abs(np.sin(2 * th)) < 0.38)].mean()     # towards the edge midpoints
+    fd = near[ring & (np.abs(np.cos(2 * th)) < 0.38)].mean()     # towards the corners
+    if abs(fa - fd) > 0.3:                                       # a framed square, not a disc
+        return "square"
+    return "round" if inside < 0.12 and outside > 0.85 else "square"
+
+
 L = ["none+tile", "bars+row", "rings+hero", "grid+column", "none+tile5", "stripes+strips", "frame+hero", "disc+cross",
      "none+diag", "bars+strips", "rings+row", "grid+cross", "stripes+diag", "none+tile5", "bars+column", "disc+strips"]
 
@@ -176,9 +197,10 @@ def main():
     meta = {"duration": total, "artistFull": it["a"], "title": it["t"], "label": it.get("l") or "", "shop": req["shop"],
             "slots": all_slots}
     meta.update(palette(im, req.get("colors")))
+    meta["shape"] = req.get("shape") or shape_of(im)
     json.dump(meta, open(os.path.join(work, "meta.json"), "w"), ensure_ascii=False)
     print(json.dumps({"name": req["name"], "duration": total, "segments": info, "cover_px": sq,
-                      "bg": meta["bg"], "fg": meta["fg"], "mono": meta["mono"]}))
+                      "bg": meta["bg"], "fg": meta["fg"], "mono": meta["mono"], "shape": meta["shape"]}))
 
 
 if __name__ == "__main__":
