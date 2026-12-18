@@ -9,6 +9,7 @@ Die interaktive Seite überschreibt die statische Liste beim Laden; Besucher seh
 Aufruf im Repo-Ordner:  python3 tools/build_static.py
 """
 import urllib.parse
+import unicodedata
 import json, re, os, html, unicodedata, datetime
 from zoneinfo import ZoneInfo
 import sys
@@ -70,6 +71,17 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-top:14px;font-si
 h1 small{font-family:"Libre Baskerville",Georgia,serif;font-style:italic}
 .crumbs,.meta,.tags a,h2,td .w,ol li b,.grid i,footer,.best td.p::before{font-family:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif}
 """
+
+def nkey(a, t):
+    """not_ours key without edition details (user 18.12.26): lower case, no accents, no (…)/[…] parts,
+    no trailing " - Green Vinyl / 180g / Repress …", only letters and digits. So "Call !t A Rem!x (Purple Vinyl)"
+    matches the blocked "Call !t A Rem!x" from another shop."""
+    def n(s):
+        s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
+        s = re.sub(r"\(.*?\)|\[.*?\]", " ", s)
+        s = re.sub(r"\s[-\u2013]\s[^-\u2013]*\b(vinyl|repress|reissue|remaster(ed)?|edition|180g|colou?red|limited|gatefold)\b.*$", " ", s)
+        return re.sub(r"[^a-z0-9]+", "", s)
+    return n(a) + "|" + n(t)
 
 def blocked_artist(a, names):
     """True if the artist (or one name of a split / collab) is in not_ours.json "artists" (user rule 06.12.26)"""
@@ -206,6 +218,7 @@ def main():
         no = []
     no_urls = {x.get("url") for x in no}
     no_keys = {x.get("key") for x in no}
+    no_nkeys = {nkey(*x["key"].split("|", 1)) for x in no if "|" in (x.get("key") or "")}
     try:   # artists we never list (big names, user 06.12.26)
         no_art = {x["name"].lower() for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "not_ours.json"), encoding="utf-8")).get("artists", [])}
     except Exception:
@@ -215,6 +228,7 @@ def main():
     for S in data.get("shops", []):
         keep = [i for i in S.get("items", []) if i.get("url") not in no_urls
                 and ("%s|%s" % (i.get("a", ""), i.get("t", ""))).lower() not in no_keys
+                and nkey(i.get("a"), i.get("t")) not in no_nkeys
                 and not blocked_artist(i.get("a"), no_art)]
         gone += [(i.get("a", ""), i.get("t", "")) for i in S.get("items", []) if i not in keep]
         removed += len(S.get("items", [])) - len(keep)

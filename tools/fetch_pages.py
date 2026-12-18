@@ -5,6 +5,7 @@ Grund: die geplante Claude-Aufgabe darf Shop-Seiten nicht selbst abrufen (WebFet
 Adressen aus Benutzernachrichten zu). Sie liest stattdessen diese Dateien.
 Ausgabe: <OUT>/pages/*.txt, <OUT>/pages/index.json"""
 import datetime as dt, html.parser, json, os, re, sys, time, urllib.parse, urllib.request
+import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 OUT = sys.argv[1] if len(sys.argv) > 1 else "out"
@@ -118,6 +119,17 @@ class Compact(html.parser.HTMLParser):
         t = re.sub(r"[ \t]+", " ", t)
         return re.sub(r"\n\s*\n+", "\n", t).strip()
 
+def nkey(a, t):
+    """not_ours key without edition details (user 18.12.26): lower case, no accents, no (…)/[…] parts,
+    no trailing " - Green Vinyl / 180g / Repress …", only letters and digits. So "Call !t A Rem!x (Purple Vinyl)"
+    matches the blocked "Call !t A Rem!x" from another shop."""
+    def n(s):
+        s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
+        s = re.sub(r"\(.*?\)|\[.*?\]", " ", s)
+        s = re.sub(r"\s[-\u2013]\s[^-\u2013]*\b(vinyl|repress|reissue|remaster(ed)?|edition|180g|colou?red|limited|gatefold)\b.*$", " ", s)
+        return re.sub(r"[^a-z0-9]+", "", s)
+    return n(a) + "|" + n(t)
+
 def blocked_artist(a, names):
     """True if the artist (or one name of a split / collab) is in not_ours.json "artists" (user rule 06.12.26)"""
     a = (a or "").lower().strip()
@@ -141,6 +153,7 @@ def shop_feeds(pdir):
         no = []
     no_urls = {x.get("url") for x in no}
     no_keys = {x.get("key") for x in no}
+    no_nkeys = {nkey(*x["key"].split("|", 1)) for x in no if "|" in (x.get("key") or "")}
     try:   # artists we never list (big names, user 06.12.26)
         no_art = {x["name"].lower() for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "not_ours.json"), encoding="utf-8")).get("artists", [])}
     except Exception:
@@ -151,6 +164,7 @@ def shop_feeds(pdir):
             # no pre-orders / pre-sales (user, 28.11.26): they come in once the shop lists them as available
             items = [i for i in fn(fetch) if i.get("st") != "pre" and i.get("url") not in no_urls
                      and ("%s|%s" % (i.get("a", ""), i.get("t", ""))).lower() not in no_keys
+                     and nkey(i.get("a"), i.get("t")) not in no_nkeys
                      and not blocked_artist(i.get("a"), no_art)]
             json.dump({"fetched": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ"), "shop": shop, "items": items},
                       open(os.path.join(idir, fid + ".json"), "w"), indent=1, ensure_ascii=False)
