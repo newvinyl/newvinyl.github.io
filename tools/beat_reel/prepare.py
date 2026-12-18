@@ -108,14 +108,76 @@ def palette(im, mode=None):
         code = q[:, 0] * 64 + q[:, 1] * 8 + q[:, 2]
         win = np.bincount(code, minlength=512).argmax()
         main = c[code == win].mean(0)
-        ml = float(main @ np.array([0.2126, 0.7152, 0.0722]))
-        lt = px[lum >= np.percentile(lum, 95)].mean(0)
-        bg = dark if ml >= 0.35 else lt
-        bl = float(bg @ np.array([0.2126, 0.7152, 0.0722]))
-        if abs(ml - bl) < 0.25:                   # too close: plain black or white behind the main colour
-            bg = np.zeros(3) if ml >= 0.5 else np.ones(3)
+        L = np.array([0.2126, 0.7152, 0.0722])
+        ml = float(main @ L)
+        # Background (user 18.12.26: never white): the next cover colour by area that is not near-white and clearly
+        # differs from the main colour (Nu Groove: black sleeve, mint label -> black graphics on mint).
+        counts = np.bincount(code, minlength=512)
+        bg = None
+        for need in (0.25, 0.0):                  # a real colour first, anti-aliased greys only when there is none
+          if bg is not None:
+            break
+          for b_ in np.argsort(-counts):
+              if counts[b_] < 0.004 * len(code):
+                  break
+              if b_ == win:
+                  continue
+              col = c[code == b_].mean(0)
+              mx_, mn_ = col.max(), col.min()
+              sat_ = (mx_ - mn_) / max(mx_, 1e-6)
+              if sat_ < need or (float(col @ L) > 0.85 and sat_ < 0.15):
+                  continue
+              if abs(float(col @ L) - ml) >= 0.25 and np.linalg.norm(col - main) > 0.35:
+                  bg = col
+                  break
+        if bg is None:                            # no usable second colour: a deep tone of the main colour, or near-black
+            bg = main * 0.35 if ml >= 0.45 else np.array([0.08, 0.08, 0.08])
+            if abs(float(bg @ L) - ml) < 0.25:
+                bg = np.array([0.08, 0.08, 0.08]) if ml >= 0.4 else np.array([0.45, 0.45, 0.45])
         return {"bg": hex_(bg), "fg": hex_(main), "mono": bool(mono), "colors": "main"}
     return {"bg": hex_(dark), "fg": hex_(light), "mono": bool(mono)}
+
+
+def cut_out(im):
+    """User 18.12.26: cut the cover out of the shop picture - no white border, no drop shadow, the artwork itself stays
+    unchanged. The border is the colour of the four corners; covers are square, a shadow only lengthens one side, so the
+    square is anchored at the top left of the content box. Nothing is cut when no clear border exists."""
+    a = np.asarray(im.convert("RGB"), float)
+    h, w = a.shape[:2]
+    k = max(4, min(h, w) // 50)
+    corners = np.concatenate([a[:k, :k].reshape(-1, 3), a[:k, -k:].reshape(-1, 3), a[-k:, :k].reshape(-1, 3), a[-k:, -k:].reshape(-1, 3)])
+    if corners.std(0).max() > 12:
+        return im
+    diff = np.linalg.norm(a - np.median(corners, 0), axis=2) > 60
+    rows, cols = diff.mean(1), diff.mean(0)
+    ry = np.where(rows > 0.5 * rows.max())[0]
+    cx = np.where(cols > 0.5 * cols.max())[0]
+    if not len(ry) or not len(cx):
+        return im
+    y0, y1, x0, x1 = ry[0], ry[-1] + 1, cx[0], cx[-1] + 1
+    # the real edge of the sleeve: the sharpest step in mean colour within the outer 8 % (drops shadow and seams)
+    def edge(lines, from_end):
+        n = len(lines)
+        band = max(3, int(n * 0.08))
+        mean = lines.mean(1)
+        idx = range(n - band, n - 1) if from_end else range(0, band)
+        best, at = 0, None
+        for i in idx:
+            j = np.linalg.norm(mean[i + 1] - mean[i])
+            if j > best:
+                best, at = j, i
+        if best < 25 or at is None:
+            return n if from_end else 0
+        return at + 1 if not from_end else at + 1
+    box = a[y0:y1, x0:x1]
+    t, b_ = edge(box, False), edge(box, True)
+    l_, r_ = edge(box.transpose(1, 0, 2), False), edge(box.transpose(1, 0, 2), True)
+    y0, y1, x0, x1 = y0 + t, y0 + b_, x0 + l_, x0 + r_
+    side = min(y1 - y0, x1 - x0)
+    if side < 0.5 * min(h, w) or side > 0.985 * min(h, w):
+        return im
+    m = max(1, side // 200)                    # a hair inside, no light seam
+    return im.crop((x0 + m, y0 + m, x0 + side - m, y0 + side - m))
 
 
 def shape_of(im):
@@ -165,6 +227,9 @@ def main():
     im = Image.open(io.BytesIO(fetch(cover_url))).convert("RGB")
     sq = min(im.size)
     im = im.crop(((im.width - sq) // 2, (im.height - sq) // 2, (im.width + sq) // 2, (im.height + sq) // 2))
+    if req.get("cut", True):
+        im = cut_out(im)
+        sq = min(im.size)
     if sq < 300:
         raise SystemExit("cover too small: %d px" % sq)
     im.save(os.path.join(work, "cover.png"))
