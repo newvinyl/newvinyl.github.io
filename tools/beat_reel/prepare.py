@@ -3,7 +3,7 @@
 Usage: python3 tools/beat_reel/prepare.py <workdir> <index>
 Reads reel <index> of tools/beat_reel/request.json {"reels": [...]}, each:
   {"name": release asset name, "key": "artist|title" (as in releases.json, lower case), "shop": "Yoyaku",
-   "cover": optional hi-res URL of the same picture,
+   "cover": optional hi-res URL of the same picture, "colors": "main" = graphics in the cover's main colour (18.12.26),
    "segments": [{"audio": preview URL, "start": seconds into the preview, "dur": seconds}, ...]}
 One segment = one track; each is measured for its own beat, cuts build up per track.
 Artist, title, label line and shop come from releases.json (shop spelling, nothing invented).
@@ -78,7 +78,7 @@ def bands_for(wav, sr, dur):
     return np.round(a, 3).tolist()
 
 
-def palette(im):
+def palette(im, mode=None):
     """Colours from the cover (user 17.12.26): background = its dark tone, graphics = its light tone, or its strongest
     colour when the cover is colourful. mono = the cover is (nearly) black and white."""
     a = np.asarray(im.convert("RGB").resize((120, 120)), float) / 255
@@ -94,6 +94,21 @@ def palette(im):
     else:
         strong = px[(sat >= np.percentile(sat, 85)) & (lum > 0.25)]
         light = strong.mean(0) if len(strong) else px[lum >= np.percentile(lum, 95)].mean(0)
+    if mode == "main":
+        # User 18.12.26: the animation has the cover's main colour = the most frequent colour (coarse 4-bit-per-channel
+        # bins, averaged inside the winning bin). Background = the cover's dark tone, or its light tone when the main
+        # colour is itself dark, so the graphics always stand off.
+        q = np.floor(px * 7.999).astype(int)
+        code = q[:, 0] * 64 + q[:, 1] * 8 + q[:, 2]
+        win = np.bincount(code, minlength=512).argmax()
+        main = px[code == win].mean(0)
+        ml = float(main @ np.array([0.2126, 0.7152, 0.0722]))
+        lt = px[lum >= np.percentile(lum, 95)].mean(0)
+        bg = dark if ml >= 0.35 else lt
+        bl = float(bg @ np.array([0.2126, 0.7152, 0.0722]))
+        if abs(ml - bl) < 0.25:                   # too close: plain black or white behind the main colour
+            bg = np.zeros(3) if ml >= 0.5 else np.ones(3)
+        return {"bg": hex_(bg), "fg": hex_(main), "mono": bool(mono), "colors": "main"}
     return {"bg": hex_(dark), "fg": hex_(light), "mono": bool(mono)}
 
 
@@ -159,7 +174,7 @@ def main():
     json.dump(bands, open(os.path.join(work, "bands.json"), "w"))
     meta = {"duration": total, "artistFull": it["a"], "title": it["t"], "label": it.get("l") or "", "shop": req["shop"],
             "slots": all_slots}
-    meta.update(palette(im))
+    meta.update(palette(im, req.get("colors")))
     json.dump(meta, open(os.path.join(work, "meta.json"), "w"), ensure_ascii=False)
     print(json.dumps({"name": req["name"], "duration": total, "segments": info, "cover_px": sq,
                       "bg": meta["bg"], "fg": meta["fg"], "mono": meta["mono"]}))

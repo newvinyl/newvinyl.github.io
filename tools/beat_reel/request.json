@@ -1,15 +1,20 @@
 {
  "reels": [
   {
-   "name": "beat-reel-261217-alexis-cabrera-20s",
-   "key": "alexis cabrera|lust ep",
-   "shop": "Yoyaku",
-   "cover": "https://yoyaku.io/wp-content/uploads/2026/12/SKSS002.jpg",
+   "name": "beat-reel-261218-jovonn-30s",
+   "key": "jovonn|syndicate deep ep",
+   "shop": "Vinyl Underground",
+   "colors": "main",
    "segments": [
     {
-     "audio": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/SKSS002_1.mp3",
+     "audio": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/NG172_A_1.mp3",
      "start": 0,
-     "dur": 20
+     "dur": 15
+    },
+    {
+     "audio": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/NG172_A_2.mp3",
+     "start": 0,
+     "dur": 15
     }
    ]
   }
