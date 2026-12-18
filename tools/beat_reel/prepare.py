@@ -49,6 +49,11 @@ def beats_and_bands(wav, sr, dur):
     lags = np.arange(len(ac)) * hop / sr
     m = (lags > 60 / 180) & (lags < 60 / 80)
     per = float(lags[m][np.argmax(ac[m])])
+    # Dance music sits at 100-140 bpm; the autocorrelation often peaks at 3/2 or 1/2 of the beat (18.12.26: Jovonn
+    # read as 82 bpm instead of 123). Prefer a clear peak inside 100-140 bpm.
+    m2 = (lags > 60 / 140) & (lags < 60 / 100)
+    if m2.any() and ac[m2].max() >= 0.6 * ac[m].max():
+        per = float(lags[m2][np.argmax(ac[m2])])
     best = None
     for off in np.arange(0, per, 0.005):
         idx = (np.arange(off, dur, per) * sr / hop).astype(int)
