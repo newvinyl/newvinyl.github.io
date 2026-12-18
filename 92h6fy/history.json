@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-18",
+  "keys": [
+   "lance desardi|jazz salad",
+   "debbie gibson|one step ahead",
+   "doug willis|crystal lover ep"
+  ],
+  "titles": [
+   "Lance DeSARDI – Jazz Salad",
+   "Debbie Gibson – One Step Ahead",
+   "Doug Willis – Crystal Lover EP"
+  ],
+  "shops": [
+   "Vinyl Underground",
+   "Syncrophone",
+   "Bordello A Parigi"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261218.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 14,
+  "reels": [],
+  "reel": {
+   "key": "",
+   "title": "(none)",
+   "video": "",
+   "v": 23
+  }
+ },
+ {
   "date": "2026-12-17",
   "keys": [
    "edward|streams of time ep",
@@ -2927,36 +2957,5 @@
   "reel_tried": [
    "elements of life featuring lisa fischer|soar"
   ]
- },
- {
-  "date": "2026-10-19",
-  "keys": [
-   "the vernon spring|a plane over woods (5th anniversary edition)",
-   "various|quince",
-   "s.o.n.s|time echoes - (one per person)"
-  ],
-  "titles": [
-   "The VERNON SPRING – A Plane Over Woods (5th Anniversary Edition)",
-   "VARIOUS – Quince",
-   "S.O.N.S – Time Echoes - (One Per Person)"
-  ],
-  "shops": [
-   "Juno",
-   "Juno",
-   "Redeye"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261019.mp4",
-  "looks": [
-   "flat black"
-  ],
-  "dv": 5,
-  "reel": {
-   "key": "johan agebjörn & friends|casablanca night vol. 2 lp",
-   "title": "Johan Agebjörn & Friends – Casablanca Night Vol. 2 LP",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261019.mp4",
-   "look": "graphic cover · background echo · alive: accent+sweep+wobble+parallax · melt: illusion · type BK-Y",
-   "v": 18,
-   "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261019.jpg"
-  }
  }
 ]
