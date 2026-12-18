@@ -11503,7 +11503,7 @@
      "g": "Minimal Techno",
      "m": "2026-11",
      "first_seen": "2026-11-13",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "JK Flesh & Orphx",
@@ -17652,7 +17652,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-05",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "A.k.Adrix",
@@ -17729,7 +17729,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-05",
-     "st": "out"
+     "st": "in"
     },
     {
      "a": "Mruda & Kontinum",
@@ -20378,7 +20378,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Till Yawuh",
@@ -20408,7 +20409,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "HAL & Perm",
@@ -20448,7 +20450,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Beatrice M. & Theorist",
@@ -20473,7 +20476,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Dino Sabatini & Luigi Tozzi",
@@ -20528,7 +20532,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "L.D.F. & Byron the Aquarius",
@@ -20563,7 +20568,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Various Artists",
@@ -20593,7 +20599,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Skudge",
@@ -20628,7 +20635,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     }
    ],
    "country": "DE"
@@ -153092,7 +153100,7 @@
        "u": "https://sounds.redeyerecords.co.uk/192073e.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "g": "House",
      "m": "2026-11",
      "first_seen": "2026-11-10",
@@ -153405,7 +153413,7 @@
        "u": "https://sounds.redeyerecords.co.uk/192707f.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "g": "Techno",
      "m": "2026-11",
      "first_seen": "2026-11-10",
@@ -154003,7 +154011,7 @@
        "u": "https://www.juno.co.uk/MP3/SF1174561-01-04-03.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "g": "House",
      "m": "2026-11",
      "first_seen": "2026-11-11",
@@ -156353,7 +156361,7 @@
        "u": "https://www.juno.co.uk/MP3/SF1178934-01-04-03.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "tl": [
       {
        "s": "",
@@ -157246,7 +157254,7 @@
        "u": "https://sounds.redeyerecords.co.uk/800643d.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "g": "House",
      "tl": [
       {
@@ -157959,7 +157967,7 @@
        "u": "https://clone.nl/platen/mp3/84864/4%20Schmutzig%20Personality.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "g": "Electro",
      "tl": [
       {
@@ -162625,7 +162633,7 @@
        "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/S2S001_4.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "m": "2026-11",
      "first_seen": "2026-11-22",
      "tl": [
@@ -171035,7 +171043,7 @@
        "u": "https://sounds.redeyerecords.co.uk/193466d.mp3"
       }
      ],
-     "st": "pre",
+     "st": "out",
      "d": "7 Dec",
      "m": "2026-11",
      "first_seen": "2026-11-06",
@@ -173458,7 +173466,7 @@
        "u": "https://sounds.redeyerecords.co.uk/159161h.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-11",
      "first_seen": "2026-11-08",
      "tl": [
@@ -175286,7 +175294,7 @@
        "u": "https://sounds.redeyerecords.co.uk/174041d.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "d": "Exp. 8 Jan",
      "g": "Techno",
      "m": "2026-11",
@@ -175361,7 +175369,7 @@
        "u": "https://sounds.redeyerecords.co.uk/193554h.mp3"
       }
      ],
-     "st": "pre",
+     "st": "out",
      "d": "Exp. 1 Dec",
      "g": "Electro",
      "m": "2026-11",
@@ -176687,7 +176695,7 @@
        "u": "https://sounds.redeyerecords.co.uk/179086b.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "tl": [
       {
        "s": "A1",
@@ -178844,7 +178852,7 @@
        "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/4_Torus_XXXII_Vrils_2026_Rework.mp3"
       }
      ],
-     "st": "pre",
+     "st": "out",
      "tl": [
       {
        "s": "",
@@ -179022,7 +179030,7 @@
        "u": "https://media.hardwax.com/audio/40025_03.mp3"
       }
      ],
-     "st": "pre",
+     "st": "out",
      "d": "Exp. 4 Dec",
      "g": "Tech House",
      "m": "2026-11",
@@ -180270,7 +180278,7 @@
        "u": "https://sounds.redeyerecords.co.uk/193662d.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "g": "Techno",
      "tl": [
       {
@@ -180644,7 +180652,7 @@
        "u": "https://sounds.redeyerecords.co.uk/193646c.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "g": "Techno",
      "tl": [
       {
@@ -183565,7 +183573,7 @@
      "url": "https://www.redeyerecords.co.uk/vinyl/197552-vstr002-jake-childs-then-and-now/",
      "cover": "https://www.redeyerecords.co.uk/imagery/190099-2.jpg",
      "g": "House",
-     "st": "pre",
+     "st": "out",
      "tr": [
       {
        "s": "A1",
@@ -183763,7 +183771,7 @@
      "url": "https://www.redeyerecords.co.uk/vinyl/203235-lnoe204v-lloyd-barwood-incipit-ep/",
      "cover": "https://www.redeyerecords.co.uk/imagery/193732-2.jpg",
      "g": "House",
-     "st": "out",
+     "st": "in",
      "tr": [
       {
        "s": "",
@@ -183871,7 +183879,7 @@
      "url": "https://www.redeyerecords.co.uk/vinyl/203238-tool1443-mark-knight-cristoph-yebisah/",
      "cover": "https://www.redeyerecords.co.uk/imagery/193735-2.jpg",
      "g": "House",
-     "st": "pre",
+     "st": "out",
      "tr": [
       {
        "s": "",
@@ -184540,7 +184548,7 @@
      "url": "https://www.redeyerecords.co.uk/vinyl/203223-mslp022-various-artists-dub-meets-techno-v-2/",
      "cover": "https://www.redeyerecords.co.uk/imagery/193723-2.jpg",
      "g": "Techno",
-     "st": "in",
+     "st": "out",
      "tr": [
       {
        "s": "",
@@ -189053,7 +189061,7 @@
       }
      ],
      "d": "Exp. 27 Nov",
-     "st": "out",
+     "st": "in",
      "tl": [
       {
        "s": "A1",
@@ -189360,7 +189368,7 @@
       }
      ],
      "d": "Exp. 27 Nov",
-     "st": "out",
+     "st": "in",
      "tl": [
       {
        "s": "",
@@ -190579,7 +190587,7 @@
        "u": "https://sounds.redeyerecords.co.uk/171435d.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "g": "House",
      "tl": [
       {
@@ -192084,7 +192092,7 @@
        "u": "https://sounds.redeyerecords.co.uk/800859i.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "g": "Techno",
      "tl": [
       {
@@ -192247,7 +192255,7 @@
        "u": "https://sounds.redeyerecords.co.uk/185894e.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "g": "Techno",
      "tl": [
       {
@@ -199131,7 +199139,7 @@
      "g": "Techno",
      "url": "https://www.redeyerecords.co.uk/vinyl/200707-tncd010-podolskyi-controlled-warp-ep/",
      "cover": "https://www.redeyerecords.co.uk/imagery/192121-2.jpg",
-     "st": "out",
+     "st": "in",
      "tr": [
       {
        "s": "",
@@ -205933,7 +205941,7 @@
        "u": "https://sounds.redeyerecords.co.uk/194099d.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-18",
      "tl": [
@@ -206266,7 +206274,7 @@
        "u": "https://sounds.redeyerecords.co.uk/185665d.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-18",
      "tl": [
@@ -217033,7 +217041,7 @@
        "u": "https://clone.nl/platen/mp3/84224/2%20Rhythm%20Plus.mp3"
       }
      ],
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Frits Wentink",
@@ -222519,7 +222527,7 @@
      ],
      "m": "2026-11",
      "first_seen": "2026-11-17",
-     "st": "pre",
+     "st": "out",
      "gk": "satoshitomiiestekke|sorare"
     },
     {
@@ -226517,7 +226525,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-02",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Funk D'Void presents Francois Dubois",
@@ -229272,7 +229280,7 @@
      "g": "Breakbeat / Tech House",
      "url": "https://yoyaku.io/release/arkajo-incandescence-aniara36/",
      "cover": "https://yoyaku.io/wp-content/uploads/2026/06/ANIARA36-1-400x400.jpg",
-     "st": "in",
+     "st": "pre",
      "tr": [
       {
        "s": "A1",
@@ -229744,7 +229752,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-11",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "T.C.O.",
@@ -230362,7 +230370,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Bandulu",
@@ -230397,7 +230406,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Ricardo Villalobos",
@@ -230422,7 +230432,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Swayzak",
@@ -230447,7 +230458,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Steve Frisco",
@@ -230487,7 +230499,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Move D",
@@ -230522,7 +230535,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Chlorine",
@@ -230542,7 +230556,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Elise Massoni",
@@ -230577,7 +230592,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     },
     {
      "a": "Elise Massoni",
@@ -230612,7 +230628,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "st": "in"
     }
    ],
    "country": "FR"
@@ -402137,7 +402154,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/11/1_4_Giammarco-Orsini-Bass-Rider-Night-Mix.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-11",
      "first_seen": "2026-11-25",
      "cid": 46095
@@ -402285,7 +402302,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/11/1_2_Skatebard-Lauer-One-Night-In-Geilo.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-11",
      "first_seen": "2026-11-26",
      "cid": 46186
@@ -402721,7 +402738,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/11/1_4_Alex-Barbu-Blobfish.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-11",
      "first_seen": "2026-11-28",
      "cid": 46256
@@ -404352,7 +404369,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/12/COR152_4.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-08",
      "gk": "shonkyjencardini|augustinparis"
@@ -404822,7 +404839,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/12/1_4_Red-Axes-FTS.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-12"
     },
@@ -408056,7 +408073,7 @@
        "u": "https://DL.dropbox.com/scl/fi/5hrezer2isiwzia6eg6bk/1_5_LLL-WT.mp3?rlkey=0wcgfwo7mvmuyes979bf8kq3e&st=aa1346e5&dl=0"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-11",
      "first_seen": "2026-11-18"
     },
