@@ -98,10 +98,11 @@ def palette(im, mode=None):
         # User 18.12.26: the animation has the cover's main colour = the most frequent colour (coarse 4-bit-per-channel
         # bins, averaged inside the winning bin). Background = the cover's dark tone, or its light tone when the main
         # colour is itself dark, so the graphics always stand off.
-        q = np.floor(px * 7.999).astype(int)
+        c = a[12:108, 12:108].reshape(-1, 3)      # inner 80 %: a white shop border or shadow is no cover colour
+        q = np.floor(c * 7.999).astype(int)
         code = q[:, 0] * 64 + q[:, 1] * 8 + q[:, 2]
         win = np.bincount(code, minlength=512).argmax()
-        main = px[code == win].mean(0)
+        main = c[code == win].mean(0)
         ml = float(main @ np.array([0.2126, 0.7152, 0.0722]))
         lt = px[lum >= np.percentile(lum, 95)].mean(0)
         bg = dark if ml >= 0.35 else lt

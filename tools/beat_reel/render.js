@@ -131,7 +131,12 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
       // shop data only: artist, title, label (user 17.12.26: no genre, no shop, no outline, larger).
       // Monochrome covers: the text inverts against the graphics underneath (difference), so it stays readable without an outline.
       ctx.setTransform(1, 0, 0, 1, 0, 0);
-      if (M.mono) { ctx.globalCompositeOperation = 'difference'; ctx.fillStyle = '#FFFFFF'; } else ctx.fillStyle = Y;
+      if (M.colors === 'main') {      // user 18.12.26: text always readable: calm panel in the background colour behind the text
+        ctx.font = '80px Archivo';
+        const nl = Math.max(1, Math.ceil(ctx.measureText(M.artistFull).width / 960));
+        ctx.fillStyle = K; ctx.fillRect(0, 1450 - (nl - 1) * 98 - 50, W, H);
+      }
+      if (M.mono && M.colors !== 'main') { ctx.globalCompositeOperation = 'difference'; ctx.fillStyle = '#FFFFFF'; } else ctx.fillStyle = Y;
       ctx.textBaseline = 'top'; ctx.font = '80px Archivo';
       const words = M.artistFull.split(' '); const lines = []; let l = '';
       for (const w of words) { const t2 = l ? l + ' ' + w : w; if (ctx.measureText(t2).width > 960 && l) { lines.push(l); l = w; } else l = t2; }
