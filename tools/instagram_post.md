@@ -115,6 +115,13 @@ Dann jede Platte allein über die volle Breite (992 px), darunter Artist, Titel 
 **Fresh today: nur markieren, keine Mitautoren/Collabs (Nutzer, 06.12.26).** Shops generell nur markieren, nie als Collab einladen.
 Erster Post im neuen Design: 06.12.26, https://www.instagram.com/reel/Dgm-S08h7GP/
 
+**Platte des Tages als Beat-Reel, Design 4 (Nutzer, 19.12.26: «Geil!»):** `tools/beat_reel/` (`request.json` → Action «Beat reel»,
+Release `beat-reel`). Die Animation entsteht aus dem Cover: Start auf dem ausgeschnittenen Cover (`cut_out`, ohne Shop-Rand/Schatten),
+dann lösen sich seine Elemente (Zeilen verschieben sich, gespiegelte Wiederholung, Zoom in Details, eine Zeile wird zu Streifen,
+Drehung 45°/90°), nur in den Cover-Farben (`cover_palette`), Schritte auf dem Beat, alle 8 Beats ein fliessender Übergang (kein harter
+Cut), kein Höhepunkt am Schluss. Ein Track, 30 s. Text klein unten links. Hintergrund nie Weiss. Gepostet als REELS mit
+`collaborators` über `proxy_execute` (Label). Erster Post: Jovonn – Syndicate Deep EP, https://www.instagram.com/reel/DhHUplpME4K/
+
 ## 1. Ist das Video von heute fertig?
 
 - Repo `newvinyl/newvinyl.github.io` (Branch `main`) holen bzw. `git pull`.
