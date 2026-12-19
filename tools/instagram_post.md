@@ -115,6 +115,25 @@ Dann jede Platte allein über die volle Breite (992 px), darunter Artist, Titel 
 **Fresh today: nur markieren, keine Mitautoren/Collabs (Nutzer, 06.12.26).** Shops generell nur markieren, nie als Collab einladen.
 Erster Post im neuen Design: 06.12.26, https://www.instagram.com/reel/Dgm-S08h7GP/
 
+**Beat-Reel Design 5 (Nutzer, 19.12.26) – ersetzt die feste Abfolge von Design 4:** Jede Animation ist einzigartig,
+das Cover gibt die Elemente vor, die Musik die Bewegung. `tools/beat_reel/analyze.py`:
+- **Cover lesen:** Farben, Elemente (Buchstaben, Wörter, Formen, Flächen; bei Fotos Kacheln/Streifen), Charakter
+  typografisch / grafisch / Foto, Symmetrie, Diagonalen, Kreise, Streifen. Jedes Element wird ein Sprite aus den
+  unveränderten Cover-Pixeln. Typografisch → Spiel mit Buchstaben und Farben (Zeilen gleiten, Buchstaben im Raster,
+  Wortstapel, Farbwechsel); grafisch → Formen und Flächen (Kacheln, Orbit, Explosion, Echo, Spiegelung); Foto → Kacheln,
+  Streifen, Mosaik, Details.
+- **Musik lesen:** Stärke und Regelmässigkeit des Kicks → Gefühl `step` (harte Schritte auf dem Beat, starker 4/4-Kick),
+  `bounce` (wippen), `sway` (schwanken, halbes Tempo), `float` (nur schweben). Je stärker der Kick, desto mehr Bewegung
+  (Amplitude + Kick-Hüllkurve schiebt das Bild). Von Hand übersteuerbar: `"feel"` im Request.
+- **Plan:** Abfolge von Szenen (8 oder 16 Beats, fliessende Übergänge), gewichtet nach Cover, Musik, Abwechslung.
+  Nie dieselbe Reihenfolge wie ein früheres Reel (`tools/beat_reel/history.json`, schreibt die Action).
+- **Lernen:** `tools/beat_reel/performance.json` = Insights pro Reel (`{"<name>": {"media_id", "views", "reach",
+  "avg_watch_ms", "shares", "saved"}}`). Beim Posten eines Beat-Reels Name und `media_id` eintragen. Bei jedem täglichen
+  Lauf für Beat-Reels, die mindestens 2 Tage alt sind, `INSTAGRAM_GET_IG_MEDIA_INSIGHTS` (views, reach,
+  ig_reels_avg_watch_time, shares, saved) holen, eintragen, committen. Ab 3 gemessenen Reels bekommen Bewegungen
+  aus gut geschauten Reels mehr Gewicht (`learned_weights`).
+- Vorschau: in der Vorschau Charakter, Gefühl und Szenenfolge nennen (steht in `<name>-meta.json` bzw. im Action-Log).
+
 **Platte des Tages als Beat-Reel, Design 4 (Nutzer, 19.12.26: «Geil!»):** `tools/beat_reel/` (`request.json` → Action «Beat reel»,
 Release `beat-reel`). Die Animation entsteht aus dem Cover: Start auf dem ausgeschnittenen Cover (`cut_out`, ohne Shop-Rand/Schatten),
 dann lösen sich seine Elemente (Zeilen verschieben sich, gespiegelte Wiederholung, Zoom in Details, eine Zeile wird zu Streifen,

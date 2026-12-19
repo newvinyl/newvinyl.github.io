@@ -16,6 +16,8 @@ import sys
 import urllib.request
 
 import numpy as np
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -293,9 +295,20 @@ def main():
     meta.update(palette(im, req.get("colors")))
     meta["shape"] = req.get("shape") or shape_of(im)
     meta["pal"] = req.get("pal") or cover_palette(im)
+    # design 5 (user 19.12.26): read the cover and the track, then plan this reel's own sequence
+    import analyze
+    meta["cover_info"] = analyze.analyze_cover(im, meta["pal"], work)
+    beat_times = [s_[0] for s_ in all_slots]
+    meta["music"] = analyze.analyze_music(np.concatenate(wavs), sr, total, beat_times)
+    if req.get("feel"):
+        meta["music"]["feel"] = req["feel"]
+    meta["plan"] = analyze.plan(meta["cover_info"], meta["music"], req["name"], req["key"], len(beat_times))
     json.dump(meta, open(os.path.join(work, "meta.json"), "w"), ensure_ascii=False)
     print(json.dumps({"name": req["name"], "duration": total, "segments": info, "cover_px": sq,
-                      "bg": meta["bg"], "fg": meta["fg"], "mono": meta["mono"], "shape": meta["shape"]}))
+                      "bg": meta["bg"], "fg": meta["fg"], "mono": meta["mono"], "shape": meta["shape"],
+                      "style": meta["cover_info"]["style"], "feats": meta["cover_info"]["feats"],
+                      "feel": meta["music"]["feel"], "kick": meta["music"]["kick"],
+                      "plan": [(p["move"], p["beats"], p["feel"]) for p in meta["plan"]]}))
 
 
 if __name__ == "__main__":
