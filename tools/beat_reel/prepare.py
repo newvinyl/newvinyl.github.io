@@ -180,6 +180,30 @@ def cut_out(im):
     return im.crop((x0 + m, y0 + m, x0 + side - m, y0 + side - m))
 
 
+def cover_palette(im, k=None):
+    """The cover's own colours (user 19.12.26: the animation is built from the cover's elements): the most frequent
+    clearly different colours of the cut-out cover (coarse bins, anti-aliased in-between tones merged away).
+    3 colours, a 4th when it holds a clear share. Sorted by area, largest first."""
+    a = np.asarray(im.convert("RGB").resize((300, 300), Image.NEAREST), float).reshape(-1, 3) / 255
+    q = np.floor(a * 7.999).astype(int)
+    code = q[:, 0] * 64 + q[:, 1] * 8 + q[:, 2]
+    cnt = np.bincount(code, minlength=512)
+    cols, shares = [], []
+    for b in np.argsort(-cnt):
+        if cnt[b] < 0.01 * len(a):
+            break
+        col = a[code == b].mean(0)
+        if all(np.linalg.norm(col - c) > 0.3 for c in cols):
+            cols.append(col); shares.append(cnt[b] / len(a))
+        if len(cols) == (k or 4):
+            break
+    if len(cols) == 4 and shares[3] < 0.04:
+        cols = cols[:3]
+    while len(cols) < 2:
+        cols.append(1 - cols[0])
+    hex_ = lambda v: "#%02X%02X%02X" % tuple(int(round(x * 255)) for x in np.clip(v, 0, 1))
+    return [hex_(v) for v in cols]
+
 def shape_of(im):
     """'round' when the picture is a disc (record/label photo): the four corners share one colour that is almost absent
     inside the inscribed circle. Otherwise 'square' (user 18.12.26: angular cover = only angular graphics)."""
@@ -268,6 +292,7 @@ def main():
             "slots": all_slots}
     meta.update(palette(im, req.get("colors")))
     meta["shape"] = req.get("shape") or shape_of(im)
+    meta["pal"] = req.get("pal") or cover_palette(im)
     json.dump(meta, open(os.path.join(work, "meta.json"), "w"), ensure_ascii=False)
     print(json.dumps({"name": req["name"], "duration": total, "segments": info, "cover_px": sq,
                       "bg": meta["bg"], "fg": meta["fg"], "mono": meta["mono"], "shape": meta["shape"]}))
