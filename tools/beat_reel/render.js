@@ -41,11 +41,13 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
     const per = BT.length > 2 ? (BT[BT.length - 1] - BT[0]) / (BT.length - 1) : 0.5;
     const ease = (x) => { x = Math.max(0, Math.min(1, x)); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
     // scenes: new scene at every track start and after 8 beats (user 18.12.26: change twice as fast)
-    const ORDER = ['grid', 'tunnel', 'bands'], SCENE_BEATS = 8;   // depth stack removed (user 19.12.26: «gefällt mir nicht, raus»)
+    // design 3 (user 19.12.26): radical, fast, geometric, linear; the cover carries it (size, rotation); patterns, contrast,
+    // short fast cuts every 2 beats. Depth stack removed («gefällt mir nicht, raus»).
+    const ORDER = ['giant', 'tile45', 'spin', 'droste', 'checker', 'rays', 'bars', 'diamond'], SCENE_BEATS = 2;
     const scenes = []; let inSeg = 0;
     SL.forEach((s, i) => {
       const segStart = s[1] === 'disc+hero';
-      if (i === 0 || segStart || inSeg >= SCENE_BEATS) { scenes.push({ t: s[0], b: i, kind: ORDER[scenes.length % ORDER.length] }); inSeg = 0; }
+      if (i === 0 || segStart || inSeg >= SCENE_BEATS) { scenes.push({ t: s[0], b: i, kind: ORDER[(scenes.length * 3) % ORDER.length] }); inSeg = 0; }
       inSeg++;
     });
     const clock = (t) => {
@@ -54,7 +56,7 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
       const u = (t - BT[i]) / Math.max(0.05, nxt - BT[i]);
       let si = 0; for (let k = 0; k < scenes.length; k++) if (t >= scenes[k].t) si = k;
       const sc = scenes[si];
-      return { sc, si, beat: i - sc.b, e: ease(u / 0.45), local: (i - sc.b) + ease(u / 0.45) };   // move, then rest
+      return { sc, si, beat: i - sc.b, e: ease(u / 0.3), local: (i - sc.b) + ease(u / 0.3) };   // snap on the beat, then hold
     };
     const build = (t) => 0.35 + 0.65 * Math.min(1, t / (0.6 * DUR));   // gentle build-up, plateau from 60 %
 
@@ -81,7 +83,7 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
     for (let k = 0; k + 1 < HOLES.length; k++) HOLES[k][3] = Math.max(HOLES[k][3], HOLES[k + 1][1] - HOLES[k][1]);
     const keepClear = () => { ctx.beginPath(); ctx.rect(0, 0, W, H); HOLES.forEach(([x, y, w, h]) => ctx.rect(x + w, y, -w, h)); ctx.clip('evenodd'); };
     const text = () => {
-      ctx.fillStyle = Y; ctx.textBaseline = 'top';
+      ctx.fillStyle = FG; ctx.textBaseline = 'top';
       TL.forEach(([f, t2, x, y]) => { ctx.font = f; ctx.fillText(t2, x, y); });
     };
     const ROWS = 12;    // the graphics' cover positions stay above the text (rows 0..11 of 16)
@@ -89,97 +91,75 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
     const fillTop = (fn) => { ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, FILL_MAX); ctx.clip(); fn(); ctx.restore(); };
 
     // ---- scenes -----------------------------------------------------------------------------------------------
+    let BG = K, FG = Y;          // swapped on every third cut: contrast
+    const rot = (cx, cy, a, fn) => { ctx.save(); ctx.translate(cx, cy); ctx.rotate(a); fn(); ctx.restore(); };
+    const coverAt = (cx, cy, size, a) => rot(cx, cy, a || 0, () => ctx.drawImage(img, -size / 2, -size / 2, size, size));
+    const deg = Math.PI / 180;
     const S = {
-      grid(st, p, si) {           // module grid; solid cells drift; the cover (4 x 4 modules) walks one module per beat
-        const local = st.local;
-        if (!ROUND) { ctx.lineWidth = 2; for (let x = 0; x <= W; x += U) line(x, 0, x, H); for (let y = 0; y <= H; y += U) line(0, y, W, y); }
-        const r = rng(17 + si * 31), n = Math.round(8 + 14 * p), cells = [];
-        while (cells.length < 22) { const c = Math.floor(r() * 9), rw = Math.floor(r() * 16); if (!cells.some(q => q[0] === c && q[1] === rw)) cells.push([c, rw, r() < 0.5 ? 1 : -1]); }
-        fillTop(() => cells.slice(0, n).forEach(([c, rw, d]) => {
-          const x = ((((c + local * d) % 9) + 9) % 9) * U, y = rw * U;
-          [x, x - W].forEach(xx => {
-            if (ROUND) { ctx.beginPath(); ctx.arc(xx + U / 2, y + U / 2, U * 0.42, 0, TAU); ctx.fill(); }
-            else ctx.fillRect(xx, y, U, U);
-          });
-        }));
-        // cover path: a walk on the grid, one module per beat, never into the text rows
-        const pr = rng(5 + si * 7); const path = [[Math.floor(pr() * 6), Math.floor(pr() * (ROWS - 4))]];
-        for (let k = 0; k < 12; k++) {
-          const [c, rw] = path[path.length - 1]; let nc = c, nr = rw;
-          if (pr() < 0.5) nc = Math.max(0, Math.min(5, c + (pr() < 0.5 ? -1 : 1))); else nr = Math.max(0, Math.min(ROWS - 4, rw + (pr() < 0.5 ? -1 : 1)));
-          if (nc === c && nr === rw) nc = c > 2 ? c - 1 : c + 1;
-          path.push([nc, nr]);
-        }
-        const a = path[Math.min(st.beat, 12)], b = path[Math.min(st.beat + 1, 12)];
-        const k = st.beat >= 1 ? st.e : 0;
-        const prev = path[Math.max(0, st.beat - 1)];
-        const cx = st.beat >= 1 ? lerp(prev[0], a[0], k) : a[0], cy = st.beat >= 1 ? lerp(prev[1], a[1], k) : a[1];
-        cover(cx * U, cy * U, 4 * U);
+      giant(st, p, si) {          // diagonal stripes racing, the cover larger than the screen, turning step by step
+        rot(W / 2, H / 2, 45 * deg, () => {
+          const off = (st.local * 2 * U) % (2 * U), lw = 30 + 40 * p;
+          for (let x = -2 * H + off; x < 2 * H; x += 2 * U) ctx.fillRect(x, -2 * H, lw, 4 * H);
+        });
+        coverAt(W / 2, 760, 1250 + 120 * st.e, (si % 2 ? -1 : 1) * (st.local * 9) * deg);
       },
-      tunnel(st, p, si) {         // frames recede to the cover: depth, one step towards the viewer per beat
-        const f = st.local % 1, q = 1.1, AR = H / W;
-        const side = si % 2 ? 1 : -1;
-        const TCX = W / 2 + side * 1.5 * U, TCY = 5 * U;                        // off-centre on the grid
-        const C0 = 4 * U;
-        ctx.lineWidth = 2;
-        if (!ROUND) { const c = C0 / 2, D = 2400; [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sy]) => line(TCX + sx * c, TCY + sy * c, TCX + sx * (c + D), TCY + sy * (c + D * AR))); }
-        for (let j = 0; j < 40; j++) {
-          const s = C0 * Math.pow(q, j + f);
-          if (s > 2.4 * W) break;
-          ctx.lineWidth = 2 + 5 * (s / C0 - 1) * (0.5 + 0.5 * p) / 3;
-          if (ROUND) { ctx.beginPath(); ctx.arc(TCX, TCY, s / 2, 0, TAU); ctx.stroke(); }
-          else { const h = C0 + (s - C0) * AR; ctx.strokeRect(TCX - s / 2, TCY - h / 2, s, h); }
-        }
-        // the cover comes towards the viewer one frame per beat and goes back again
-        const ph = ((st.local % 6) + 6) % 6, z = ph <= 3 ? ph : 6 - ph, size = C0 * Math.pow(1.18, z) * 0.85;   // in and out, 3 beats each
-        cover(TCX - size / 2, TCY - size / 2, size);
+      tile45(st, p, si) {         // the whole field of covers turned 45 degrees, sliding one cover per beat
+        rot(W / 2, H / 2, (si % 2 ? 45 : -45) * deg, () => {
+          const s2 = 300, g = 40, step = s2 + g, off = (st.local * step) % step;
+          for (let r = -6; r <= 6; r++) for (let c = -6; c <= 6; c++) {
+            const dx = (r % 2 ? off : -off);
+            ctx.drawImage(img, c * step + dx - s2 / 2, r * step - s2 / 2, s2, s2);
+          }
+        });
       },
-      stack(st, p, si) {          // the cover repeated into depth towards a vanishing point, moving forward per beat
-        const side = si % 2 ? -1 : 1;
-        const VP = { x: W / 2 + side * (W / 2 + 500), y: -600 }, q = 0.8, f = st.local % 1;
-        ctx.lineWidth = 2;
-        for (let x = -W; x <= 2 * W; x += 2 * U) line(VP.x, VP.y, x, H);
-        for (let j = 0; j < 24; j++) { const y = VP.y + (H - VP.y) * Math.pow(q, j - f); if (y > H || y < 0) continue; line(0, y, W, y); }
-        const CS2 = 5 * U, FX = side > 0 ? U : W - U - CS2, FY = 6 * U;
-        const n = Math.round(3 + 4 * p);
-        for (let k = n; k >= 1; k--) {     // the copies behind step forward; the front cover stays (never into the text)
-          const s = Math.pow(q, k - f), size = CS2 * s;
-          const cx = VP.x + (FX + CS2 / 2 - VP.x) * s, cy = VP.y + (FY + CS2 / 2 - VP.y) * s;
-          cover(cx - size / 2, cy - size / 2, size);
-        }
-        cover(FX, FY, CS2);
+      spin(st, p) {               // dense horizontal lines; the cover snaps a quarter turn per beat, size jumps
+        const gap = 28 - 10 * p;
+        for (let y = (st.local * 40) % gap; y < H; y += gap) ctx.fillRect(0, y, W, 5);
+        const sz = st.beat % 2 ? 640 : 820;
+        coverAt(W / 2, 760, sz, st.local * 90 * deg);
       },
-      bands(st, p, si) {          // vertical bands (round: rings) shifting per beat; covers ride in two bands
-        const local = st.local;
-        if (ROUND) {
-          ctx.lineWidth = U * 0.3;
-          const f = (local % 1) * U, cx = W / 2, cy = 5 * U;
-          for (let R = 2 * U + f; R < 2 * H; R += U) { ctx.beginPath(); ctx.arc(cx, cy, R, 0, TAU); ctx.stroke(); }
-          cover(cx - 2 * U, cy - 2 * U, 4 * U);
-          return;
+      droste(st, p, si) {         // the cover inside itself, each copy turned a little further
+        const a = (12 + st.local * 7) * deg * (si % 2 ? -1 : 1);
+        for (let k = 0; k < 9; k++) {
+          const sz = 1400 * Math.pow(0.7, k);
+          if (sz < 30) break;
+          coverAt(W / 2, 760, sz, a * k);
         }
-        const cols = p < 0.6 ? [0, 4, 8] : [0, 2, 4, 6, 8];
-        ctx.lineWidth = 2;
-        cols.forEach((c) => { line(c * U, 0, c * U, H); line((c + 1) * U, 0, (c + 1) * U, H); });   // lanes run on as lines
-        fillTop(() => cols.forEach((c, i) => {
-          const d = i % 2 ? 1 : -1, off = ((local * 2 * U * d) % (6 * U) + 6 * U) % (6 * U);
-          for (let y = off - 6 * U; y < H; y += 6 * U) ctx.fillRect(c * U, y, U, 3 * U);
-        }));
-        // two covers (3 x 3 modules) travel in the free lanes, in opposite directions, one module per beat
-        const lane = (x0, d, ph) => {
-          const span = (ROWS - 3) * U, y = (((ph * U + local * U * d) % span) + span) % span;
-          cover(x0, y, 3 * U); cover(x0, y - span, 3 * U);
-        };
-        lane(U, 1, si * 3);
-        lane(5 * U, -1, si * 3 + 5);
+      },
+      checker(st, p, si) {        // checkerboard shifting one cell per beat; three covers in a falling line
+        const c = 180, off = (st.local * c) % (2 * c);
+        for (let y = -2 * c; y < H + 2 * c; y += c) for (let x = -2 * c; x < W + 2 * c; x += c) {
+          if ((((x + y) / c) % 2 + 2) % 2 === 0) ctx.fillRect(x + off, y, c, c);
+        }
+        for (let k = 0; k < 3; k++) coverAt(200 + k * 340, 300 + k * 420 + st.e * 0, 420, ((k % 2 ? 1 : -1) * 15 + st.local * 15) * deg);
+      },
+      rays(st, p) {               // straight rays from the cover, turning by a step per beat; the cover grows
+        const n = 36 + Math.round(24 * p), a0 = st.local * 5 * deg;
+        rot(W / 2, 760, a0, () => { for (let i = 0; i < n; i++) { ctx.rotate(TAU / n); ctx.beginPath(); ctx.moveTo(0, -6); ctx.lineTo(2400, -26); ctx.lineTo(2400, 26); ctx.lineTo(0, 6); ctx.fill(); } });
+        coverAt(W / 2, 760, 420 + 200 * (st.local / 2), 0);
+      },
+      bars(st, p, si) {           // bars of different widths running sideways; two covers, one upright, one turned
+        const r = rng(3 + si), ws = []; let x = 0;
+        while (x < 3 * W) { const w = [20, 40, 80, 160][Math.floor(r() * 4)]; ws.push([x, w]); x += w + [20, 40, 80][Math.floor(r() * 3)]; }
+        const off = -((st.local * 3 * U) % W);
+        ws.forEach(([x0, w]) => ctx.fillRect(x0 + off, 0, w, H));
+        coverAt(360, 520, 560, 0);
+        coverAt(700, 1100, 560, 90 * deg * Math.round(st.local) + 0);
+      },
+      diamond(st, p) {            // square outlines turned 45 degrees stepping outward; the cover as a diamond
+        const f = st.local % 1;
+        ctx.lineWidth = 14;
+        rot(W / 2, 760, 45 * deg, () => { for (let s2 = 500 + f * 160; s2 < 4000; s2 += 160) ctx.strokeRect(-s2 / 2, -s2 / 2, s2, s2); });
+        coverAt(W / 2, 760, 520 + 60 * st.e, 45 * deg);
       },
     };
 
     window.drawFrame = (t) => {
       const st = clock(t), { sc, si } = st, p = build(t);
       ctx.setTransform(1, 0, 0, 1, 0, 0);
-      ctx.fillStyle = K; ctx.fillRect(0, 0, W, H);
-      ctx.fillStyle = Y; ctx.strokeStyle = Y;
+      const inv = si % 3 === 2; BG = inv ? Y : K; FG = inv ? K : Y;
+      ctx.fillStyle = BG; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = FG; ctx.strokeStyle = FG;
       ctx.save(); keepClear();
       S[sc.kind](st, p, si);
       ctx.restore();
