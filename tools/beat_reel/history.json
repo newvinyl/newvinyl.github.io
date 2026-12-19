@@ -1,1 +1,50 @@
-[]
+[
+ {
+  "name": "beat-reel-261219-mattias-el-mansouri-30s-d5",
+  "key": "mattias el mansouri|disintegration",
+  "style": {
+   "typo": 0.821,
+   "graphic": 0.179,
+   "photo": 0.0
+  },
+  "feel": "bounce",
+  "kick": 0.426,
+  "scenes": [
+   {
+    "move": "hold",
+    "beats": 4,
+    "feel": "bounce"
+   },
+   {
+    "move": "word_stack",
+    "beats": 8,
+    "feel": "bounce"
+   },
+   {
+    "move": "orbit",
+    "beats": 16,
+    "feel": "sway"
+   },
+   {
+    "move": "letter_pop",
+    "beats": 16,
+    "feel": "bounce"
+   },
+   {
+    "move": "slices",
+    "beats": 8,
+    "feel": "bounce"
+   },
+   {
+    "move": "rotate_field",
+    "beats": 8,
+    "feel": "bounce"
+   },
+   {
+    "move": "letter_pop",
+    "beats": 8,
+    "feel": "bounce"
+   }
+  ]
+ }
+]
