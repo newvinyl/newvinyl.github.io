@@ -41,7 +41,7 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
     const per = BT.length > 2 ? (BT[BT.length - 1] - BT[0]) / (BT.length - 1) : 0.5;
     const ease = (x) => { x = Math.max(0, Math.min(1, x)); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
     // scenes: new scene at every track start and after 8 beats (user 18.12.26: change twice as fast)
-    const ORDER = ['grid', 'tunnel', 'stack', 'bands'], SCENE_BEATS = 8;
+    const ORDER = ['grid', 'tunnel', 'bands'], SCENE_BEATS = 8;   // depth stack removed (user 19.12.26: «gefällt mir nicht, raus»)
     const scenes = []; let inSeg = 0;
     SL.forEach((s, i) => {
       const segStart = s[1] === 'disc+hero';
@@ -77,6 +77,8 @@ const f64 = (f) => fs.readFileSync(path.join(fonts, f)).toString('base64');
     TL.push(['italic 50px Libre', M.title, TX, TY + 76, 64]);
     TL.push(['30px HankenB', M.label, TX, TY + 150, 34]);
     const HOLES = TL.map(([f, t2, x, y, h]) => { ctx.font = f; return [x - 18, y - 14, ctx.measureText(t2).width + 36, h + 26]; });
+    // close the gaps between the lines: no line fragments may slip between two text lines (user screenshot 19.12.26)
+    for (let k = 0; k + 1 < HOLES.length; k++) HOLES[k][3] = Math.max(HOLES[k][3], HOLES[k + 1][1] - HOLES[k][1]);
     const keepClear = () => { ctx.beginPath(); ctx.rect(0, 0, W, H); HOLES.forEach(([x, y, w, h]) => ctx.rect(x + w, y, -w, h)); ctx.clip('evenodd'); };
     const text = () => {
       ctx.fillStyle = Y; ctx.textBaseline = 'top';
