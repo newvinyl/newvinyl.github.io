@@ -420,8 +420,9 @@
  "dj sotofett": {
   "handle": "sotofett",
   "kind": "artist",
-  "followers": 2511,
-  "checked": "2026-11-04"
+  "followers": 3082,
+  "checked": "2026-12-19",
+  "note": "not taggable via API (personal account), mention only"
  },
  "cornelius": {
   "handle": "corneliusofficial",
@@ -1081,8 +1082,9 @@
  "donato dozzy": {
   "handle": "donato_dozzy",
   "kind": "artist",
-  "followers": 69140,
-  "checked": "2026-11-12"
+  "followers": 70618,
+  "checked": "2026-12-19",
+  "note": "not taggable via API (personal account), mention only"
  },
  "marck d": {
   "handle": "marck__d",
@@ -4113,5 +4115,29 @@
   "followers": 9018,
   "checked": "2026-12-19",
   "note": "not taggable via API (personal account), mention only"
+ },
+ "prince de takicardie": {
+  "handle": "princedetakicardie",
+  "kind": "artist",
+  "followers": 4456,
+  "checked": "2026-12-19"
+ },
+ "opia records": {
+  "handle": "opiarecords",
+  "kind": "label",
+  "followers": 8491,
+  "checked": "2026-12-19"
+ },
+ "opia": {
+  "handle": "opiarecords",
+  "kind": "label",
+  "followers": 8491,
+  "checked": "2026-12-19"
+ },
+ "mattias el mansouri": {
+  "handle": "mattiaselmansouri",
+  "kind": "artist",
+  "followers": 5793,
+  "checked": "2026-12-19"
  }
 }
