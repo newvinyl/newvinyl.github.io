@@ -49,7 +49,7 @@ jobs:
             cp "$W/meta.json" "$W/$NAME-meta.json"
             gh release upload beat-reel --clobber "$W/$NAME.mp4" "$W/$NAME.jpg" "$W/$NAME-sheet.jpg" "$W/$NAME-meta.json"
           done
-      - name: Keep the plan history (design 5: no reel repeats an earlier one)
+      - name: Keep the plan history, design 5 never repeats an earlier reel
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add tools/beat_reel/history.json
