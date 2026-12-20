@@ -1,22 +1,22 @@
 {
- "week": "WEEK 51",
+ "week": "WEEK 51 TEST",
  "range": "14–20 DEC 2026",
  "seg": 6,
  "poster_index": 6,
  "picks": [
   {
    "day": "Monday",
-   "artist": "vil",
-   "title": "50 shades of grain ep",
-   "show_artist": "VIL",
-   "show_title": "50 Shades Of Grain EP"
+   "artist": "retropolis / pianohead",
+   "title": "octoep6",
+   "show_artist": "Retropolis / Pianohead",
+   "show_title": "Octoep6"
   },
   {
    "day": "Tuesday",
-   "artist": "e.r.p",
-   "title": "microcentric (convextion remix)",
-   "show_artist": "E.R.P",
-   "show_title": "Microcentric (Convextion Remix)"
+   "artist": "ladymonix",
+   "title": "this & that ep",
+   "show_artist": "Ladymonix",
+   "show_title": "This & That EP"
   },
   {
    "day": "Wednesday",
@@ -27,10 +27,10 @@
   },
   {
    "day": "Thursday",
-   "artist": "edward",
-   "title": "streams of time ep",
-   "show_artist": "EDWARD",
-   "show_title": "Streams Of Time EP"
+   "artist": "huw shipps",
+   "title": "drop me out ep",
+   "show_artist": "Huw SHIPPS",
+   "show_title": "Drop Me Out EP"
   },
   {
    "day": "Friday",
@@ -48,10 +48,10 @@
   },
   {
    "day": "Sunday",
-   "artist": "dj quiz",
-   "title": "light expressions",
-   "show_artist": "DJ Quiz",
-   "show_title": "Light Expressions"
+   "artist": "yu",
+   "title": "innatural ep",
+   "show_artist": "Yu",
+   "show_title": "Innatural EP"
   }
  ],
  "intro": 2.0
