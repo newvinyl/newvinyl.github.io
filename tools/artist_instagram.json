@@ -4139,5 +4139,21 @@
   "kind": "artist",
   "followers": 5793,
   "checked": "2026-12-19"
- }
+ },
+ "super fresh": {
+  "handle": "superrrrfresh",
+  "kind": "label",
+  "followers": 48,
+  "checked": "2026-12-20"
+ },
+ "magna pia": {
+  "handle": "magnapia",
+  "kind": "artist",
+  "followers": 17,
+  "checked": "2026-12-20",
+  "note": "not taggable via API (personal account, empty bio, identity unconfirmed) – mention only if confirmed"
+ },
+ "counterchange": null,
+ "dj quiz": null,
+ "s.r.": null
 }
