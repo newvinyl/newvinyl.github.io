@@ -1,10 +1,10 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "total": {
-  "records": 4476,
-  "tracks": 4352,
-  "clip": 14,
-  "none": 110
+  "records": 4502,
+  "tracks": 4379,
+  "clip": 15,
+  "none": 108
  },
  "shops": {
   "Hardwax": {
@@ -26,22 +26,22 @@
    "none": 5
   },
   "Clone": {
-   "records": 542,
-   "tracks": 542,
+   "records": 559,
+   "tracks": 559,
    "clip": 0,
    "none": 0
   },
   "Redeye Records": {
-   "records": 997,
-   "tracks": 968,
-   "clip": 7,
-   "none": 22
+   "records": 1004,
+   "tracks": 975,
+   "clip": 8,
+   "none": 21
   },
   "Yoyaku": {
-   "records": 306,
-   "tracks": 303,
+   "records": 308,
+   "tracks": 306,
    "clip": 0,
-   "none": 3
+   "none": 2
   },
   "Kompakt": {
    "records": 124,
@@ -134,11 +134,11 @@
    "none": 3
   }
  },
- "pages_checked": 38,
- "new_from_shop_pages": 17,
- "copied_from_other_shop": 8,
- "broken_clips_removed": 5,
- "clips_verified": 16588,
+ "pages_checked": 19,
+ "new_from_shop_pages": 5,
+ "copied_from_other_shop": 5,
+ "broken_clips_removed": 2,
+ "clips_verified": 16656,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -157,12 +157,12 @@
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 2010,
+   "clips": 2018,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1705,
+   "clips": 1748,
    "failed": 0,
    "sample": []
   },
@@ -202,14 +202,14 @@
    "sample": []
   },
   "s3.amazonaws.com": {
-   "clips": 22,
+   "clips": 21,
    "failed": 1,
    "sample": [
     "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3short/mop031-blue_hour_fantasy-01-blue_hour_fantasy.mp3"
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 3104,
+   "clips": 3122,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
@@ -226,8 +226,12 @@
   },
   "www.divertrecords.sk": {
    "clips": 6,
-   "failed": 0,
-   "sample": []
+   "failed": 6,
+   "sample": [
+    "https://www.divertrecords.sk/wp-content/uploads/2026/11/a-mishell-ivon-andrew-napoleon-a-million-reasons-air2nite-the-sleepers-recordz-tsrzv52-vinyl.mp3",
+    "https://www.divertrecords.sk/wp-content/uploads/2026/11/a1-doc-n-p1ll-rx-prescriptions-vol-2-serenity-now-recordings-s-now006-vinyl.mp3",
+    "https://www.divertrecords.sk/wp-content/uploads/2026/11/a2-doc-n-p1ll-rx-prescriptions-vol-2-serenity-now-recordings-s-now006-vinyl.mp3"
+   ]
   },
   "www.juno.co.uk": {
    "clips": 2685,
@@ -261,6 +265,7 @@
  },
  "unverifiable_hosts": [
   "www.betinos.com",
+  "www.divertrecords.sk",
   "www.juno.co.uk"
  ]
 }
