@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "fx": {
   "CHF": 1,
   "EUR": 0.9281,
@@ -28316,7 +28316,7 @@
      "url": "https://www.decks.de/track/andre_kronert-open_our_eyes/[crk-16]",
      "cover": "https://gfx9.decks.de/decks/gfx/co_mid/front/end_1/[crk-16].jpg",
      "d": "11.12.26",
-     "st": "pre",
+     "st": "in",
      "tr": [
       {
        "s": "",
@@ -69082,6 +69082,368 @@
       }
      ],
      "st": "in"
+    },
+    {
+     "a": "Boards Of Canada",
+     "t": "Hi Scores",
+     "l": "Warp",
+     "cat": "WARPLP367",
+     "f": "LP",
+     "p": 34.99,
+     "g": "Electro · Reissue",
+     "url": "https://clone.nl/item85772.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84838.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Hi Scores",
+       "u": "https://clone.nl/platen/mp3/85772/1%20Hi%20Scores.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Turquoise Hexagon Sun",
+       "u": "https://clone.nl/platen/mp3/85772/2%20Turquoise%20Hexagon%20Sun.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Nlogax",
+       "u": "https://clone.nl/platen/mp3/85772/3%20Nlogax.mp3"
+      },
+      {
+       "s": "4",
+       "n": "June 9th",
+       "u": "https://clone.nl/platen/mp3/85772/4%20June%209th.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "UGOMO",
+     "t": "Feral State",
+     "l": "Lunatic Music",
+     "cat": "LM006",
+     "f": "12\"",
+     "p": 21.99,
+     "g": "Techno / Breakbeat",
+     "url": "https://clone.nl/item85359.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84431.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Perambule",
+       "u": "https://clone.nl/platen/mp3/85359/1%20Perambule.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Trigger",
+       "u": "https://clone.nl/platen/mp3/85359/2%20Trigger.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Agitated",
+       "u": "https://clone.nl/platen/mp3/85359/3%20Agitated.mp3"
+      },
+      {
+       "s": "4",
+       "n": "Feral State",
+       "u": "https://clone.nl/platen/mp3/85359/4%20Feral%20State.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Sunju Hargun",
+     "t": "The Golden Triangle (Chapter Two)",
+     "l": "Siamese Twins Records",
+     "cat": "ST-013",
+     "f": "12\"",
+     "p": 27.99,
+     "g": "Techno / Ambient",
+     "url": "https://clone.nl/item85358.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84430.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Sunju Hargun & Dazion - Doi Wao (Zen Version)",
+       "u": "https://clone.nl/platen/mp3/85358/1%20Sunju%20Hargun%20%26%20Dazion%20-%20Doi%20Wao%20%28Zen%20Version%29.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Sunju Hargun & Dazion - Doi Wao",
+       "u": "https://clone.nl/platen/mp3/85358/2%20Sunju%20Hargun%20%26%20Dazion%20-%20Doi%20Wao.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Sunju Hargun - Mok",
+       "u": "https://clone.nl/platen/mp3/85358/3%20Sunju%20Hargun%20-%20Mok.mp3"
+      },
+      {
+       "s": "4",
+       "n": "Sunju Hargun - The Seven Spires",
+       "u": "https://clone.nl/platen/mp3/85358/4%20Sunju%20Hargun%20-%20The%20Seven%20Spires.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21",
+     "gk": "sunjuhargun|thegoldentrianglechapartertwo"
+    },
+    {
+     "a": "Abajour",
+     "t": "Abajour Draft: Just A Tease",
+     "l": "Chlamydia Dell'Arte",
+     "cat": "CDAREC-002",
+     "f": "12\"",
+     "p": 22.99,
+     "g": "Techno / Breakbeat",
+     "url": "https://clone.nl/item85357.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84429.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Just A Tease (Fatale Mix)",
+       "u": "https://clone.nl/platen/mp3/85357/1%20Just%20A%20Tease%20%28Fatale%20Mix%29.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Just A Tease (Rock The Mix)",
+       "u": "https://clone.nl/platen/mp3/85357/2%20Just%20A%20Tease%20%28Rock%20The%20Mix%29.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Just A Tease (Acid Mix)",
+       "u": "https://clone.nl/platen/mp3/85357/3%20Just%20A%20Tease%20%28Acid%20Mix%29.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Corn On The Cob",
+     "t": "Anorexia",
+     "l": "Evasione Digitale",
+     "cat": "EVADI13",
+     "f": "10\"",
+     "p": 22.99,
+     "g": "Techno",
+     "url": "https://clone.nl/item85356.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84428.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Anorexia (Notator Mix)",
+       "u": "https://clone.nl/platen/mp3/85356/1%20Anorexia%20%28Notator%20Mix%29.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Anorexia (Bellini Dub Mix)",
+       "u": "https://clone.nl/platen/mp3/85356/2%20Anorexia%20%28Bellini%20Dub%20Mix%29.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Beppe Loda",
+     "t": "Universal Waves",
+     "l": "Elsi",
+     "cat": "Elsi10",
+     "f": "12\"",
+     "p": 19.99,
+     "g": "Disco / Cosmic / House",
+     "url": "https://clone.nl/item85351.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84423.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Universal Waves (Original Mix)",
+       "u": "https://clone.nl/platen/mp3/85351/1%20Universal%20Waves%20%28Original%20Mix%29.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Universal Waves (Trent Remix)",
+       "u": "https://clone.nl/platen/mp3/85351/2%20Universal%20Waves%20%28Trent%20Remix%29.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Code",
+     "t": "Light Years / Parsifal",
+     "l": "Sunny Crypt",
+     "cat": "SCR012",
+     "f": "12\"",
+     "p": 25.99,
+     "g": "Techno / House",
+     "url": "https://clone.nl/item85350.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84422.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Parsifal (Ambient Dub)",
+       "u": "https://clone.nl/platen/mp3/85350/1%20Parsifal%20%28Ambient%20Dub%29.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Parsifal (The Grand Architect Mix)",
+       "u": "https://clone.nl/platen/mp3/85350/2%20Parsifal%20%28The%20Grand%20Architect%20Mix%29.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Light Years (Full Mix)",
+       "u": "https://clone.nl/platen/mp3/85350/3%20Light%20Years%20%28Full%20Mix%29.mp3"
+      },
+      {
+       "s": "4",
+       "n": "Light Years (Chaos Mix)",
+       "u": "https://clone.nl/platen/mp3/85350/4%20Light%20Years%20%28Chaos%20Mix%29.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Eternal Love feat. Caravan",
+     "t": "Heat Motel",
+     "l": "CWPT",
+     "cat": "CWPT017",
+     "f": "12\"",
+     "p": 22.99,
+     "g": "Disco / Acid House / Italo Disco",
+     "url": "https://clone.nl/item85349.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84421.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Eternal Love feat. Caravan - Heat Motel (Original Mix) 1",
+       "u": "https://clone.nl/platen/mp3/85349/1%20Eternal%20Love%20feat.%20Caravan%20-%20Heat%20Motel%20%28Original%20Mix%29%201.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Eternal Love feat. Caravan - Heat Motel (Caravan Remix) 1",
+       "u": "https://clone.nl/platen/mp3/85349/2%20Eternal%20Love%20feat.%20Caravan%20-%20Heat%20Motel%20%28Caravan%20Remix%29%201.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Temple Rat",
+     "t": "Surveiller",
+     "l": "Transmigration",
+     "cat": "TMCC007",
+     "f": "12\"",
+     "p": 23.99,
+     "g": "Techno",
+     "url": "https://clone.nl/item85348.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84420.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Surveiller",
+       "u": "https://clone.nl/platen/mp3/85348/1%20Surveiller.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Motion Field",
+       "u": "https://clone.nl/platen/mp3/85348/2%20Motion%20Field.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Pipe Dream",
+       "u": "https://clone.nl/platen/mp3/85348/3%20Pipe%20Dream.mp3"
+      },
+      {
+       "s": "4",
+       "n": "Silent Witness",
+       "u": "https://clone.nl/platen/mp3/85348/4%20Silent%20Witness.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Various Artist",
+     "t": "The Hidden Beauty Of Dutch House '94 - '98 III",
+     "l": "Anacalypto Records",
+     "cat": "ANA007",
+     "f": "12\"",
+     "p": 39.49,
+     "g": "House / Acid House · Reissue",
+     "url": "https://clone.nl/item85347.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84419.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Action Planet - Keystroke (Chill Control Mix)",
+       "u": "https://clone.nl/platen/mp3/85347/1%20Action%20Planet%20-%20Keystroke%20%28Chill%20Control%20Mix%29.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Perfect Sync - Man Song",
+       "u": "https://clone.nl/platen/mp3/85347/2%20Perfect%20Sync%20-%20Man%20Song.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Backbone Grooves - Atmos",
+       "u": "https://clone.nl/platen/mp3/85347/3%20Backbone%20Grooves%20-%20Atmos.mp3"
+      },
+      {
+       "s": "4",
+       "n": "Dhamas - Wisdom",
+       "u": "https://clone.nl/platen/mp3/85347/4%20Dhamas%20-%20Wisdom.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Cocoo",
+     "t": "Fourth Gate",
+     "l": "Transmigration",
+     "cat": "TM032",
+     "f": "12\"",
+     "p": 19.99,
+     "g": "Techno",
+     "url": "https://clone.nl/item85346.html",
+     "cover": "https://clone.nl/platen/artwork/large/plaatimage84418.jpg",
+     "tr": [
+      {
+       "s": "1",
+       "n": "Khan (1998 Mix)",
+       "u": "https://clone.nl/platen/mp3/85346/1%20Khan%20%281998%20Mix%29.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Minakatella (1998 Mix)",
+       "u": "https://clone.nl/platen/mp3/85346/2%20Minakatella%20%281998%20Mix%29.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Khan (2026 Remix)",
+       "u": "https://clone.nl/platen/mp3/85346/3%20Khan%20%282026%20Remix%29.mp3"
+      },
+      {
+       "s": "4",
+       "n": "Minakatella (2026 Remix)",
+       "u": "https://clone.nl/platen/mp3/85346/4%20Minakatella%20%282026%20Remix%29.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
     }
    ],
    "country": "NL"
@@ -357818,6 +358180,112 @@
      "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-19"
+    },
+    {
+     "a": "Eclectic Journeys",
+     "t": "Melodies of Love 005",
+     "l": "Melodies of Love",
+     "cat": "MOL005",
+     "f": "12\"",
+     "p": 23.0,
+     "g": "Balearic",
+     "url": "https://www.vinylunderground.co.uk/products/eclectic-journeys-melodies-of-love-005",
+     "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/07bba4e8-69c6-4813-a983-9e6b700ba3e7.jpg?v=1797768464&width=800",
+     "tr": [],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "BOARDS OF CANADA",
+     "t": "The Campfire Headphase",
+     "l": "Warp Records, Music70",
+     "cat": "warplp123r, warplp123r",
+     "f": "2×LP",
+     "p": 40.0,
+     "g": "Ambient / Downtempo / Electro",
+     "url": "https://www.vinylunderground.co.uk/products/boards-of-canada-the-campfire-headphase",
+     "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/CS194007-01A-BIG.jpg?v=1780336524&width=800",
+     "tr": [
+      {
+       "s": "",
+       "n": "Into The Rainbow Vein",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-01-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Chromakey Dreamcoat",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-01-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "Satellite Anthem Icarus",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-01-03.mp3"
+      },
+      {
+       "s": "",
+       "n": "Peacock Tail",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-01-04.mp3"
+      },
+      {
+       "s": "",
+       "n": "Dayvan Cowboy",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-02-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "A Moment Of Clarity",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-02-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "'84 Pontiac Dream",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-02-03.mp3"
+      },
+      {
+       "s": "",
+       "n": "Sherbet Head",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-02-04.mp3"
+      },
+      {
+       "s": "",
+       "n": "Oscar See Through Red Eye",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-03-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Ataronchronon",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-03-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "Hey Saturday Sun",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-03-03.mp3"
+      },
+      {
+       "s": "",
+       "n": "Constants Are Changing",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-03-04.mp3"
+      },
+      {
+       "s": "",
+       "n": "Slow This Bird Down",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-04-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Tears From The Compound Eye",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-04-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "Farewell Fire",
+       "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/SF194007-01-04-03.mp3"
+      }
+     ],
+     "st": "in",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
     }
    ]
   },
@@ -388048,6 +388516,1244 @@
      "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-19"
+    },
+    {
+     "a": "Rossko",
+     "t": "Blossom Ep",
+     "l": "",
+     "cat": "FUSE037",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Tech House",
+     "url": "https://diggers.fr/rossko-blossom-ep/",
+     "cid": 219012,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE037/FUSE037-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE037/FUSE037-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE037/FUSE037-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE037/FUSE037-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Vince Watson",
+     "t": "Mystical Rhythm / Moments In Time",
+     "l": "",
+     "cat": "ESOL021",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Techno",
+     "url": "https://diggers.fr/vince-watson-mystical-rhythm-moments-in-time/",
+     "cid": 219011,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL021/ESOL021-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL021/ESOL021-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL021/ESOL021-B1.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Seb Zito",
+     "t": "Theory To Start Ep",
+     "l": "",
+     "cat": "FUSE039",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Tech House",
+     "url": "https://diggers.fr/seb-zito-theory-to-start-ep/",
+     "cid": 219010,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE039/FUSE039-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE039/FUSE039-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE039/FUSE039-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE039/FUSE039-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE039/FUSE039-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Enzo Siragusa & Nima Gorji",
+     "t": "Foreal Ep",
+     "l": "",
+     "cat": "FUSE031",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House",
+     "url": "https://diggers.fr/enzo-siragusa-nima-gorji-foreal-ep/",
+     "cid": 219009,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE031/FUSE031-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE031/FUSE031-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE031/FUSE031-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE031/FUSE031-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Vince Watson",
+     "t": "Eminesence – The Mixes",
+     "l": "",
+     "cat": "ESOL027",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House",
+     "url": "https://diggers.fr/vince-watson-eminesence-the-mixes/",
+     "cid": 219008,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL027/ESOL027-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL027/ESOL027-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL027/ESOL027-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL027/ESOL027-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Rich Nxt",
+     "t": "The Swiss Cheese Ep",
+     "l": "",
+     "cat": "FUSE043",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Tech House",
+     "url": "https://diggers.fr/rich-nxt-the-swiss-cheese-ep/",
+     "cid": 219007,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE043/FUSE043-StickerA.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE043/FUSE043-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE043/FUSE043-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE043/FUSE043-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Rich Nxt",
+     "t": "Suburban Skool Ep",
+     "l": "",
+     "cat": "FUSE040",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep Techno / Minimal Techno",
+     "url": "https://diggers.fr/rich-nxt-suburban-skool-ep/",
+     "cid": 219006,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE040/FUSE040-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE040/FUSE040-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE040/FUSE040-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE040/FUSE040-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Vince Watson",
+     "t": "Introspection 2 Ep",
+     "l": "",
+     "cat": "ESOL032V",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Techno",
+     "url": "https://diggers.fr/vince-watson-introspection-2-ep/",
+     "cid": 219005,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL032V/ESOL032V-StickerB.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL032V/ESOL032V-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL032V/ESOL032V-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL032V/ESOL032V-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Vince Watson",
+     "t": "The Awakening / Flashback",
+     "l": "",
+     "cat": "ESOL030",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House",
+     "url": "https://diggers.fr/vince-watson-the-awakening-flashback/",
+     "cid": 219004,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL030/ESOL030-StickerC.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL030/ESOL030-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL030/ESOL030-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL030/ESOL030-B1.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Vince Watson",
+     "t": "Make A Wish / Forever",
+     "l": "",
+     "cat": "ESOL018",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House",
+     "url": "https://diggers.fr/vince-watson-make-a-wish-forever/",
+     "cid": 219003,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL018/ESOL018-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL018/ESOL018-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/ESOL018/ESOL018-B1.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Paolo Rocco",
+     "t": "Life In Pieces",
+     "l": "",
+     "cat": "FUSELP05",
+     "f": "2×12\"",
+     "p": 21.49,
+     "g": "Electro",
+     "url": "https://diggers.fr/paolo-rocco-life-in-pieces/",
+     "cid": 219001,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSELP05/FUSELP05-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSELP05/FUSELP05-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSELP05/FUSELP05-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSELP05/FUSELP05-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSELP05/FUSELP05-B2.mp3"
+      },
+      {
+       "s": "C1",
+       "n": "C1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSELP05/FUSELP05-C1.mp3"
+      },
+      {
+       "s": "C2",
+       "n": "C2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSELP05/FUSELP05-C2.mp3"
+      },
+      {
+       "s": "D1",
+       "n": "D1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSELP05/FUSELP05-D1.mp3"
+      },
+      {
+       "s": "D2",
+       "n": "D2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSELP05/FUSELP05-D2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Jobhei",
+     "t": "Age Of Virality Ep",
+     "l": "",
+     "cat": "FUSE059",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep Techno / House",
+     "url": "https://diggers.fr/jobhei-age-of-virality-ep/",
+     "cid": 219000,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE059/FUSE059-StickerB.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE059/FUSE059-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE059/FUSE059-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE059/FUSE059-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE059/FUSE059-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Rich Nxt",
+     "t": "Other Side Remixed",
+     "l": "",
+     "cat": "FUSE044",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Tech House",
+     "url": "https://diggers.fr/rich-nxt-other-side-remixed/",
+     "cid": 218999,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE044/FUSE044-StickerA.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE044/FUSE044-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE044/FUSE044-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE044/FUSE044-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE044/FUSE044-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Rich Nxt",
+     "t": "The Four Slip Ep",
+     "l": "",
+     "cat": "FUSE036",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House / Tech House",
+     "url": "https://diggers.fr/rich-nxt-the-four-slip-ep/",
+     "cid": 218998,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE036/FUSE036-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE036/FUSE036-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE036/FUSE036-B1.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Rich Nxt",
+     "t": "Hard To Be Ep",
+     "l": "",
+     "cat": "FUSE034",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Tech House",
+     "url": "https://diggers.fr/rich-nxt-hard-to-be-ep/",
+     "cid": 218997,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE034/FUSE034-StickerA.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE034/FUSE034-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE034/FUSE034-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE034/FUSE034-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Enrico Sangiuliano",
+     "t": "Three Squared",
+     "l": "",
+     "cat": "FUSE033",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House / Tech House",
+     "url": "https://diggers.fr/enrico-sangiuliano-three-squared/",
+     "cid": 218996,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE033/FUSE033-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE033/FUSE033-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE033/FUSE033-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE033/FUSE033-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Archie Hamilton",
+     "t": "Mercury Rising Ep",
+     "l": "",
+     "cat": "FUSE032",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House",
+     "url": "https://diggers.fr/archie-hamilton-mercury-rising-ep/",
+     "cid": 218995,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE032/FUSE032-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE032/FUSE032-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE032/FUSE032-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE032/FUSE032-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Enzo Siragusa / Alexkid",
+     "t": "Evolutions Ep",
+     "l": "",
+     "cat": "FUSE020",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House / Techno",
+     "url": "https://diggers.fr/enzo-siragusa-alexkid-evolutions-ep/",
+     "cid": 218994,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE020/FUSE020-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE020/FUSE020-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE020/FUSE020-B1.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Seb Zito",
+     "t": "Never Ep",
+     "l": "",
+     "cat": "FUSE010",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House",
+     "url": "https://diggers.fr/seb-zito-never-ep/",
+     "cid": 218993,
+     "cover": "",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE010/FUSE010-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE010/FUSE010-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE010/FUSE010-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE010/FUSE010-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Danny J Lewis",
+     "t": "Spend The Night – Remixes",
+     "l": "",
+     "cat": "FULLC003",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House",
+     "url": "https://diggers.fr/danny-j-lewis-spend-the-night-remixes/",
+     "cid": 218992,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FULLC003/FULLC003-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FULLC003/FULLC003-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FULLC003/FULLC003-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FULLC003/FULLC003-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FULLC003/FULLC003-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21",
+     "gk": "dannyjlewisdaniellagaha|spendthenightremixes"
+    },
+    {
+     "a": "Infinity Plus One",
+     "t": "Rebellion Ep",
+     "l": "",
+     "cat": "CYPHN11",
+     "f": "12\"",
+     "p": 15.99,
+     "g": "Detroit House / Electro / Techno",
+     "url": "https://diggers.fr/infinity-plus-one-rebellion-ep/",
+     "cid": 218991,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN11/CYPHN11-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN11/CYPHN11-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN11/CYPHN11-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN11/CYPHN11-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN11/CYPHN11-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Ewan Jansen",
+     "t": "Chroma Sea Ep",
+     "l": "",
+     "cat": "CYPHN08",
+     "f": "12\"",
+     "p": 15.99,
+     "g": "Deep House / Electro / Tech House",
+     "url": "https://diggers.fr/ewan-jansen-chroma-sea-ep/",
+     "cid": 218990,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN08/CYPHN08-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN08/CYPHN08-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN08/CYPHN08-A2.mp3"
+      },
+      {
+       "s": "A3",
+       "n": "A3",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN08/CYPHN08-A3.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN08/CYPHN08-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN08/CYPHN08-B2.mp3"
+      },
+      {
+       "s": "B3",
+       "n": "B3",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN08/CYPHN08-B3.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Flabaire",
+     "t": "Entre Deux Ep",
+     "l": "",
+     "cat": "CYPHN04",
+     "f": "12\"",
+     "p": 15.99,
+     "g": "Deep House / Electro",
+     "url": "https://diggers.fr/flabaire-entre-deux-ep/",
+     "cid": 218989,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN04/CYPHN04-StickerA.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN04/CYPHN04-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN04/CYPHN04-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN04/CYPHN04-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN04/CYPHN04-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Dj Rocca",
+     "t": "Code 041 Ep",
+     "l": "",
+     "cat": "CYPHN02",
+     "f": "12\"",
+     "p": 15.99,
+     "g": "Deep House / Electro",
+     "url": "https://diggers.fr/dj-rocca-code-041-ep/",
+     "cid": 218988,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN02/CYPHN02-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN02/CYPHN02-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN02/CYPHN02-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN02/CYPHN02-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CYPHN02/CYPHN02-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Purple Disco Machine",
+     "t": "Emotion Ep",
+     "l": "",
+     "cat": "CLUBSWE007V",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Disco",
+     "url": "https://diggers.fr/purple-disco-machine-emotion-ep/",
+     "cid": 218987,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CLUBSWE007V/CLUBSWE007V-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CLUBSWE007V/CLUBSWE007V-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/CLUBSWE007V/CLUBSWE007V-B1.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Unknown",
+     "t": "Sweet Freedom (The Reflex Revision)",
+     "l": "",
+     "cat": "SWEETFLEX001",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Electro / Disco",
+     "url": "https://diggers.fr/unknown-sweet-freedom-the-reflex-revision/",
+     "cid": 218986,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/SWEETFLEX001/SWEETFLEX001-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/SWEETFLEX001/SWEETFLEX001-A1.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Watermat",
+     "t": "Club Sweat Vol. 1",
+     "l": "",
+     "cat": "SWEATSV060",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep Techno / House",
+     "url": "https://diggers.fr/watermat-club-sweat-vol-1/",
+     "cid": 218984,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/SWEATSV060/SWEATSV060-StickerB.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/SWEATSV060/SWEATSV060-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/SWEATSV060/SWEATSV060-A2.mp3"
+      },
+      {
+       "s": "A3",
+       "n": "A3",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/SWEATSV060/SWEATSV060-A3.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/SWEATSV060/SWEATSV060-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/SWEATSV060/SWEATSV060-B2.mp3"
+      },
+      {
+       "s": "B3",
+       "n": "B3",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/SWEATSV060/SWEATSV060-B3.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Nile Rodgers",
+     "t": "Do What You Wanna Do – The Reflex Mixes",
+     "l": "",
+     "cat": "NILEFLEX001",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Electro / Disco",
+     "url": "https://diggers.fr/nile-rodgers-do-what-you-wanna-do-the-reflex-mixes/",
+     "cid": 218983,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/NILEFLEX001/NILEFLEX001-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/NILEFLEX001/NILEFLEX001-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/NILEFLEX001/NILEFLEX001-B1.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Various Artists",
+     "t": "Five – 3",
+     "l": "",
+     "cat": "FUSE5P3",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Tech House",
+     "url": "https://diggers.fr/various-artists-five-3/",
+     "cid": 218981,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE5P3/FUSE5P3-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE5P3/FUSE5P3-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE5P3/FUSE5P3-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE5P3/FUSE5P3-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE5P3/FUSE5P3-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Various Artists",
+     "t": "Five -1",
+     "l": "",
+     "cat": "FUSE5P1",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Tech House",
+     "url": "https://diggers.fr/various-artists-five-1/",
+     "cid": 218980,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE5P1/FUSE5P1-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE5P1/FUSE5P1-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE5P1/FUSE5P1-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE5P1/FUSE5P1-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE5P1/FUSE5P1-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Kepler",
+     "t": "Sunday Service Ep",
+     "l": "",
+     "cat": "FUSE069",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House / Deep Techno",
+     "url": "https://diggers.fr/kepler-sunday-service-ep/",
+     "cid": 218979,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE069/FUSE069-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE069/FUSE069-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE069/FUSE069-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE069/FUSE069-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE069/FUSE069-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Isaac Carter",
+     "t": "Disconnected Ep",
+     "l": "",
+     "cat": "FUSE068",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep Techno / House",
+     "url": "https://diggers.fr/isaac-carter-disconnected-ep/",
+     "cid": 218978,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE068/FUSE068-StickerC.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE068/FUSE068-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE068/FUSE068-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE068/FUSE068-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE068/FUSE068-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Boss Priester",
+     "t": "Respect Yourself Ep",
+     "l": "",
+     "cat": "FUSE066",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep Techno",
+     "url": "https://diggers.fr/boss-priester-respect-yourself-ep/",
+     "cid": 218976,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE066/FUSE066-StickerA.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE066/FUSE066-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE066/FUSE066-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE066/FUSE066-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE066/FUSE066-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Enzo Siragusa",
+     "t": "Kilimanjaro Sound Ep",
+     "l": "",
+     "cat": "FUSE065",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House / Deep Techno",
+     "url": "https://diggers.fr/enzo-siragusa-kilimanjaro-sound-ep/",
+     "cid": 218975,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE065/FUSE065-StickerB.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE065/FUSE065-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE065/FUSE065-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE065/FUSE065-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Julian Anthony",
+     "t": "Missing Pieces Ep",
+     "l": "",
+     "cat": "FUSE064",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House / Deep Techno",
+     "url": "https://diggers.fr/julian-anthony-missing-pieces-ep/",
+     "cid": 218974,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE064/FUSE064-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE064/FUSE064-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE064/FUSE064-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE064/FUSE064-B1.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "B2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE064/FUSE064-B2.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
+    },
+    {
+     "a": "Miller & Harley Maxwell",
+     "t": "Caviar Ep",
+     "l": "",
+     "cat": "FUSE063",
+     "f": "12\"",
+     "p": 14.99,
+     "g": "Deep House / Deep Techno",
+     "url": "https://diggers.fr/miller-harley-maxwell-caviar-ep/",
+     "cid": 218973,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE063/FUSE063-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE063/FUSE063-A1.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "A2",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE063/FUSE063-A2.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5126PD-A/FUSE063/FUSE063-B1.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
     }
    ]
   },
@@ -390913,6 +392619,36 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-19"
+    },
+    {
+     "a": "Orbital",
+     "t": "Live At Glastonbury 1994",
+     "l": "London Records",
+     "cat": "",
+     "f": "12\"",
+     "p": 44.0,
+     "g": "Techno",
+     "url": "https://www.kma60.com/release/9785008286/orbital-live-at-glastonbury-1994",
+     "cover": "https://static-production.fra1.cdn.digitaloceanspaces.com/accounts/13/items/9785008286/img-GMR8SPWcYX.jpg",
+     "tr": [
+      {
+       "s": "",
+       "n": "Are We Here? (Live at Glastonbury 1994)",
+       "yt": "zJ1fAHG07Po"
+      },
+      {
+       "s": "",
+       "n": "Attached (Live at Glastonbury 1994)",
+       "yt": "iYYksRKb21w"
+      },
+      {
+       "s": "",
+       "n": "Walk Now (Live at Glastonbury 1994)",
+       "yt": "BCUNLeDjMDY"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
     }
    ]
   },
@@ -401535,6 +403271,66 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-19"
+    },
+    {
+     "a": "Koop",
+     "t": "Koop Islands (2026 Re-Issue)",
+     "l": "Diesel Music",
+     "cat": "178300/GRÅL-6",
+     "f": "LP",
+     "p": 154.9,
+     "g": "Balearic",
+     "url": "https://www.sideone.pl/product-pol-48496-Koop-Islands-2026-Re-Issue.html",
+     "cover": "https://www.sideone.pl/hpeciai/24505d38af05fb32747734d6534f4f9f/pol_pl_Koop-Islands-2026-Re-Issue-48496.jpg",
+     "tr": [
+      {
+       "s": "01",
+       "n": "Koop Island Blues (feat vocals by Ane Brun)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=238981_48496_8283b343af65cd1d8b61f6a314a35006"
+      },
+      {
+       "s": "02",
+       "n": "Come To Me (feat vocals by Yukimi Nagano)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=238982_48496_5d07bb0bef22e35e3149c7e9088e69bb"
+      },
+      {
+       "s": "03",
+       "n": "Forces...Darling (feat vocals by Earl Zinger)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=238983_48496_5d5af17dfc453081bbb31f28f7a9f128"
+      },
+      {
+       "s": "04",
+       "n": "I See A Different You (feat vocals by Yukimi Nagano)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=238984_48496_cfe3030be5eebb25913246906f8ee434"
+      },
+      {
+       "s": "05",
+       "n": "Let's Elope (feat vocals by Mikael Sundin)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=238985_48496_6a65588064a7e4be8e3b8585e295906e"
+      },
+      {
+       "s": "06",
+       "n": "The Moonbounce",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=238986_48496_a56ec006c3340dbed415490e03e99adf"
+      },
+      {
+       "s": "07",
+       "n": "Beyond The Son (feat vocals by Earl Zinger)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=238987_48496_c55c843730ff89dac8e1193ac0bba943"
+      },
+      {
+       "s": "08",
+       "n": "Wherever There Is You (feat vocals by Yukimi Nagano)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=238988_48496_d290003c4812de34afac19a38b7af4ad"
+      },
+      {
+       "s": "09",
+       "n": "Drum Rhythm A (Music For Ballet Exercises)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=238989_48496_c3fe1f5096cd7ed278bb8f1897538edd"
+      }
+     ],
+     "m": "2026-12",
+     "first_seen": "2026-12-21"
     }
    ]
   },
