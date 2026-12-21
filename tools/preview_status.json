@@ -1,10 +1,10 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "total": {
-  "records": 4502,
-  "tracks": 4379,
+  "records": 4553,
+  "tracks": 4429,
   "clip": 15,
-  "none": 108
+  "none": 109
  },
  "shops": {
   "Hardwax": {
@@ -26,8 +26,8 @@
    "none": 5
   },
   "Clone": {
-   "records": 559,
-   "tracks": 559,
+   "records": 570,
+   "tracks": 570,
    "clip": 0,
    "none": 0
   },
@@ -62,10 +62,10 @@
    "none": 37
   },
   "Vinyl Underground": {
-   "records": 456,
-   "tracks": 450,
+   "records": 458,
+   "tracks": 451,
    "clip": 0,
-   "none": 6
+   "none": 7
   },
   "Discos Paradiso": {
    "records": 36,
@@ -92,20 +92,20 @@
    "none": 3
   },
   "Diggers.fr": {
-   "records": 172,
-   "tracks": 168,
+   "records": 208,
+   "tracks": 204,
    "clip": 0,
    "none": 4
   },
   "KMA60": {
-   "records": 33,
-   "tracks": 29,
+   "records": 34,
+   "tracks": 30,
    "clip": 0,
    "none": 4
   },
   "Side One": {
-   "records": 193,
-   "tracks": 185,
+   "records": 194,
+   "tracks": 186,
    "clip": 0,
    "none": 8
   },
@@ -134,11 +134,11 @@
    "none": 3
   }
  },
- "pages_checked": 19,
- "new_from_shop_pages": 5,
- "copied_from_other_shop": 5,
+ "pages_checked": 11,
+ "new_from_shop_pages": 0,
+ "copied_from_other_shop": 2,
  "broken_clips_removed": 2,
- "clips_verified": 16656,
+ "clips_verified": 16822,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -157,12 +157,12 @@
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 2018,
+   "clips": 2033,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1748,
+   "clips": 1765,
    "failed": 0,
    "sample": []
   },
@@ -172,7 +172,7 @@
    "sample": []
   },
   "diggers.fr": {
-   "clips": 909,
+   "clips": 1034,
    "failed": 0,
    "sample": []
   },
@@ -243,7 +243,7 @@
    ]
   },
   "www.sideone.pl": {
-   "clips": 1083,
+   "clips": 1092,
    "failed": 0,
    "sample": []
   },
