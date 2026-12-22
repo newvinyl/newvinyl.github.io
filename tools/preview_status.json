@@ -1,8 +1,8 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "total": {
-  "records": 4553,
-  "tracks": 4429,
+  "records": 4601,
+  "tracks": 4477,
   "clip": 15,
   "none": 109
  },
@@ -20,8 +20,8 @@
    "none": 0
   },
   "Decks.de": {
-   "records": 25,
-   "tracks": 19,
+   "records": 26,
+   "tracks": 20,
    "clip": 1,
    "none": 5
   },
@@ -32,14 +32,14 @@
    "none": 0
   },
   "Redeye Records": {
-   "records": 1004,
-   "tracks": 975,
+   "records": 1016,
+   "tracks": 987,
    "clip": 8,
    "none": 21
   },
   "Yoyaku": {
-   "records": 308,
-   "tracks": 306,
+   "records": 310,
+   "tracks": 308,
    "clip": 0,
    "none": 2
   },
@@ -62,10 +62,10 @@
    "none": 37
   },
   "Vinyl Underground": {
-   "records": 458,
-   "tracks": 451,
+   "records": 465,
+   "tracks": 457,
    "clip": 0,
-   "none": 7
+   "none": 8
   },
   "Discos Paradiso": {
    "records": 36,
@@ -104,10 +104,10 @@
    "none": 4
   },
   "Side One": {
-   "records": 194,
-   "tracks": 186,
+   "records": 212,
+   "tracks": 205,
    "clip": 0,
-   "none": 8
+   "none": 7
   },
   "SoundGround": {
    "records": 11,
@@ -122,23 +122,23 @@
    "none": 0
   },
   "Ultrasuoni": {
-   "records": 114,
-   "tracks": 114,
+   "records": 120,
+   "tracks": 120,
    "clip": 0,
    "none": 0
   },
   "Rubadub": {
-   "records": 187,
-   "tracks": 184,
+   "records": 189,
+   "tracks": 186,
    "clip": 0,
    "none": 3
   }
  },
- "pages_checked": 11,
- "new_from_shop_pages": 0,
- "copied_from_other_shop": 2,
+ "pages_checked": 24,
+ "new_from_shop_pages": 11,
+ "copied_from_other_shop": 5,
  "broken_clips_removed": 2,
- "clips_verified": 16822,
+ "clips_verified": 17001,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -157,12 +157,12 @@
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 2033,
+   "clips": 2054,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1765,
+   "clips": 1761,
    "failed": 0,
    "sample": []
   },
@@ -177,7 +177,7 @@
    "sample": []
   },
   "dl.dropbox.com": {
-   "clips": 710,
+   "clips": 718,
    "failed": 0,
    "sample": []
   },
@@ -209,7 +209,7 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 3122,
+   "clips": 3172,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
@@ -243,17 +243,17 @@
    ]
   },
   "www.sideone.pl": {
-   "clips": 1092,
+   "clips": 1166,
    "failed": 0,
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 569,
+   "clips": 590,
    "failed": 0,
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 719,
+   "clips": 728,
    "failed": 0,
    "sample": []
   },

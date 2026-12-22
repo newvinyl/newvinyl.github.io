@@ -55270,39 +55270,49 @@
      "g": "House / Ambient",
      "tr": [
       {
-       "s": "",
-       "n": "Adesert Moon",
-       "u": "https://sounds.redeyerecords.co.uk/191980.mp3"
+       "s": "01",
+       "n": "Desert Moon",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239330_48558_a074674febdb3444cb9afb1f63705f79"
       },
       {
-       "s": "",
-       "n": "Aselene's Song",
-       "u": "https://sounds.redeyerecords.co.uk/191980b.mp3"
+       "s": "02",
+       "n": "Selene's Song",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239331_48558_8d39747ff94041c4ae434f980147bd10"
       },
       {
-       "s": "",
-       "n": "Bquiet Earth",
-       "u": "https://sounds.redeyerecords.co.uk/191980c.mp3"
+       "s": "03",
+       "n": "Quiet Earth",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239332_48558_1f884fceacf93f6ec95316b15e88deb8"
       },
       {
-       "s": "",
-       "n": "Bsunshine's Theme (Sunshine's Remix)",
-       "u": "https://sounds.redeyerecords.co.uk/191980d.mp3"
+       "s": "04",
+       "n": "Sunshine's Theme (Sunshine's Remix)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239333_48558_40d0427fbcec9b47cb0b640378b5e551"
       },
       {
-       "s": "",
-       "n": "Cmemory (Part One)",
-       "u": "https://sounds.redeyerecords.co.uk/191980e.mp3"
+       "s": "05",
+       "n": "Memory (Part One)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239334_48558_6c5760d5c70997bf63b1a80914bf67be"
       },
       {
-       "s": "",
-       "n": "Dsting Ray (Version)",
-       "u": "https://sounds.redeyerecords.co.uk/191980f.mp3"
+       "s": "06",
+       "n": "Sting Ray (Version)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239335_48558_17c4a4749aca251dc2427b6dc6e268ef"
       },
       {
-       "s": "",
-       "n": "Ddeep Flute Dub",
-       "u": "https://sounds.redeyerecords.co.uk/191980g.mp3"
+       "s": "07",
+       "n": "Deep Flute Dub",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239336_48558_47c4d5ef7d76a38ad45277a606552b92"
+      },
+      {
+       "s": "08",
+       "n": "Desert Moon (Luna Del Seuno)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239385_48558_4615eb9b4eaee046358c728b9909795a"
+      },
+      {
+       "s": "09",
+       "n": "Sunshine's Theme (Half Tab remix)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239386_48558_b85bc39d8aabf7ac7c88e05adeae9a99"
       }
      ],
      "st": "in",
@@ -210154,13 +210164,46 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Green Room",
        "u": "https://sounds.redeyerecords.co.uk/194127.mp3"
+      },
+      {
+       "s": "",
+       "n": "Cudlles",
+       "u": "https://sounds.redeyerecords.co.uk/194127b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Te Quiero",
+       "u": "https://sounds.redeyerecords.co.uk/194127c.mp3"
+      },
+      {
+       "s": "",
+       "n": "DJ Duckhunter",
+       "u": "https://sounds.redeyerecords.co.uk/194127d.mp3"
       }
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-22"
+     "first_seen": "2026-12-22",
+     "tl": [
+      {
+       "s": "",
+       "n": "Green Room"
+      },
+      {
+       "s": "",
+       "n": "Cudlles"
+      },
+      {
+       "s": "",
+       "n": "Te Quiero"
+      },
+      {
+       "s": "",
+       "n": "DJ Duckhunter"
+      }
+     ]
     },
     {
      "a": "GÆG",
@@ -210174,14 +210217,47 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/191880-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A1",
+       "n": "R53",
        "u": "https://sounds.redeyerecords.co.uk/191880.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Control D",
+       "u": "https://sounds.redeyerecords.co.uk/191880b.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Strawberry",
+       "u": "https://sounds.redeyerecords.co.uk/191880c.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Kichijoan",
+       "u": "https://sounds.redeyerecords.co.uk/191880d.mp3"
       }
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-22"
+     "first_seen": "2026-12-22",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "R53"
+      },
+      {
+       "s": "A2",
+       "n": "Control D"
+      },
+      {
+       "s": "B1",
+       "n": "Strawberry"
+      },
+      {
+       "s": "B2",
+       "n": "Kichijoan"
+      }
+     ]
     },
     {
      "a": "VA",
@@ -210195,14 +210271,96 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/191870-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/191870.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/191870b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/191870c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/191870d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/191870e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/191870f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/191870g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/191870h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/191870i.mp3"
       }
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-22"
+     "first_seen": "2026-12-22",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Franco Falsini, Ubj - Out Of The Sun"
+      },
+      {
+       "s": "A2",
+       "n": "Mreux, Omar J - The Silence"
+      },
+      {
+       "s": "B1",
+       "n": "M.s.b. - Heart Thinks Wide"
+      },
+      {
+       "s": "B2",
+       "n": "Mamukata - Earth Dance Theme"
+      },
+      {
+       "s": "B3",
+       "n": "Sigillum S Vs Out Of Body Experience - Password To Paradise"
+      },
+      {
+       "s": "C1",
+       "n": "Francesco Passantino - Mono Synth"
+      },
+      {
+       "s": "C2",
+       "n": "Activator DJ & Spettrale - The Indipendence Pray"
+      },
+      {
+       "s": "D1",
+       "n": "Almamegretta - Alma Dub"
+      },
+      {
+       "s": "D2",
+       "n": "Surya - Serial Piller"
+      },
+      {
+       "s": "D3",
+       "n": "Massimo Giacon - Uaaargh"
+      }
+     ]
     },
     {
      "a": "Joey Daniel",
@@ -210216,14 +210374,33 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/194102-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/194102.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/194102b.mp3"
       }
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-22"
+     "first_seen": "2026-12-22",
+     "tl": [
+      {
+       "s": "",
+       "n": "Need I Say More"
+      },
+      {
+       "s": "",
+       "n": "Move Around"
+      },
+      {
+       "s": "",
+       "n": "Right There"
+      }
+     ]
     },
     {
      "a": "Jump Source",
@@ -210237,14 +210414,100 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/188319-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/188319.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/188319b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/188319c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/188319d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/188319e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/188319f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/188319g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/188319h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/188319i.mp3"
       }
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-22"
+     "first_seen": "2026-12-22",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Nice & Edgy"
+      },
+      {
+       "s": "A2",
+       "n": "Shattered Ft. Helena Deland & Ross Meen"
+      },
+      {
+       "s": "A3",
+       "n": "Affect Ft. Loukeman"
+      },
+      {
+       "s": "B1",
+       "n": "A Dull Knife Ft. Harmony Index"
+      },
+      {
+       "s": "B2",
+       "n": "All You Do Is…"
+      },
+      {
+       "s": "B3",
+       "n": "Endlessly Ft. Bea1991"
+      },
+      {
+       "s": "C1",
+       "n": "Fade City Ft. Deaton Chris Anthony"
+      },
+      {
+       "s": "C2",
+       "n": "Fold Ft. Helena Deland & Cfcf"
+      },
+      {
+       "s": "D1",
+       "n": "Empty Bars Ft. Billy Woods"
+      },
+      {
+       "s": "D2",
+       "n": "Museum Fatigue"
+      },
+      {
+       "s": "D3",
+       "n": "Close Ft. Poison Girlfriend"
+      }
+     ]
     },
     {
      "a": "Kirik",
@@ -210258,14 +210521,78 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/194101-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/194101.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/194101b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/194101c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/194101d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/194101e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/194101f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/194101g.mp3"
       }
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-22"
+     "first_seen": "2026-12-22",
+     "tl": [
+      {
+       "s": "",
+       "n": "Meaning"
+      },
+      {
+       "s": "",
+       "n": "Masquerade"
+      },
+      {
+       "s": "",
+       "n": "Jogo Jogo"
+      },
+      {
+       "s": "",
+       "n": "Put The Phone Down"
+      },
+      {
+       "s": "",
+       "n": "Unknown Land"
+      },
+      {
+       "s": "",
+       "n": "Never Look Back"
+      },
+      {
+       "s": "",
+       "n": "Busy Line"
+      },
+      {
+       "s": "",
+       "n": "I Still Love You"
+      }
+     ]
     },
     {
      "a": "Matthias",
@@ -210301,7 +210628,25 @@
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-22"
+     "first_seen": "2026-12-22",
+     "tl": [
+      {
+       "s": "",
+       "n": "Leaf Blade"
+      },
+      {
+       "s": "",
+       "n": "Scar Of Shadows"
+      },
+      {
+       "s": "",
+       "n": "Genesis"
+      },
+      {
+       "s": "",
+       "n": "Thunder In The Light"
+      }
+     ]
     },
     {
      "a": "New London School Of Electronics",
@@ -210315,14 +210660,29 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/191871-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Voices Of The Rainforest",
        "u": "https://sounds.redeyerecords.co.uk/191871.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Voices Of The Rainforest -Live At The Erotica, Paris (Blackout Mix)",
+       "u": "https://sounds.redeyerecords.co.uk/191871b.mp3"
       }
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-22"
+     "first_seen": "2026-12-22",
+     "tl": [
+      {
+       "s": "A",
+       "n": "Voices Of The Rainforest"
+      },
+      {
+       "s": "B",
+       "n": "Voices Of The Rainforest -Live At The Erotica, Paris (Blackout Mix)"
+      }
+     ]
     },
     {
      "a": "Paperkraft",
@@ -210336,14 +210696,47 @@
      "cover": "https://www.redeyerecords.co.uk/imagery/185809-2.jpg",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A1",
+       "n": "Play Somethin’ Nasty",
        "u": "https://sounds.redeyerecords.co.uk/185809.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "Funky Bluh Bluh",
+       "u": "https://sounds.redeyerecords.co.uk/185809b.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Drop The O.s.b",
+       "u": "https://sounds.redeyerecords.co.uk/185809c.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "Let It Whip",
+       "u": "https://sounds.redeyerecords.co.uk/185809d.mp3"
       }
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-22"
+     "first_seen": "2026-12-22",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Play Somethin’ Nasty"
+      },
+      {
+       "s": "A2",
+       "n": "Funky Bluh Bluh"
+      },
+      {
+       "s": "B1",
+       "n": "Drop The O.s.b"
+      },
+      {
+       "s": "B2",
+       "n": "Let It Whip"
+      }
+     ]
     },
     {
      "a": "Fabio Alampi",
@@ -210358,13 +210751,37 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "A Fabio Alampi - A Day In The Forest",
        "u": "https://sounds.redeyerecords.co.uk/193929.mp3"
+      },
+      {
+       "s": "",
+       "n": "Umami",
+       "u": "https://sounds.redeyerecords.co.uk/193929b.mp3"
+      },
+      {
+       "s": "",
+       "n": "The Temple Of The Shadows",
+       "u": "https://sounds.redeyerecords.co.uk/193929c.mp3"
       }
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-22"
+     "first_seen": "2026-12-22",
+     "tl": [
+      {
+       "s": "",
+       "n": "A Fabio Alampi - A Day In The Forest"
+      },
+      {
+       "s": "",
+       "n": "Umami"
+      },
+      {
+       "s": "",
+       "n": "The Temple Of The Shadows"
+      }
+     ]
     },
     {
      "a": "Rene Wise",
@@ -210379,13 +210796,46 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Relax",
        "u": "https://sounds.redeyerecords.co.uk/181836.mp3"
+      },
+      {
+       "s": "",
+       "n": "Chomp Chomp",
+       "u": "https://sounds.redeyerecords.co.uk/181836b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Cave",
+       "u": "https://sounds.redeyerecords.co.uk/181836c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Deep Under",
+       "u": "https://sounds.redeyerecords.co.uk/181836d.mp3"
       }
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-22"
+     "first_seen": "2026-12-22",
+     "tl": [
+      {
+       "s": "",
+       "n": "Relax"
+      },
+      {
+       "s": "",
+       "n": "Chomp Chomp"
+      },
+      {
+       "s": "",
+       "n": "Cave"
+      },
+      {
+       "s": "",
+       "n": "Deep Under"
+      }
+     ]
     },
     {
      "a": "Sansibar, Z@P",
@@ -210421,7 +210871,25 @@
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-22"
+     "first_seen": "2026-12-22",
+     "tl": [
+      {
+       "s": "",
+       "n": "Nag Nag"
+      },
+      {
+       "s": "",
+       "n": "Selkä Seinää Vasten"
+      },
+      {
+       "s": "",
+       "n": "Jungle Keepers"
+      },
+      {
+       "s": "",
+       "n": "Alt 5"
+      }
+     ]
     }
    ],
    "country": "UK"
@@ -235883,8 +236351,48 @@
      "tr": [
       {
        "s": "",
-       "n": "Claire Shazam",
-       "u": "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3temp/6a27f09481ee9-6a2802896d79c-mp3-temp.mp3"
+       "n": "A1. Karla Bohm - Claire Shazam",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/PINONE_1_v2.mp3"
+      },
+      {
+       "s": "",
+       "n": "A2. Marie Lung - Her Reflection",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/PINONE_2_v2.mp3"
+      },
+      {
+       "s": "",
+       "n": "A3. Tibi Dabo - B.E",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/PINONE_3_v2.mp3"
+      },
+      {
+       "s": "",
+       "n": "B1. Alex Albrecht - Too Much Traffic",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/PINONE_4_v2.mp3"
+      },
+      {
+       "s": "",
+       "n": "B2. Martinou - Stride True",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/PINONE_5_v2.mp3"
+      },
+      {
+       "s": "",
+       "n": "C1. Orion - Horne",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/PINONE_6_v2.mp3"
+      },
+      {
+       "s": "",
+       "n": "C2. Telfort - Proceedings",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/PINONE_7_v2.mp3"
+      },
+      {
+       "s": "",
+       "n": "D1. Carebears - Trebbiantico",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/PINONE_8_v2.mp3"
+      },
+      {
+       "s": "",
+       "n": "D2. Hame - Not So Broken",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/PINONE_9_v2.mp3"
       }
      ],
      "m": "2026-12",
@@ -242797,39 +243305,49 @@
      "cover": "https://s3.amazonaws.com/media.kompakt.fm/01/assets/releases/fitted/6a96cc2f918d4-6a96d44233824-fitted.jpg?v=2",
      "tr": [
       {
-       "s": "",
-       "n": "Adesert Moon",
-       "u": "https://sounds.redeyerecords.co.uk/191980.mp3"
+       "s": "01",
+       "n": "Desert Moon",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239330_48558_a074674febdb3444cb9afb1f63705f79"
       },
       {
-       "s": "",
-       "n": "Aselene's Song",
-       "u": "https://sounds.redeyerecords.co.uk/191980b.mp3"
+       "s": "02",
+       "n": "Selene's Song",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239331_48558_8d39747ff94041c4ae434f980147bd10"
       },
       {
-       "s": "",
-       "n": "Bquiet Earth",
-       "u": "https://sounds.redeyerecords.co.uk/191980c.mp3"
+       "s": "03",
+       "n": "Quiet Earth",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239332_48558_1f884fceacf93f6ec95316b15e88deb8"
       },
       {
-       "s": "",
-       "n": "Bsunshine's Theme (Sunshine's Remix)",
-       "u": "https://sounds.redeyerecords.co.uk/191980d.mp3"
+       "s": "04",
+       "n": "Sunshine's Theme (Sunshine's Remix)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239333_48558_40d0427fbcec9b47cb0b640378b5e551"
       },
       {
-       "s": "",
-       "n": "Cmemory (Part One)",
-       "u": "https://sounds.redeyerecords.co.uk/191980e.mp3"
+       "s": "05",
+       "n": "Memory (Part One)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239334_48558_6c5760d5c70997bf63b1a80914bf67be"
       },
       {
-       "s": "",
-       "n": "Dsting Ray (Version)",
-       "u": "https://sounds.redeyerecords.co.uk/191980f.mp3"
+       "s": "06",
+       "n": "Sting Ray (Version)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239335_48558_17c4a4749aca251dc2427b6dc6e268ef"
       },
       {
-       "s": "",
-       "n": "Ddeep Flute Dub",
-       "u": "https://sounds.redeyerecords.co.uk/191980g.mp3"
+       "s": "07",
+       "n": "Deep Flute Dub",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239336_48558_47c4d5ef7d76a38ad45277a606552b92"
+      },
+      {
+       "s": "08",
+       "n": "Desert Moon (Luna Del Seuno)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239385_48558_4615eb9b4eaee046358c728b9909795a"
+      },
+      {
+       "s": "09",
+       "n": "Sunshine's Theme (Half Tab remix)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239386_48558_b85bc39d8aabf7ac7c88e05adeae9a99"
       }
      ],
      "g": "House",
@@ -398392,7 +398910,18 @@
      "g": "Tech House / Disco",
      "url": "https://www.sideone.pl/product-pol-48246-Need-I-Say-More-EP.html",
      "cover": "https://www.sideone.pl/hpeciai/5e51fcc9f1e5c9b1dc2d1d305bf99bfb/pol_pl_Need-I-Say-More-EP-48246.jpg",
-     "tr": [],
+     "tr": [
+      {
+       "s": "A",
+       "n": "Clip A",
+       "u": "https://sounds.redeyerecords.co.uk/194102.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/194102b.mp3"
+      }
+     ],
      "m": "2026-11",
      "first_seen": "2026-11-18"
     },
@@ -398406,7 +398935,43 @@
      "g": "Tech House / Disco",
      "url": "https://www.sideone.pl/product-pol-48245-Meaning-LP.html",
      "cover": "https://www.sideone.pl/hpeciai/519b6dfc4a3b282517d4398c86f023a9/pol_pl_Meaning-LP-48245.jpg",
-     "tr": [],
+     "tr": [
+      {
+       "s": "A",
+       "n": "Clip A",
+       "u": "https://sounds.redeyerecords.co.uk/194101.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/194101b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/194101c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/194101d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/194101e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/194101f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/194101g.mp3"
+      }
+     ],
      "st": "in",
      "m": "2026-11",
      "first_seen": "2026-11-18"
@@ -402674,37 +403239,47 @@
       {
        "s": "01",
        "n": "Desert Moon",
-       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239191_48522_83868944acc7c5208b861e8b38f3c9e1"
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239330_48558_a074674febdb3444cb9afb1f63705f79"
       },
       {
        "s": "02",
        "n": "Selene's Song",
-       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239192_48522_7994f226312e62f3bb00a01842e2886c"
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239331_48558_8d39747ff94041c4ae434f980147bd10"
       },
       {
        "s": "03",
        "n": "Quiet Earth",
-       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239193_48522_2666165556a12bcbd74294fc03db20f9"
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239332_48558_1f884fceacf93f6ec95316b15e88deb8"
       },
       {
        "s": "04",
        "n": "Sunshine's Theme (Sunshine's Remix)",
-       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239194_48522_45d01fcba2230eb6d725c6e2f0740115"
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239333_48558_40d0427fbcec9b47cb0b640378b5e551"
       },
       {
        "s": "05",
        "n": "Memory (Part One)",
-       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239195_48522_a6387986ef0a4af0338ec9d8ca6a7fc9"
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239334_48558_6c5760d5c70997bf63b1a80914bf67be"
       },
       {
        "s": "06",
        "n": "Sting Ray (Version)",
-       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239196_48522_cf1411a7ca36c4170994da8a2dd50832"
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239335_48558_17c4a4749aca251dc2427b6dc6e268ef"
       },
       {
        "s": "07",
        "n": "Deep Flute Dub",
-       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239197_48522_66cb4e6e0458305b8cbe6584142a28ad"
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239336_48558_47c4d5ef7d76a38ad45277a606552b92"
+      },
+      {
+       "s": "08",
+       "n": "Desert Moon (Luna Del Seuno)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239385_48558_4615eb9b4eaee046358c728b9909795a"
+      },
+      {
+       "s": "09",
+       "n": "Sunshine's Theme (Half Tab remix)",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239386_48558_b85bc39d8aabf7ac7c88e05adeae9a99"
       }
      ],
      "st": "in",
