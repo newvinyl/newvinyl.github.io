@@ -70,6 +70,12 @@ Discogs: kein früheres Vinyl, kein «repress»/«reissue»). Lässt sich das ni
 **Signature-Farbe Gelb #fbed4f (Nutzer, 06.12.26):** Gelb ist unsere Signature-Farbe, auf Instagram und auf der Website (Mint #8fd3b0 dort überall durch Gelb ersetzt, `--neon`). Kein Mint mehr in neuen Designs.
 **Karussell-Regel (Nutzer, 01.12.26):** nie weisser Hintergrund, Schrift immer gelb (`yellow_ground()` in genre_carousel.py).
 
+**Platte des Tages: nur ausgestaltete Covers (Nutzer, 22.12.26, gilt immer):** Für die Platte des Tages nur Platten, deren
+Cover über die ganze Fläche gestaltet ist (Foto, Grafik oder Typo randlos über das ganze Quadrat, z. B. Mr. G – RSD 2021
+Unreleased Gemz Vol. 3). Nie ein Foto der Platte oder des Labels, keine weisse/schwarze Fläche, keine Standardhülle mit Loch.
+Das Karussell-Design der Platte des Tages ist das vom 16.12.26 (Operator – Island Nights, `fresh_slide` in genre_carousel.py),
+nicht das Beat-Reel. Gibt es keine frische Platte mit ausgestaltetem Cover, an dem Tag keine Platte des Tages.
+
 **PLATTEN OHNE COVER WIEDER ERLAUBT (Nutzer, 11.12.26: «Es dürfen auch Platten ohne Cover sein. Diese Regel wieder
 verwerfen.») – gilt vor allen älteren Regeln unten («keine Platten-Fotos», «keine Platte in schwarzer Hülle»):** Zeigt das
 Shop-Bild die Platte/das Label statt eines gedruckten Covers, darf die Platte ins Digs. Ein echtes
