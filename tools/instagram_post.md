@@ -77,8 +77,13 @@ Unreleased Gemz Vol. 3). Nie ein Foto der Platte oder des Labels, keine weisse/s
 Millenia (Label auf Weiss)). **Immer Covers in Top-Auflösung** (Nutzer, 22.12.26): mind. ca. 1000 px; ist das Shop-Bild
 kleiner, eine hochaufgelöste Quelle desselben Covers suchen (Bandcamp `_10.jpg`, Label, anderer Shop, Juno `full`) und in
 `tools/cover_override.json` eintragen, sonst die nächste Platte nehmen.
-Das Karussell-Design der Platte des Tages ist das vom 16.12.26 (Operator – Island Nights, `fresh_slide` in genre_carousel.py),
-nicht das Beat-Reel. Gibt es keine frische Platte mit ausgestaltetem Cover, an dem Tag keine Platte des Tages.
+Das Karussell-Design der Platte des Tages ist das vom 16.12.26 (Operator – Island Nights), nicht das Beat-Reel, seit
+22.12.26 als Stil **«flow»** (`"style": "flow"` in `carousel_pick.json`, `flow_slide` in genre_carousel.py, `tools/flow_bg.py`):
+Cover flach auf dem Hintergrund, ohne Schatten und ohne Effekt; nur der Hintergrund bewegt sich langsam fliessend, kaum
+wahrnehmbar, ein Zyklus pro Slide, kein Takt, kein Zoom, kein Ein-/Ausblenden. Effekt nach Cover: Farbraster (flache
+Grafik), Licht und Korn (Foto), beides (Verläufe). Dunkles Cover: Hintergrund = dunkelste Cover-Farbe; helles Cover: Farbe wie
+bisher. Zeile unter dem Titel: Label + Katalognr. · Datum · Format, kein Genre. Immer der ganze Release, pro Track eine
+Slide (Karussell-Beitrag). Erster Post: Mr. G – RSD 2021 Unreleased Gemz Vol. 3, https://www.instagram.com/p/DhQq29ElRYz/ Gibt es keine frische Platte mit ausgestaltetem Cover, an dem Tag keine Platte des Tages.
 
 **PLATTEN OHNE COVER WIEDER ERLAUBT (Nutzer, 11.12.26: «Es dürfen auch Platten ohne Cover sein. Diese Regel wieder
 verwerfen.») – gilt vor allen älteren Regeln unten («keine Platten-Fotos», «keine Platte in schwarzer Hülle»):** Zeigt das
