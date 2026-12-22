@@ -180,6 +180,8 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
         return snack_slide(R, cov, aud, start, seg_s, out)
     if style == "fullzoom":
         return fullzoom_slide(R, cov, aud, start, seg_s, date_s, out)
+    if style == "flow":
+        return flow_slide(R, cov, aud, start, seg_s, date_s, out)
     import digs_oneview as ov
     seg = digs.fade(digs.seg(aud, start, seg_s), 0.3, 1.2)
     m = seg.mean(1); hop = SR // FPS; n = int(seg_s * FPS)
@@ -275,6 +277,68 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
     if pr.wait() != 0:
         raise RuntimeError("ffmpeg failed")
     os.remove(wav)
+
+def flow_slide(R, cov, aud, start, seg_s, date_s, out):
+    """Record of the day, style "flow" (user 22.12.26): layout of 16.12.26, the cover flat on the ground (no shadow,
+    no effect, nothing turns), only the ground moves slowly and barely visibly (tools/flow_bg.py), no fade in/out.
+    Meta line: label + catalogue no. · date · format, no genre."""
+    import math
+    import digs_oneview as ov
+    import flow_bg
+    seg = digs.fade(digs.seg(aud, start, seg_s), 0.3, 1.2)
+    m = seg.mean(1); hop = SR // FPS; n = int(seg_s * FPS)
+    levs = np.array([np.sqrt(np.mean(m[f * hop:(f + 1) * hop] ** 2)) if f * hop < len(m) else 0 for f in range(n)])
+    levs = np.minimum(1, levs / (levs.max() + 1e-9) * 1.15)
+    wav = out + ".f32"
+    seg.astype("<f4").tofile(wav)
+    side = min(cov.size)
+    sq = cov.convert("RGB").crop(((cov.width - side) // 2, (cov.height - side) // 2, (cov.width + side) // 2, (cov.height + side) // 2))
+    sq880 = sq.resize((880, 880), Image.LANCZOS)
+    title = ov.clean_title(R["t"])
+    lab = R.get("l") if R.get("l") and not re.search(r"\.(com|co\.uk|net|fr|de|nl)$", R["l"], re.I) else ""
+    meta = " · ".join(v for v in [digs.label_cat(lab, R.get("cat")), date_s, R.get("fmt")] if v)
+    BG, INK, FAINT = cover_palette(cov)
+    if not flow_bg.is_light(sq):
+        BG = flow_bg.darkest(sq)
+        FAINT = tuple(int(b_ + (c - b_) * .25) for b_, c in zip(BG, INK))
+    ground = flow_bg.Ground(sq, BG, W, H, seg_s)
+    digs.log("flow ground", BG, ground.effect)
+    fg = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    fg.paste(sq880, (100, 60))
+    d = ImageDraw.Draw(fg)
+    digs.txt(d, (100, 1048), R["a"], 60, INK, maxw=880)
+    fa_, ft_ = digs.fit(d, R["a"], 60, True, 880), digs.fit(d, title, 44, "title", 880)
+    yt = 1048 + fa_.getbbox("gjpqy", anchor="ls")[3] + 9 - ft_.getbbox("ÉÀHdlfk", anchor="ls")[1]
+    digs.txt(d, (102, yt), title, 44, INK, bold="title", maxw=880)
+    digs.txt(d, (102, max(1148, yt + 46)), meta, 28, INK, bold=False, maxw=880)
+    digs.txt(d, (100, 1302), "Available at " + R["shop_full"], 34, INK, bold="strong", maxw=880)
+    d.polygon([(100, 1212), (100, 1236), (121, 1224)], fill=INK)
+    ftr = digs.fit(d, R["tname"], 32, False, 700)
+    d.text((137, 1240), R["tname"], font=ftr, fill=INK, anchor="ls")
+    bx = 137 + int(d.textlength(R["tname"], font=ftr)) + 22
+    d.rectangle([100, 1171, 980, 1173], fill=FAINT)
+    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (W, H), "-r", str(FPS), "-i", "-",
+           "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", wav,
+           "-c:v", "libx264", "-profile:v", "high", "-level", "4.0", "-pix_fmt", "yuv420p", "-b:v", "8M", "-maxrate", "10M", "-bufsize", "16M",
+           "-g", "60", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2", "-movflags", "+faststart", "-shortest", out]
+    pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    for f in range(n):
+        im = ground.frame(f / FPS)
+        im.paste(fg, (0, 0), fg)
+        dd = ImageDraw.Draw(im)
+        dd.rectangle([100, 1169, 100 + 880 * (f + 1) / n, 1175], fill=INK)
+        for k in range(5):
+            ph = math.sin(f * 0.45 + k * 1.7) * 0.5 + 0.5
+            h = 6 + 22 * levs[f] * (0.4 + 0.6 * ph)
+            dd.rectangle([bx + k * 13, 1238 - h, bx + 8 + k * 13, 1238], fill=INK)
+        if f == 15:
+            im.save(out.replace(".mp4", ".jpg"), quality=90)
+        pr.stdin.write(im.tobytes())
+    pr.stdin.close()
+    if pr.wait() != 0:
+        raise RuntimeError("ffmpeg failed")
+    os.remove(wav)
+
 
 def fullzoom_slide(R, cov, aud, start, seg_s, date_s, out):
     """Test design (user, 11.12.26): the record fills the full slide height, left/right may be cut off, nothing spins,
