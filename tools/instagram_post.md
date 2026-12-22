@@ -72,7 +72,11 @@ Discogs: kein früheres Vinyl, kein «repress»/«reissue»). Lässt sich das ni
 
 **Platte des Tages: nur ausgestaltete Covers (Nutzer, 22.12.26, gilt immer):** Für die Platte des Tages nur Platten, deren
 Cover über die ganze Fläche gestaltet ist (Foto, Grafik oder Typo randlos über das ganze Quadrat, z. B. Mr. G – RSD 2021
-Unreleased Gemz Vol. 3). Nie ein Foto der Platte oder des Labels, keine weisse/schwarze Fläche, keine Standardhülle mit Loch.
+Unreleased Gemz Vol. 3). Nie ein Foto der Platte oder des Labels, keine weisse/schwarze Fläche, keine Standardhülle mit Loch
+(Nutzer: «Solche nie», z. B. Mood II Swing – Penetration (Groovin GR-12142, weisses Label auf Schwarz) und Laurent – Lost in
+Millenia (Label auf Weiss)). **Immer Covers in Top-Auflösung** (Nutzer, 22.12.26): mind. ca. 1000 px; ist das Shop-Bild
+kleiner, eine hochaufgelöste Quelle desselben Covers suchen (Bandcamp `_10.jpg`, Label, anderer Shop, Juno `full`) und in
+`tools/cover_override.json` eintragen, sonst die nächste Platte nehmen.
 Das Karussell-Design der Platte des Tages ist das vom 16.12.26 (Operator – Island Nights, `fresh_slide` in genre_carousel.py),
 nicht das Beat-Reel. Gibt es keine frische Platte mit ausgestaltetem Cover, an dem Tag keine Platte des Tages.
 
