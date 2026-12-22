@@ -313,7 +313,10 @@ const sprites = meta.cover_info.elements.map((e) => b64(path.join('sprites', e.f
     const ty0 = TY - (AL.length - 1) * 64;
     const TL = [];
     AL.forEach((ln, k) => TL.push(['56px Archivo', ln, TX, ty0 + k * 64]));
-    TL.push(['italic 46px Libre', M.title, TX, TY + 70]);
+    // long titles shrink to fit the 840 px text column (22.12.26: «… (Wipe The Needle Remixes)» ran off the frame)
+    let tsz = 46; ctx.font = 'italic 46px Libre';
+    while (tsz > 28 && ctx.measureText(M.title).width > 840) { tsz -= 2; ctx.font = 'italic ' + tsz + 'px Libre'; }
+    TL.push(['italic ' + tsz + 'px Libre', M.title, TX, TY + 70 + (46 - tsz) / 2]);
     TL.push(['28px HankenB', M.label, TX, TY + 138]);
     const HOLES = TL.map(([f, t2, x, y], k) => { ctx.font = f; const h = [58, 60, 32][Math.min(2, k - AL.length + 1 < 0 ? 0 : k - AL.length + 1)]; return [x - 16, y - 12, ctx.measureText(t2).width + 32, h + 22]; });
     for (let k = 0; k + 1 < HOLES.length; k++) HOLES[k][3] = Math.max(HOLES[k][3], HOLES[k + 1][1] - HOLES[k][1]);
