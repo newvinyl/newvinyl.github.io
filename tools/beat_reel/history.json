@@ -46,5 +46,53 @@
     "feel": "bounce"
    }
   ]
+ },
+ {
+  "name": "beat-reel-261222-vick-lavender-30s-d5",
+  "key": "vick lavender, ron carroll|all i got for you (is love) (wipe the needle remixes)",
+  "style": {
+   "typo": 0.152,
+   "graphic": 0.548,
+   "photo": 0.3
+  },
+  "feel": "bounce",
+  "kick": 0.842,
+  "scenes": [
+   {
+    "move": "hold",
+    "beats": 4,
+    "feel": "bounce"
+   },
+   {
+    "move": "echo",
+    "beats": 8,
+    "feel": "sway"
+   },
+   {
+    "move": "tile",
+    "beats": 16,
+    "feel": "sway"
+   },
+   {
+    "move": "rotate_field",
+    "beats": 16,
+    "feel": "sway"
+   },
+   {
+    "move": "slices",
+    "beats": 8,
+    "feel": "bounce"
+   },
+   {
+    "move": "word_stack",
+    "beats": 8,
+    "feel": "bounce"
+   },
+   {
+    "move": "tile_shuffle",
+    "beats": 8,
+    "feel": "bounce"
+   }
+  ]
  }
 ]
