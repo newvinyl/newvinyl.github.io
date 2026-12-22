@@ -192,6 +192,24 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
     sq = sq.resize((960, 960), Image.LANCZOS)
     import coverlife
     sq880, disc = sq.resize((880, 880), Image.LANCZOS), coverlife.record_disc(sq)
+    # Record photo without a sleeve (user 22.12.26: «Lass die weisse Fläche oder manchmal auch die schwarze Fläche
+    # jeweils weg»): only the round record is shown, on the slide colour, without the white/black square around it.
+    # The disc is cut out of the full-size picture and fills the 880 px cover area; the square shadow becomes round.
+    disc_mask = None
+    if disc is not None:
+        cx_, cy_, r_ = disc[0] * 960, disc[1] * 960, disc[2] * 960
+        half = r_ * 1.02
+        if half <= min(cx_, cy_, 960 - cx_, 960 - cy_) + 4:
+            box = (cx_ - half, cy_ - half, cx_ + half, cy_ + half)
+            sc_ = 880 / (2 * half)
+            big = cov.convert("RGB").resize((round(cov.width * sc_ * 960 / side), round(cov.height * sc_ * 960 / side)), Image.LANCZOS)
+            ox, oy = (cov.width - side) / 2 * sc_ * 960 / side, (cov.height - side) / 2 * sc_ * 960 / side
+            x0, y0 = round(ox + box[0] * sc_), round(oy + box[1] * sc_)
+            sq880 = big.crop((x0, y0, x0 + 880, y0 + 880))
+            disc = (0.5, 0.5, r_ / (2 * half))
+            yy, xx = np.mgrid[0:880, 0:880]
+            rr_ = r_ * sc_ - 0.5
+            disc_mask = Image.fromarray((np.clip(rr_ - np.hypot(xx - 439.5, yy - 439.5), 0, 1.5) / 1.5 * 255).astype(np.uint8), "L")
     title = ov.clean_title(R["t"])
     lab = R.get("l") if R.get("l") and not re.search(r"\.(com|co\.uk|net|fr|de|nl)$", R["l"], re.I) else ""
     gen = (R.get("gfull") or "").split(" · ")[0].split(" / ")[0].strip()
@@ -213,7 +231,11 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
     # very light, soft shadow under the cover (user, 17.11.26), cast at an angle: only visible right and bottom
     from PIL import ImageFilter
     sh = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(sh).rectangle([100 + 12, 60 + 12, 980 + 12, 940 + 12], fill=255)
+    if disc_mask is not None:
+        rd = disc[2] * 880
+        ImageDraw.Draw(sh).ellipse([540 - rd + 12, 500 - rd + 12, 540 + rd + 12, 500 + rd + 12], fill=255)
+    else:
+        ImageDraw.Draw(sh).rectangle([100 + 12, 60 + 12, 980 + 12, 940 + 12], fill=255)
     sh = sh.filter(ImageFilter.GaussianBlur(8)).point(lambda v: int(v * 0.18))
     base = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), base, sh)
     d = ImageDraw.Draw(base)
@@ -236,7 +258,7 @@ def fresh_slide(R, cov, aud, start, seg_s, date_s, out, style=None):
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for f in range(n):
         im = base.copy()                                       # kein Zoom mehr, Cover immer ganz (Nutzer, 02.12.26)
-        im.paste(coverlife.spin(sq880, disc, f / FPS), (100, 60))   # Platten-Fotos drehen mit 33 1/3 rpm
+        im.paste(coverlife.spin(sq880, disc, f / FPS), (100, 60), disc_mask)   # Platten-Fotos drehen mit 33 1/3 rpm; ohne Fläche (22.12.26)
         dd = ImageDraw.Draw(im)
         dd.rectangle([100, 1169, 100 + 880 * (f + 1) / n, 1175], fill=INK)
         for k in range(5):
