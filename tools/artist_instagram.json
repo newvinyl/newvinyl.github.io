@@ -4155,5 +4155,44 @@
  },
  "counterchange": null,
  "dj quiz": null,
- "s.r.": null
+ "s.r.": null,
+ "dialog": {
+  "handle": "dialogsound",
+  "kind": "artist",
+  "followers": 2771,
+  "checked": "2026-12-23",
+  "note": "not taggable via API (personal account), mention only"
+ },
+ "klape nunsen": {
+  "handle": "klapenunsen",
+  "kind": "label",
+  "followers": 1953,
+  "checked": "2026-12-23"
+ },
+ "javier salazar": {
+  "handle": "javrsalazar",
+  "kind": "artist",
+  "followers": 2044,
+  "checked": "2026-12-23",
+  "note": "not taggable via API (personal account), mention only"
+ },
+ "noah sfar": {
+  "handle": "noahsfar",
+  "kind": "artist",
+  "followers": 839,
+  "checked": "2026-12-23",
+  "note": "not taggable via API (personal account), mention only"
+ },
+ "ian tocor": {
+  "handle": "iantocor",
+  "kind": "artist",
+  "followers": 820,
+  "checked": "2026-12-23"
+ },
+ "outlander wax records": {
+  "handle": "outlander_wax_records",
+  "kind": "label",
+  "followers": 81,
+  "checked": "2026-12-23"
+ }
 }
