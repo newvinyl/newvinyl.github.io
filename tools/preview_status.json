@@ -1,21 +1,21 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "total": {
-  "records": 4601,
-  "tracks": 4477,
+  "records": 4749,
+  "tracks": 4605,
   "clip": 15,
-  "none": 109
+  "none": 129
  },
  "shops": {
   "Hardwax": {
-   "records": 293,
-   "tracks": 292,
+   "records": 306,
+   "tracks": 305,
    "clip": 0,
    "none": 1
   },
   "Rush Hour": {
-   "records": 22,
-   "tracks": 22,
+   "records": 24,
+   "tracks": 24,
    "clip": 0,
    "none": 0
   },
@@ -26,16 +26,16 @@
    "none": 5
   },
   "Clone": {
-   "records": 570,
-   "tracks": 570,
+   "records": 592,
+   "tracks": 591,
    "clip": 0,
-   "none": 0
+   "none": 1
   },
   "Redeye Records": {
-   "records": 1016,
-   "tracks": 987,
+   "records": 1024,
+   "tracks": 994,
    "clip": 8,
-   "none": 21
+   "none": 22
   },
   "Yoyaku": {
    "records": 310,
@@ -62,16 +62,22 @@
    "none": 37
   },
   "Vinyl Underground": {
-   "records": 465,
-   "tracks": 457,
+   "records": 469,
+   "tracks": 462,
    "clip": 0,
-   "none": 8
+   "none": 7
+  },
+  "Sound Metaphors": {
+   "records": 17,
+   "tracks": 12,
+   "clip": 0,
+   "none": 5
   },
   "Discos Paradiso": {
-   "records": 36,
-   "tracks": 33,
+   "records": 71,
+   "tracks": 62,
    "clip": 0,
-   "none": 3
+   "none": 9
   },
   "Syncrophone": {
    "records": 98,
@@ -97,15 +103,21 @@
    "clip": 0,
    "none": 4
   },
+  "Carpet & Snares": {
+   "records": 27,
+   "tracks": 19,
+   "clip": 0,
+   "none": 8
+  },
   "KMA60": {
-   "records": 34,
-   "tracks": 30,
+   "records": 37,
+   "tracks": 33,
    "clip": 0,
    "none": 4
   },
   "Side One": {
-   "records": 212,
-   "tracks": 205,
+   "records": 223,
+   "tracks": 216,
    "clip": 0,
    "none": 7
   },
@@ -122,8 +134,8 @@
    "none": 0
   },
   "Ultrasuoni": {
-   "records": 120,
-   "tracks": 120,
+   "records": 126,
+   "tracks": 126,
    "clip": 0,
    "none": 0
   },
@@ -134,11 +146,11 @@
    "none": 3
   }
  },
- "pages_checked": 24,
- "new_from_shop_pages": 11,
- "copied_from_other_shop": 5,
- "broken_clips_removed": 2,
- "clips_verified": 17001,
+ "pages_checked": 20,
+ "new_from_shop_pages": 3,
+ "copied_from_other_shop": 9,
+ "broken_clips_removed": 4,
+ "clips_verified": 17330,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -152,17 +164,17 @@
    "sample": []
   },
   "bordelloaparigi.com": {
-   "clips": 572,
+   "clips": 599,
    "failed": 0,
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 2054,
+   "clips": 2081,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1761,
+   "clips": 1846,
    "failed": 0,
    "sample": []
   },
@@ -187,12 +199,12 @@
    "sample": []
   },
   "media.hardwax.com": {
-   "clips": 1528,
+   "clips": 1581,
    "failed": 0,
    "sample": []
   },
   "objectstore.true.nl": {
-   "clips": 254,
+   "clips": 263,
    "failed": 0,
    "sample": []
   },
@@ -209,7 +221,7 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 3172,
+   "clips": 3177,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
@@ -234,8 +246,8 @@
    ]
   },
   "www.juno.co.uk": {
-   "clips": 2685,
-   "failed": 2685,
+   "clips": 2712,
+   "failed": 2712,
    "sample": [
     "https://www.juno.co.uk/MP3/SF1009968-01-01-01.mp3",
     "https://www.juno.co.uk/MP3/SF1009968-01-01-02.mp3",
@@ -243,12 +255,12 @@
    ]
   },
   "www.sideone.pl": {
-   "clips": 1166,
+   "clips": 1230,
    "failed": 0,
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 590,
+   "clips": 622,
    "failed": 0,
    "sample": []
   },
