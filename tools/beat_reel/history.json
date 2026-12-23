@@ -94,5 +94,53 @@
     "feel": "bounce"
    }
   ]
+ },
+ {
+  "name": "beat-reel-261223-error-403-30s-d5",
+  "key": "ian tocor & joseph schiano di lombo|error 403 ep",
+  "style": {
+   "typo": 0.414,
+   "graphic": 0.09,
+   "photo": 0.495
+  },
+  "feel": "float",
+  "kick": 0.146,
+  "scenes": [
+   {
+    "move": "hold",
+    "beats": 4,
+    "feel": "float"
+   },
+   {
+    "move": "zoom_detail",
+    "beats": 8,
+    "feel": "float"
+   },
+   {
+    "move": "mosaic",
+    "beats": 16,
+    "feel": "float"
+   },
+   {
+    "move": "slices",
+    "beats": 8,
+    "feel": "float"
+   },
+   {
+    "move": "rows_slide",
+    "beats": 8,
+    "feel": "float"
+   },
+   {
+    "move": "explode",
+    "beats": 16,
+    "feel": "float"
+   },
+   {
+    "move": "mirror",
+    "beats": 16,
+    "feel": "float"
+   }
+  ]
  }
 ]
