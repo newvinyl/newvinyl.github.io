@@ -21437,7 +21437,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     }
    ],
    "country": "DE"
@@ -163684,7 +163685,7 @@
        "u": "https://sounds.redeyerecords.co.uk/192724i.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "g": "Techno",
      "tl": [
       {
@@ -164084,7 +164085,7 @@
      "p": 29.03,
      "url": "https://www.redeyerecords.co.uk/vinyl/200684-smallvillelp19-billus-tumbling-cycles/",
      "cover": "https://www.redeyerecords.co.uk/imagery/192108-2.jpg",
-     "st": "in",
+     "st": "out",
      "g": "House",
      "tr": [
       {
@@ -164956,7 +164957,7 @@
      "url": "https://www.redeyerecords.co.uk/vinyl/200801-xl1697t-blawan-gi-mi-keys-back-auto-fake/",
      "cover": "https://www.redeyerecords.co.uk/imagery/3201417-2.jpg",
      "g": "Techno",
-     "st": "out",
+     "st": "in",
      "tr": [
       {
        "s": "1",
@@ -165329,7 +165330,7 @@
      "url": "https://www.redeyerecords.co.uk/vinyl/201348-mfm088-o-yuki-conjugate-and-philipp-otterbach-sleep-machines/",
      "cover": "https://www.redeyerecords.co.uk/imagery/703340-2.jpg",
      "g": "Ambient",
-     "st": "out",
+     "st": "in",
      "tr": [
       {
        "s": "",
@@ -168851,7 +168852,7 @@
        "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/08_Eternal_Battle_feat_Abby_Sundborn_-_Maryos_Syawish.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "tl": [
       {
        "s": "",
@@ -178767,7 +178768,7 @@
        "u": "https://sounds.redeyerecords.co.uk/188418d.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "d": "Exp. 4 Dec",
      "g": "House",
      "m": "2026-11",
@@ -184878,7 +184879,7 @@
        "u": "https://sounds.redeyerecords.co.uk/193639d.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "g": "Techno",
      "tl": [
       {
@@ -188995,7 +188996,7 @@
      "url": "https://www.redeyerecords.co.uk/vinyl/203223-mslp022-various-artists-dub-meets-techno-v-2/",
      "cover": "https://www.redeyerecords.co.uk/imagery/193723-2.jpg",
      "g": "Techno",
-     "st": "out",
+     "st": "pre",
      "tr": [
       {
        "s": "",
@@ -192571,7 +192572,7 @@
       }
      ],
      "d": "Exp. 4 Dec",
-     "st": "pre",
+     "st": "out",
      "tl": [
       {
        "s": "",
@@ -195286,7 +195287,7 @@
        "u": "https://sounds.redeyerecords.co.uk/193847d.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "g": "House",
      "tl": [
       {
@@ -195808,7 +195809,7 @@
        "u": "https://sounds.redeyerecords.co.uk/3201537d.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "g": "House",
      "tl": [
       {
@@ -196571,7 +196572,7 @@
        "u": "https://sounds.redeyerecords.co.uk/800859i.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "g": "Techno",
      "tl": [
       {
@@ -206848,7 +206849,7 @@
      "g": "Deep House · Reissue",
      "url": "https://www.redeyerecords.co.uk/vinyl/202310-mfn1210-global-communication-the-way-the-deep/",
      "cover": "https://www.redeyerecords.co.uk/imagery/193127-2.jpg",
-     "st": "in",
+     "st": "out",
      "tr": [
       {
        "s": "",
@@ -230682,7 +230683,7 @@
      "m": "2026-11",
      "first_seen": "2026-11-27",
      "gk": "variousartists|witness09",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Ageless, Aline Umber, Dan Ghenacia",
@@ -235607,7 +235608,7 @@
      "g": "Tech House",
      "url": "https://yoyaku.io/release/qb-1-pulse-works-royal062/",
      "cover": "https://yoyaku.io/wp-content/uploads/2026/09/ROYAL062-400x400.jpg",
-     "st": "in",
+     "st": "pre",
      "tr": [
       {
        "s": "01",
@@ -236277,7 +236278,7 @@
      "g": "Breakbeat / Electro",
      "url": "https://yoyaku.io/release/yoofee-green-eyes-cvr02/",
      "cover": "https://yoyaku.io/wp-content/uploads/2026/09/CVR02-400x400.jpg",
-     "st": "in",
+     "st": "pre",
      "tr": [
       {
        "s": "1",
@@ -237053,7 +237054,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-17",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Moodymann",
@@ -238070,7 +238071,7 @@
      "m": "2026-12",
      "first_seen": "2026-12-19",
      "gk": "va|30yearsoffreerangevol4",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Alton Miller",
@@ -238529,7 +238530,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-19",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Michael Wagner",
@@ -239180,7 +239181,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "V/A(Audio Werner,Melina & Jakob Seidensticker,...)",
@@ -239215,7 +239217,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "DJ Plant Texture",
@@ -239270,7 +239273,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "NVST",
@@ -239310,7 +239314,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Billus",
@@ -239355,7 +239360,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Julius Steinhoff",
@@ -239410,7 +239416,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "pre"
     },
     {
      "a": "Joe Davies",
@@ -239445,7 +239452,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Lawrence",
@@ -239475,7 +239483,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Sven Tasnadi",
@@ -239510,7 +239519,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Rhythim Is Rhythim",
@@ -239565,7 +239575,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Various Artists",
@@ -239615,7 +239626,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Isolée",
@@ -239680,7 +239692,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Edward",
@@ -239760,7 +239773,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Eden Burns x Dadada",
@@ -239795,7 +239809,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Huge Jackman",
@@ -239830,7 +239845,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Dino Sabatini & Luigi Tozzi",
@@ -239886,7 +239902,8 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-24",
-     "gk": "dinosabatiniluigitozzi|xaman"
+     "gk": "dinosabatiniluigitozzi|xaman",
+     "st": "in"
     },
     {
      "a": "The Mountain People",
@@ -239921,7 +239938,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "pre"
     },
     {
      "a": "The Mountain People",
@@ -239956,7 +239974,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Transcendental Amor Organization",
@@ -239996,7 +240015,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Chloé",
@@ -240082,7 +240102,8 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-24",
-     "gk": "chloe|shapeoftheunknown"
+     "gk": "chloe|shapeoftheunknown",
+     "st": "in"
     },
     {
      "a": "Dubtribe Sound System",
@@ -240142,7 +240163,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "MLO",
@@ -240208,7 +240230,8 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-24",
-     "gk": "mlo|lo"
+     "gk": "mlo|lo",
+     "st": "in"
     },
     {
      "a": "Vril , Efdemin",
@@ -240244,7 +240267,8 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-24",
-     "gk": "efdeminvril|endlesspurge"
+     "gk": "efdeminvril|endlesspurge",
+     "st": "in"
     },
     {
      "a": "Youandewan",
@@ -240279,7 +240303,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-24"
+     "first_seen": "2026-12-24",
+     "st": "in"
     },
     {
      "a": "Deadbeat & Paul St Hilaire",
@@ -240335,7 +240360,8 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-24",
-     "gk": "deadbeatandpaulsthilaire|theinfinitydubsessions"
+     "gk": "deadbeatandpaulsthilaire|theinfinitydubsessions",
+     "st": "in"
     },
     {
      "a": "Various Artists",
@@ -240371,7 +240397,8 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-24",
-     "gk": "various|lafontainerecordsvapart2"
+     "gk": "various|lafontainerecordsvapart2",
+     "st": "in"
     }
    ],
    "country": "FR"
@@ -366909,7 +366936,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-19",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Ricardo Villalobos / Underground Resistance / Baris K",
@@ -368380,7 +368407,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-23",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Gabriella Bove",
@@ -381044,7 +381071,7 @@
        "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/JGW-B2-Superman-Lover-Le-Disco-snippet.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-11",
      "first_seen": "2026-11-10",
      "cid": 330344
@@ -381229,7 +381256,7 @@
        "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/B3_Transki_Swamp_Secrets_V2496_SpaventiMSTR_D1644_SNIPPET.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-11",
      "first_seen": "2026-11-12",
      "cid": 330404
@@ -382197,7 +382224,7 @@
        "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/B3.-Indianizer-Radio-Totem-snippet.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-11",
      "first_seen": "2026-11-25",
      "cid": 330664
@@ -382473,7 +382500,7 @@
        "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/Strange-Shadows-Tell_Me_Why_snippet.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-11",
      "first_seen": "2026-11-28",
      "cid": 330708
@@ -383749,7 +383776,7 @@
        "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/SIDE-A-Danny-Owens-Hot-night-in-Ibiza-snippet.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-11",
      "first_seen": "2026-11-30",
      "cid": 330891
@@ -416334,7 +416361,7 @@
        "u": "https://imvbzrbcpbpwuwjizeyo.supabase.co/storage/v1/object/public/audio-previews/previews/stephan-bodzin-x-marc-romboy-the-alchemist-remix-2026-repress/1_2_Stephan_Bodzin_x_Marc_Romboy_-_The_Alchemist_Remastered.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-10",
      "first_seen": "2026-10-26"
     },
@@ -420324,7 +420351,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/11/B2_Reverse-Clone_AFTG05_snpt.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-11",
      "first_seen": "2026-11-20",
      "cid": 46047
@@ -421986,7 +422013,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/11/1_17_Boards-Of-Canada-One-Very-Important-Thought.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-01",
      "cid": 46383
@@ -422230,7 +422257,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/12/1167775d.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-04",
      "cid": 46563
@@ -423697,7 +423724,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/12/FIDESX_SNIPPET_-6-6.-Nothus-Tango-FIDESX7.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-13"
     },
@@ -424453,7 +424480,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/12/1_4_Klon-Dump-Possible.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-18"
     },
@@ -424606,7 +424633,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/12/1_5_Cleyra-Just-Cant-Live-Without-Ya.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "m": "2026-12",
      "first_seen": "2026-12-19"
     },
@@ -424870,7 +424897,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/12/1_3_System-Beat-Vicious-Rumours-Eternal.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-22"
     },
