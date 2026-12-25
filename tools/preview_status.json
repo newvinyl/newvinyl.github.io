@@ -1,8 +1,8 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "total": {
-  "records": 4799,
-  "tracks": 4660,
+  "records": 4827,
+  "tracks": 4688,
   "clip": 15,
   "none": 124
  },
@@ -20,26 +20,26 @@
    "none": 0
   },
   "Decks.de": {
-   "records": 26,
+   "records": 27,
    "tracks": 20,
    "clip": 1,
-   "none": 5
+   "none": 6
   },
   "Clone": {
-   "records": 602,
-   "tracks": 601,
+   "records": 603,
+   "tracks": 602,
    "clip": 0,
    "none": 1
   },
   "Redeye Records": {
-   "records": 1028,
-   "tracks": 998,
+   "records": 1030,
+   "tracks": 1000,
    "clip": 8,
    "none": 22
   },
   "Yoyaku": {
-   "records": 336,
-   "tracks": 334,
+   "records": 346,
+   "tracks": 344,
    "clip": 0,
    "none": 2
   },
@@ -92,8 +92,8 @@
    "none": 0
   },
   "Bordello A Parigi": {
-   "records": 110,
-   "tracks": 107,
+   "records": 122,
+   "tracks": 119,
    "clip": 0,
    "none": 3
   },
@@ -117,9 +117,9 @@
   },
   "Side One": {
    "records": 223,
-   "tracks": 216,
+   "tracks": 217,
    "clip": 0,
-   "none": 7
+   "none": 6
   },
   "SoundGround": {
    "records": 11,
@@ -140,17 +140,17 @@
    "none": 0
   },
   "Rubadub": {
-   "records": 189,
-   "tracks": 186,
+   "records": 191,
+   "tracks": 188,
    "clip": 0,
    "none": 3
   }
  },
- "pages_checked": 31,
- "new_from_shop_pages": 17,
- "copied_from_other_shop": 6,
+ "pages_checked": 22,
+ "new_from_shop_pages": 7,
+ "copied_from_other_shop": 1,
  "broken_clips_removed": 2,
- "clips_verified": 17534,
+ "clips_verified": 17619,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -164,7 +164,7 @@
    "sample": []
   },
   "bordelloaparigi.com": {
-   "clips": 603,
+   "clips": 664,
    "failed": 0,
    "sample": []
   },
@@ -174,7 +174,7 @@
    "sample": []
   },
   "clone.nl": {
-   "clips": 1861,
+   "clips": 1853,
    "failed": 0,
    "sample": []
   },
@@ -189,12 +189,12 @@
    "sample": []
   },
   "dl.dropbox.com": {
-   "clips": 718,
+   "clips": 722,
    "failed": 0,
    "sample": []
   },
   "imvbzrbcpbpwuwjizeyo.supabase.co": {
-   "clips": 100,
+   "clips": 91,
    "failed": 0,
    "sample": []
   },
@@ -221,7 +221,7 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 3208,
+   "clips": 3213,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
@@ -270,7 +270,7 @@
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 799,
+   "clips": 831,
    "failed": 0,
    "sample": []
   },
