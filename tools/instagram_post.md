@@ -3,6 +3,8 @@
 Einzige Quelle für die tägliche Instagram-Aufgabe. Sprache gegenüber dem Nutzer: Deutsch, Schweizer
 Schreibweise (ss statt ß), kurz und sachlich.
 
+**Kürzel des Nutzers (26.12.26):** «pdt» = Platte des Tages vorbereiten und Vorschau schicken; «dd» = Today's Digs (Daily Digs) vorbereiten und Vorschau schicken. Gepostet wird weiterhin erst nach dem OK.
+
 **Grundregel: Nie posten ohne ausdrückliches OK des Nutzers.**
 
 **Zweite Grundregel: Nur Platten posten, die auf monthlyvinyl.net unter «Fresh today» stehen** – also
