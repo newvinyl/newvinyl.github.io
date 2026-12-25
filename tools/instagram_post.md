@@ -12,6 +12,14 @@ Besucher auf der Startseite nicht finden, wird nicht gepostet (27.10.26: TRANSPA
 (Video, Caption, Markierungen) schicken. Gepostet wird erst, wenn er in derselben Unterhaltung
 zustimmt. Änderungswünsche zuerst umsetzen und neu vorlegen.
 
+**Filter lockern, wenn sonst kein Digs entsteht (Nutzer, 25.12.26: «Falls alle durch die Filter fallen, lockern wir die
+Filter entsprechend»).** Findet `tools/digs.py` keine 3 Platten, lockert es selbst stufenweise (`LOOSEN`), nur so weit wie nötig:
+1. dasselbe Label zweimal erlaubt, 2. Platte heute neu in einem Shop, aber bis 3 Tage früher schon in einem anderen Shop,
+3. bis 14 Tage früher, 4. grosse Katalog-Reissues erlaubt. **Nie gelockert:** Sony, Second-hand, Hörprobe, schon gepostet.
+Die Stufe steht im Action-Log («LOOSEN filters») und in `92h6fy/history.json` (`loose`); in der Vorschau nennen, welche
+Regel gelockert wurde und für welche Platte. Scheitert das Digs am Morgen nur an fehlenden Hörproben (25.12.26: Yoyaku,
+Hörproben kamen erst mit der Hörproben-Prüfung um 18:14), nach der Hörproben-Prüfung erneut starten.
+
 **Dritte Grundregel: Respekt vor dem Cover.** Das Artwork gehört Artist, Label und Designer. Darum:
 - Das Cover wird nicht verfremdet, sondern unverändert gezeigt.
 - Ist der Cover-Designer bekannt (Bandcamp-Credits, Discogs «Artwork By»/«Design»), kommt eine Zeile

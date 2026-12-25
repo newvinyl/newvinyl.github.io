@@ -56,7 +56,11 @@ def labkey(it):
     l = re.sub(r"\b(records?|recordings?|music|label|ltd|us|uk|france)\b", " ", l)
     return " ".join(l.split())
 
+LOOSE_LABELS = False     # set by main() when the filters had to be relaxed (user 25.12.26)
+
 def labels_distinct(combo):
+    if LOOSE_LABELS:
+        return True
     ls = [labkey(c["feat"]) for c in combo]
     ls = [l for l in ls if l]
     return len(ls) == len(set(ls))
@@ -189,7 +193,18 @@ def big_reissue(x):
 def re_split_lab(l):
     return re.split(r"\s*[,/]\s*", l)
 
-def candidates(data, day, seen):
+# Stufen der Lockerung (Nutzer 25.12.26: «Falls alle durch die Filter fallen, lockern wir die Filter entsprechend»).
+# Nie gelockert: Sony, Second-hand, Hörprobe, schon gepostet.
+LOOSEN = [
+    (0, False, False, "strict"),
+    (0, True, False, "same label allowed twice"),
+    (3, True, False, "first seen in another shop up to 3 days ago"),
+    (14, True, False, "first seen in another shop up to 14 days ago"),
+    (14, True, True, "reissues of major catalogue LPs allowed"),
+]
+
+def candidates(data, day, seen, window=0, allow_reissue=False):
+    lo = (dt.date.fromisoformat(day) - dt.timedelta(days=window)).isoformat()
     yday = (dt.date.fromisoformat(day) - dt.timedelta(days=1)).isoformat()
     G = {}
     for s in data["shops"]:
@@ -206,13 +221,13 @@ def candidates(data, day, seen):
         if any(rights_blocked(x) for x in arr):
             log("rights block (Sony)", k)
             continue                                                          # Sony rights: Reel blocked in 9 regions
-        if any(big_reissue(x) for x in arr):
+        if not allow_reissue and any(big_reissue(x) for x in arr):
             log("big reissue (major catalogue LP)", k)
             continue                                                          # user rule 06.12.26
         # Gleiche Regel wie «Fresh today» auf der Website: zählt nur, wenn die Platte
         # heute zum ersten Mal in IRGENDEINEM Shop auftaucht (frühestes first_seen)
         first = min((x.get("first_seen") or (x.get("m", "0000-00") + "-01")) for x in arr)
-        if first != day:
+        if first > day or first < lo:
             continue
         new_here = [x for x in arr if x.get("first_seen") == day]
         if not new_here:
@@ -1239,6 +1254,7 @@ def reel_only(a, data, day, date_s, ymd, history, keep, cands, fx, hist_p):
 
 # ---------------------------------------------------------------- main
 def main():
+    global LOOSE_LABELS
     ap = argparse.ArgumentParser()
     ap.add_argument("--date")
     ap.add_argument("--force", action="store_true")
@@ -1277,6 +1293,7 @@ def main():
     log(len(cands), "candidates for", day)
     rate_covers(cands, a.offline)
     banned, picks = set(), None
+    loose = 0
     NP = int(reel_request(day).get("n") or 3)        # number of digs records (3 again since 08.12.26: back to the one view of 04.12.)
     NP_MIN = NP                                      # never fewer
     if keep:
@@ -1302,6 +1319,14 @@ def main():
         if not combo and not want_keys and NP > NP_MIN:
             NP -= 2
             log("not enough records with sharp covers, trying", NP)
+            continue
+        if not combo and not want_keys and loose + 1 < len(LOOSEN):
+            loose += 1
+            window, LOOSE_LABELS, rei, why = LOOSEN[loose]
+            log("LOOSEN filters, level", loose, ":", why)
+            cands = candidates(data, day, seen, window, rei)
+            log(len(cands), "candidates for", day, "at level", loose)
+            rate_covers(cands, a.offline)
             continue
         if not combo:
             raise SystemExit("not enough releases with previews for %s" % day)
@@ -1359,6 +1384,8 @@ def main():
             (", ".join("%s – %s" % (p["a"], p["t"]) for p in nonstrict), ", ".join(p["shop"] for p in nonstrict))) if nonstrict else ""
     entry = {"date": day, "keys": [p["key"] for p in P], "titles": ["%s – %s" % (p["a"], p["t"]) for p in P],
              "shops": [p["shop"] for p in P], "video": base + fname, "looks": looks, "dv": DIGS_V}
+    if loose:
+        entry["loose"] = LOOSEN[loose][3]          # filters relaxed: say so in the preview
     if dhook:
         entry["hook"] = dhook
     files = [vpath, poster]
