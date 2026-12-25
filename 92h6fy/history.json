@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-25",
+  "keys": [
+   "various artists|25 years of moon harbour (part 1)",
+   "o.m.a.r. j.|katharkick",
+   "various artists|xtrictly elektro vol. 6 ep"
+  ],
+  "titles": [
+   "Various Artists – 25 Years of Moon Harbour (Part 1)",
+   "O.M.A.R. J. – Katharkick",
+   "Various Artists – Xtrictly Elektro Vol. 6 EP"
+  ],
+  "shops": [
+   "Yoyaku",
+   "Yoyaku",
+   "Bordello A Parigi"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261225.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 14,
+  "reels": [],
+  "reel": {
+   "key": "",
+   "title": "(none)",
+   "video": "",
+   "v": 23
+  }
+ },
+ {
   "date": "2026-12-24",
   "keys": [
    "stardust|music sounds better with you",
@@ -2902,40 +2932,6 @@
     "v": 23,
     "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261027-3.jpg"
    }
-  ]
- },
- {
-  "date": "2026-10-26",
-  "keys": [
-   "dopplereffekt|infinion regress (black vinyl)",
-   "ismael pinkler / nick hanzo|planet 126",
-   "angelo d'onorio|because of my dream"
-  ],
-  "titles": [
-   "DOPPLEREFFEKT – Infinion Regress (Black vinyl)",
-   "Ismael PINKLER / NICK HANZO – Planet 126",
-   "Angelo D'Onorio – Because Of My Dream"
-  ],
-  "shops": [
-   "Vinyl Underground",
-   "Juno",
-   "Redeye"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261026.mp4",
-  "looks": [
-   "one view"
-  ],
-  "dv": 9,
-  "reel": {
-   "key": "kamyar keramati|jungle ep",
-   "title": "Kamyar Keramati – Jungle EP",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261026.mp4",
-   "look": "shapeloop 126 bpm · round 5 angular 4 beat 4",
-   "v": 21,
-   "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261026.jpg"
-  },
-  "reel_tried": [
-   "mlo|lo"
   ]
  }
 ]
