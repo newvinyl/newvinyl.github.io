@@ -1,0 +1,144 @@
+{
+ "fetched": "2026-12-26T11:04Z",
+ "shops": [
+  {
+   "id": "vinylunderground",
+   "shop": "Vinyl Underground",
+   "where": "Northampton",
+   "country": "UK",
+   "cur": "£",
+   "file": "items/vinylunderground.json",
+   "items": 0,
+   "playable": 0
+  },
+  {
+   "id": "soundmetaphors",
+   "shop": "Sound Metaphors",
+   "where": "Berlin",
+   "country": "DE",
+   "cur": "€",
+   "file": "items/soundmetaphors.json",
+   "items": 17,
+   "playable": 0
+  },
+  {
+   "id": "discosparadiso",
+   "shop": "Discos Paradiso",
+   "where": "Barcelona",
+   "country": "ES",
+   "cur": "€",
+   "file": "items/discosparadiso.json",
+   "items": 36,
+   "playable": 0
+  },
+  {
+   "id": "syncrophone",
+   "shop": "Syncrophone",
+   "where": "Paris",
+   "country": "FR",
+   "cur": "€",
+   "file": "items/syncrophone.json",
+   "items": 23,
+   "playable": 23
+  },
+  {
+   "id": "betinos",
+   "shop": "Betino's",
+   "where": "Paris",
+   "country": "FR",
+   "cur": "€",
+   "file": "items/betinos.json",
+   "items": 25,
+   "playable": 25
+  },
+  {
+   "id": "bordello",
+   "shop": "Bordello A Parigi",
+   "where": "Amsterdam",
+   "country": "NL",
+   "cur": "€",
+   "file": "items/bordello.json",
+   "items": 29,
+   "playable": 29
+  },
+  {
+   "id": "diggers",
+   "shop": "Diggers.fr",
+   "where": "France",
+   "country": "FR",
+   "cur": "€",
+   "file": "items/diggers.json",
+   "items": 0,
+   "playable": 0
+  },
+  {
+   "id": "carpetsnares",
+   "shop": "Carpet & Snares",
+   "where": "Lisbon",
+   "country": "PT",
+   "cur": "€",
+   "file": "items/carpetsnares.json",
+   "items": 28,
+   "playable": 0
+  },
+  {
+   "id": "kma60",
+   "shop": "KMA60",
+   "where": "Paris",
+   "country": "FR",
+   "cur": "€",
+   "file": "items/kma60.json",
+   "items": 34,
+   "playable": 0
+  },
+  {
+   "id": "sideone",
+   "shop": "Side One",
+   "where": "Warsaw",
+   "country": "PL",
+   "cur": "zł",
+   "file": "items/sideone.json",
+   "items": 38,
+   "playable": 37
+  },
+  {
+   "id": "soundground",
+   "shop": "SoundGround",
+   "where": "Sofia",
+   "country": "BG",
+   "cur": "€",
+   "file": "items/soundground.json",
+   "items": 0,
+   "playable": 0
+  },
+  {
+   "id": "divert",
+   "shop": "Divert Records",
+   "where": "Bratislava",
+   "country": "SK",
+   "cur": "€",
+   "file": "items/divert.json",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "ultrasuoni",
+   "shop": "Ultrasuoni",
+   "where": "Rome",
+   "country": "IT",
+   "cur": "€",
+   "file": "items/ultrasuoni.json",
+   "items": 36,
+   "playable": 36
+  },
+  {
+   "id": "rubadub",
+   "shop": "Rubadub",
+   "where": "Glasgow",
+   "country": "UK",
+   "cur": "£",
+   "file": "items/rubadub.json",
+   "items": 2,
+   "playable": 1
+  }
+ ]
+}
