@@ -85,6 +85,9 @@ def best_cover(arr, offline, seed):
 
 def find(G, want):
     wa, wt = digs.norm(want["artist"]), digs.norm(want["title"])
+    for k, arr in G.items():   # exact match first (27.12.26: "Dialog – Dialog" must not hit "Dialog – Dialog Live")
+        if any(wa == digs.norm(x["a"]) and wt == digs.norm(x["t"]) for x in arr):
+            return k, arr
     for k, arr in G.items():
         if any(wa in digs.norm(x["a"]) and wt in digs.norm(x["t"]) for x in arr):
             return k, arr
