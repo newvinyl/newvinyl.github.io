@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-27",
+  "keys": [
+   "anna kost|which the light itself does not touch",
+   "groovedeep (ciel|funk solo",
+   "tiago walter|fantasy"
+  ],
+  "titles": [
+   "Anna Kost – Which The Light Itself Does Not Touch",
+   "Groovedeep (Ciel – Funk Solo",
+   "Tiago Walter – Fantasy EP"
+  ],
+  "shops": [
+   "Redeye",
+   "Diggers.fr",
+   "Redeye"
+  ],
+  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261227.mp4",
+  "looks": [
+   "one view"
+  ],
+  "dv": 14,
+  "loose": "first seen in another shop up to 14 days ago",
+  "reels": [],
+  "reel": {
+   "key": "",
+   "title": "(none)",
+   "video": "",
+   "v": 23
+  }
+ },
+ {
   "date": "2026-12-25",
   "keys": [
    "various artists|25 years of moon harbour (part 1)",
@@ -2870,68 +2901,5 @@
    "v": 23,
    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261028-1.jpg"
   }
- },
- {
-  "date": "2026-10-27",
-  "keys": [
-   "uvb|2éme nouveau dossier contenant des éléments anciens",
-   "various|a guide to the birdsong remixed",
-   "lawrence asher|little world ep"
-  ],
-  "titles": [
-   "UVB – 2éme Nouveau dossier contenant des éléments anciens",
-   "VARIOUS – A Guide To The Birdsong Remixed",
-   "Lawrence Asher – Little World EP"
-  ],
-  "shops": [
-   "Hardwax",
-   "Juno",
-   "Redeye"
-  ],
-  "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/todays-digs-261027.mp4",
-  "looks": [
-   "one view"
-  ],
-  "dv": 9,
-  "reel": {
-   "key": "linea aspera|preservation bias",
-   "title": "Linea Aspera – Preservation Bias",
-   "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261027-1.mp4",
-   "look": "poster916 133 bpm · motion 0.5",
-   "v": 23,
-   "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261027-1.jpg"
-  },
-  "reel_tried": [
-   "atrice|default settings",
-   "bashkka|core",
-   "launch dat & l.s. diezel|aliens",
-   "peter kir ft. grna sax|bar groove"
-  ],
-  "reels": [
-   {
-    "key": "linea aspera|preservation bias",
-    "title": "Linea Aspera – Preservation Bias",
-    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261027-1.mp4",
-    "look": "poster916 133 bpm · motion 0.5",
-    "v": 23,
-    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261027-1.jpg"
-   },
-   {
-    "key": "lonefront|exegesis iii",
-    "title": "Lonefront – Exegesis III",
-    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261027-2.mp4",
-    "look": "poster916 135 bpm",
-    "v": 23,
-    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261027-2.jpg"
-   },
-   {
-    "key": "josh ludlow|brain music",
-    "title": "Josh Ludlow – Brain Music",
-    "video": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-261027-3.mp4",
-    "look": "poster916 128 bpm · colours only",
-    "v": 23,
-    "cover": "https://github.com/newvinyl/newvinyl.github.io/releases/download/digs/reel-cover-261027-3.jpg"
-   }
-  ]
  }
 ]
