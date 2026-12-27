@@ -4280,5 +4280,17 @@
   "kind": "label",
   "checked": "2026-12-26",
   "followers": 1817
+ },
+ "qe": {
+  "handle": "qe_official_artist",
+  "kind": "artist",
+  "followers": 26,
+  "checked": "2026-12-27"
+ },
+ "skylab music": {
+  "handle": "skylabmusic_official",
+  "kind": "label",
+  "followers": 29,
+  "checked": "2026-12-27"
  }
 }
