@@ -1311,6 +1311,13 @@ def main():
                 elif c["key"] not in pref or pref[c["key"]] not in {x["shop"] for x in c["arr"]}:
                     by.setdefault(c["key"], c)
             missing = [k for k in want_keys if k not in by or k in banned]
+            if missing and loose + 1 < len(LOOSEN):      # hand-picked record only found with loosened filters
+                loose += 1
+                window, LOOSE_LABELS, rei, why = LOOSEN[loose]
+                log("LOOSEN filters for requested digs, level", loose, ":", why)
+                cands = candidates(data, day, seen, window, rei)
+                rate_covers(cands, a.offline)
+                continue
             if missing:
                 raise SystemExit("requested digs not available: %s" % ", ".join(missing))
             combo = [by[k] for k in want_keys]
