@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "fx": {
   "CHF": 1,
   "EUR": 0.9254,
@@ -20968,7 +20968,8 @@
      "g": "Deep House",
      "m": "2026-12",
      "first_seen": "2026-12-19",
-     "st": "in"
+     "st": "in",
+     "gk": "tigerstripes|atigerneverlosesitsstripespart3"
     },
     {
      "a": "Home Affair",
@@ -22171,7 +22172,8 @@
      "m": "2026-09",
      "first_seen": "2026-09-30",
      "p": null,
-     "cid": 139218
+     "cid": 139218,
+     "gk": "robotmanfeatmarshalljefferson|dodadoo"
     },
     {
      "a": "BRIAN ELLIS",
@@ -98435,7 +98437,8 @@
        "s": "",
        "n": "Submerged (Isabel Soto Remix)"
       }
-     ]
+     ],
+     "gk": "bluehour|selvaremixespart1"
     },
     {
      "a": "Brendon Moeller",
@@ -246454,7 +246457,8 @@
      ],
      "st": "in",
      "m": "2026-10",
-     "first_seen": "2026-10-25"
+     "first_seen": "2026-10-25",
+     "gk": "juliussteinhoff|flockingbehaviou2"
     },
     {
      "a": "Synaptic Voyager",
@@ -253517,7 +253521,8 @@
      "d": "28 Sep 26",
      "st": "in",
      "m": "2026-10",
-     "first_seen": "2026-10-10"
+     "first_seen": "2026-10-10",
+     "gk": "psychickwarriorsovgaia|ovbiospheresandsacredgroovesadocumentovnewedgefolkclassics210"
     },
     {
      "a": "Rita REVELL",
@@ -268590,7 +268595,8 @@
       }
      ],
      "d": "09.10.26",
-     "st": "low"
+     "st": "low",
+     "gk": "speedyjrødhadthedepartmentofalmost|secondoffice"
     },
     {
      "a": "VARIOUS",
@@ -296795,7 +296801,8 @@
      ],
      "st": "in",
      "m": "2026-11",
-     "first_seen": "2026-11-04"
+     "first_seen": "2026-11-04",
+     "gk": "djnobujakojako|waxandwanenodus"
     },
     {
      "a": "G PROD",
@@ -310390,7 +310397,8 @@
      "st": "pre",
      "d": "27 Nov 26",
      "m": "2026-11",
-     "first_seen": "2026-11-06"
+     "first_seen": "2026-11-06",
+     "gk": "doubledeejestofunk|foundlovesayitagainremixes"
     },
     {
      "a": "Sam GOKU",
@@ -315805,7 +315813,8 @@
      "d": "05.10.2026",
      "st": "in",
      "m": "2026-10",
-     "first_seen": "2026-10-06"
+     "first_seen": "2026-10-06",
+     "gk": "valeriovaudano|thesamplingtheorypart1"
     },
     {
      "a": "Denaila",
@@ -345970,7 +345979,7 @@
      "l": "Brixton Row",
      "cat": "BR004",
      "f": "12\"",
-     "p": 19.0,
+     "p": 22.0,
      "g": "Deep House / Electro / Tech House",
      "url": "https://www.vinylunderground.co.uk/products/daniel-poli-rise-ep",
      "cover": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/CS1186612-01A-BIG.jpg?v=1793173154&width=800",
@@ -349282,7 +349291,8 @@
      ],
      "st": "in",
      "m": "2026-11",
-     "first_seen": "2026-11-18"
+     "first_seen": "2026-11-18",
+     "gk": "corkytraxmanstrong|funkbomb4"
     },
     {
      "a": "Andres",
@@ -358532,7 +358542,8 @@
      ],
      "st": "pre",
      "m": "2026-11",
-     "first_seen": "2026-11-26"
+     "first_seen": "2026-11-26",
+     "gk": "tigerstripes|atigerneverlosesitsstripespart3"
     },
     {
      "a": "Soshi TAKEDA",
@@ -369661,7 +369672,28 @@
      "g": "Disco / Balearic",
      "url": "https://www.discosparadiso.com/release/3959852072/pleasure-voyage-presents-danza-estetica-magnetismo",
      "cover": "https://static-production.fra1.cdn.digitaloceanspaces.com/accounts/104/items/3959852072/img-bJ6rKIcoB.jpg",
-     "tr": [],
+     "tr": [
+      {
+       "s": "1",
+       "n": "Magnetismo (Original Mix)",
+       "u": "https://clone.nl/platen/mp3/84770/1%20Magnetismo%20%28Original%20Mix%29.mp3"
+      },
+      {
+       "s": "2",
+       "n": "Magnetismo (House Dub)",
+       "u": "https://clone.nl/platen/mp3/84770/2%20Magnetismo%20%28House%20Dub%29.mp3"
+      },
+      {
+       "s": "3",
+       "n": "Magnetismo (Whodamanny Disco Mix)",
+       "u": "https://clone.nl/platen/mp3/84770/3%20Magnetismo%20%28Whodamanny%20Disco%20Mix%29.mp3"
+      },
+      {
+       "s": "4",
+       "n": "Equator Funk (Funk Mix)",
+       "u": "https://clone.nl/platen/mp3/84770/4%20Equator%20Funk%20%28Funk%20Mix%29.mp3"
+      }
+     ],
      "m": "2026-12",
      "first_seen": "2026-12-23",
      "gk": "pleasurevoyagepresdanzaestetica|magnetismo",
@@ -394017,7 +394049,8 @@
      "st": "out",
      "m": "2026-11",
      "first_seen": "2026-11-09",
-     "cid": 202331
+     "cid": 202331,
+     "gk": "tigerstripes|atigerneverlosesitsstripespart3"
     },
     {
      "a": "Feater",
@@ -395974,7 +396007,8 @@
      "st": "out",
      "m": "2026-11",
      "first_seen": "2026-11-23",
-     "cid": 206289
+     "cid": 206289,
+     "gk": "tigerstripes|atigerneverlosesitsstripespart3"
     },
     {
      "a": "Tal Fussman",
@@ -397676,7 +397710,8 @@
      ],
      "st": "out",
      "m": "2026-12",
-     "first_seen": "2026-12-21"
+     "first_seen": "2026-12-21",
+     "gk": "vincewatson|introspectionii"
     },
     {
      "a": "Vince Watson",
@@ -398946,6 +398981,401 @@
      "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-27"
+    },
+    {
+     "a": "Joseph (Ch)",
+     "t": "B4U & Tripidi Ep",
+     "l": "",
+     "cat": "PAMPA046",
+     "f": "12\"",
+     "p": 13.49,
+     "g": "House",
+     "url": "https://diggers.fr/joseph-ch-b4u-tripidi-ep/",
+     "cid": 222905,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA046/PAMPA046-BACKCOVER.webp",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA046/PAMPA046-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA046/PAMPA046-02.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "a": "DJ Koze",
+     "t": "Wespennest Ep (2026 Repress)",
+     "l": "",
+     "cat": "PAMPA040",
+     "f": "12\"",
+     "p": 13.49,
+     "g": "House · Reissue",
+     "url": "https://diggers.fr/dj-koze-wespennest-ep-2026-repress/",
+     "cid": 222902,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA040/PAMPA040-BACKCOVER.webp",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA040/PAMPA040-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA040/PAMPA040-02.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "a": "&ME",
+     "t": "In Your Eyes (2026 Repress)",
+     "l": "",
+     "cat": "PAMPA032",
+     "f": "12\"",
+     "p": 13.49,
+     "g": "House · Reissue",
+     "url": "https://diggers.fr/me-in-your-eyes-2026-repress/",
+     "cid": 222900,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA032/PAMPA032-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA032/PAMPA032-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA032/PAMPA032-02.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "a": "DJ Koze",
+     "t": "La Duquesa, Burn With Me (2026 Repress)",
+     "l": "",
+     "cat": "PAMPA014",
+     "f": "12\"",
+     "p": 13.49,
+     "g": "House · Reissue",
+     "url": "https://diggers.fr/dj-koze-la-duquesa-burn-with-me-2026-repress/",
+     "cid": 222897,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA014/PAMPA014-BACKCOVER.webp",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA014/PAMPA014-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA014/PAMPA014-02.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "a": "DJ Koze",
+     "t": "Rue Burnout (2026 Repress)",
+     "l": "",
+     "cat": "PAMPA003",
+     "f": "12\"",
+     "p": 13.49,
+     "g": "House · Reissue",
+     "url": "https://diggers.fr/dj-koze-rue-burnout-2026-repress/",
+     "cid": 222896,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA003/PAMPA003-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA003/PAMPA003-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/PAMPA003/PAMPA003-02.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "a": "Inner City",
+     "t": "Pennies From Heaven -Roland Leesker Remix/Acapella",
+     "l": "Kevin Saunderson",
+     "cat": "DEFCLAS030V",
+     "f": "12\"",
+     "p": 15.99,
+     "g": "House",
+     "url": "https://diggers.fr/inner-city-pennies-from-heaven-roland-leesker-remix-acapella/",
+     "cid": 222883,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/DEFCLAS030V/DEFCLAS030V-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/DEFCLAS030V/DEFCLAS030V-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/DEFCLAS030V/DEFCLAS030V-B1.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-28",
+     "gk": "innercitykevinsaunderson|penniesfromheavenrolandleeskerremix"
+    },
+    {
+     "a": "Ed Davenport",
+     "t": "Carry On / Mezzh",
+     "l": "",
+     "cat": "BARN136",
+     "f": "12\"",
+     "p": 16.99,
+     "g": "House",
+     "url": "https://diggers.fr/ed-davenport-carry-on-mezzh/",
+     "cid": 222881,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN136/BARN136-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN136/BARN136-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN136/BARN136-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN136/BARN136-03.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN136/BARN136-04.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "a": "Stiletti-Ana",
+     "t": "Golden Music",
+     "l": "",
+     "cat": "BARN135",
+     "f": "12\"",
+     "p": 15.99,
+     "g": "House",
+     "url": "https://diggers.fr/stiletti-ana-golden-music/",
+     "cid": 222880,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN135/BARN135-BACKCOVER.webp",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN135/BARN135-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN135/BARN135-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN135/BARN135-03.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN135/BARN135-04.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "a": "Gold Panda",
+     "t": "Ton Up (2Lp, Gatefold, Inside Printing)",
+     "l": "",
+     "cat": "BARN133",
+     "f": "2×12\"",
+     "p": 29.99,
+     "g": "Minimal Techno / Techno",
+     "url": "https://diggers.fr/gold-panda-ton-up-2lp-gatefold-inside-printing/",
+     "cid": 222878,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN133/BARN133-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN133/BARN133-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN133/BARN133-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN133/BARN133-03.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN133/BARN133-04.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN133/BARN133-05.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN133/BARN133-06.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN133/BARN133-07.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN133/BARN133-08.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN133/BARN133-09.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN133/BARN133-10.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "a": "Ari Bald & Cj Scott",
+     "t": "Colombiance",
+     "l": "",
+     "cat": "BARN132",
+     "f": "12\"",
+     "p": 16.99,
+     "g": "House",
+     "url": "https://diggers.fr/ari-bald-cj-scott-colombiance/",
+     "cid": 222877,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN132/BARN132-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN132/BARN132-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN132/BARN132-02.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN132/BARN132-03.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN132/BARN132-04.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "a": "Sexy Lazer",
+     "t": "Salsa Mango",
+     "l": "Kaktus Einarsson",
+     "cat": "BARN127",
+     "f": "12\"",
+     "p": 15.99,
+     "g": "House",
+     "url": "https://diggers.fr/sexy-lazer-salsa-mango/",
+     "cid": 222873,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN127/BARN127-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN127/BARN127-01.mp3"
+      },
+      {
+       "s": "",
+       "n": "Preview",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN127/BARN127-02.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-28"
+    },
+    {
+     "a": "Faltydl",
+     "t": "Mission Barnhus",
+     "l": "",
+     "cat": "BARN126",
+     "f": "12\"",
+     "p": 15.99,
+     "g": "House",
+     "url": "https://diggers.fr/faltydl-mission-barnhus/",
+     "cid": 222872,
+     "cover": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN126/BARN126-FRONTCOVER.webp",
+     "tr": [
+      {
+       "s": "A1",
+       "n": "A1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN126/BARN126-A1.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "B1",
+       "u": "https://diggers.fr/wp-content/uploads/Oneshot/2026/5226WAS-B/BARN126/BARN126-B1.mp3"
+      }
+     ],
+     "st": "out",
+     "m": "2026-12",
+     "first_seen": "2026-12-28"
     }
    ]
   },
@@ -411624,7 +412054,8 @@
      ],
      "st": "in",
      "m": "2026-12",
-     "first_seen": "2026-12-18"
+     "first_seen": "2026-12-18",
+     "gk": "corkytraxmanstrong|funkbomb4"
     },
     {
      "a": "Dave Seama",
@@ -431584,7 +432015,8 @@
      ],
      "st": "pre",
      "m": "2026-11",
-     "first_seen": "2026-11-07"
+     "first_seen": "2026-11-07",
+     "gk": "ploy|faithbeat11theflirt"
     },
     {
      "a": "Pigeon Steve",

@@ -99,6 +99,12 @@ def cat_artist_key(r):
     return c + "#" + a + "@" + lab if c and len(c) >= 5 and a and a != "various" and lab else None
 
 
+def cat_artist_long_key(r):
+    """Lange Katalognummer + gleicher Künstler genügt auch ohne gleiches Label (Shop schreibt den Künstler als Label, z.B. Diggers.fr «Kevin Saunderson» für Definitive Recordings DEFCLAS030V; 28.12.26)."""
+    c, a = cat_key(r), artist_core(r.get("a"))
+    return c + "#" + a if c and len(c) >= 8 and a and a != "various" else None
+
+
 def assign_group_keys(data):
     items = [r for S in data.get("shops", []) for r in S.get("items", []) or []]
     parent = list(range(len(items)))
@@ -114,7 +120,7 @@ def assign_group_keys(data):
         if a != b:
             parent[max(a, b)] = min(a, b)
 
-    for keyf in (exact_key, fuzzy_key, label_key, cat_title_key, cat_artist_key):
+    for keyf in (exact_key, fuzzy_key, label_key, cat_title_key, cat_artist_key, cat_artist_long_key):
         first = {}
         for i, r in enumerate(items):
             k = keyf(r)
