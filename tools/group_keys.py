@@ -55,6 +55,7 @@ def title_core(t):
     t = re.sub(r"\(.*?\)|\[.*?\]", " ", t)
     t = re.split(r"\s[-–—]\s", t)[0]                    # "Titel - Green Vinyl", "Titel - 3x12\""
     t = re.sub(r"^.*?\bpresents?\b:?\s*", "", t)         # "Demuja Presents Dubmuja"
+    t = re.sub(r"^\s*the\s+", "", t)                    # "The Sun Cant Compare" / "Sun Can't Compare" (29.12.26)
     t = re.sub(r"\bvol(?:ume)?\b\.?\s*", " vol ", t)
     t = re.sub(r'\b(e\.?p\.?|lp|2lp|3lp|12"?|2x12"?|3x12"?|the remixes|remixes|remastered|reissue|repress)\b', " ", t)
     t = re.sub(r"[^\w]", "", t)
