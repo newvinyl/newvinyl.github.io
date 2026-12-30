@@ -71711,24 +71711,24 @@
      "st": "in",
      "tr": [
       {
-       "s": "1",
+       "s": "",
        "n": "Second Summer",
-       "u": "https://clone.nl/platen/mp3/85642/1%20Second%20Summer.mp3"
+       "u": "https://sounds.redeyerecords.co.uk/193494.mp3"
       },
       {
-       "s": "2",
+       "s": "",
        "n": "Tooly Tool",
-       "u": "https://clone.nl/platen/mp3/85642/2%20Tooly%20Tool.mp3"
+       "u": "https://sounds.redeyerecords.co.uk/193494b.mp3"
       },
       {
-       "s": "3",
+       "s": "",
        "n": "Got Me",
-       "u": "https://clone.nl/platen/mp3/85642/3%20Got%20Me.mp3"
+       "u": "https://sounds.redeyerecords.co.uk/193494c.mp3"
       },
       {
-       "s": "4",
+       "s": "",
        "n": "Meantime",
-       "u": "https://clone.nl/platen/mp3/85642/4%20Meantime.mp3"
+       "u": "https://sounds.redeyerecords.co.uk/193494d.mp3"
       }
      ],
      "d": "2026-12-29",
@@ -71807,24 +71807,49 @@
      "st": "in",
      "tr": [
       {
-       "s": "08",
-       "n": "Fifth Bhuda (Last Dance)",
-       "u": "https://clone.nl/platen/mp3/85179/08%20Fifth%20Bhuda%20%28Last%20Dance%29.mp3"
-      },
-      {
-       "s": "09",
-       "n": "Mercy",
-       "u": "https://clone.nl/platen/mp3/85179/09%20Mercy.mp3"
-      },
-      {
-       "s": "1",
+       "s": "",
        "n": "Seduction",
-       "u": "https://clone.nl/platen/mp3/85179/1%20Seduction.mp3"
+       "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/1_1_J.D.-Slater-Seduction.mp3"
       },
       {
-       "s": "2",
+       "s": "",
        "n": "Running With Scissors",
-       "u": "https://clone.nl/platen/mp3/85179/2%20Running%20With%20Scissors.mp3"
+       "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/1_2_J.D.-Slater-Running-With-Scissors.mp3"
+      },
+      {
+       "s": "",
+       "n": "Deep Sigh",
+       "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/1_3_J.D.-Slater-Deep-Sigh.mp3"
+      },
+      {
+       "s": "",
+       "n": "Fifth Bhuda",
+       "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/1_4_J.D.-Slater-Fifth-Buddha.mp3"
+      },
+      {
+       "s": "",
+       "n": "Mercy (2nd Movement)",
+       "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/1_5_J.D.-Slater-Mercy-2nd-Movement.mp3"
+      },
+      {
+       "s": "",
+       "n": "Sexmix",
+       "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/1_6_J.D.-Slater-Sexmix.mp3"
+      },
+      {
+       "s": "",
+       "n": "Manifesto",
+       "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/1_7_J.D.-Slater-Manifesto.mp3"
+      },
+      {
+       "s": "",
+       "n": "Fifth Bhuda (Last Dance)",
+       "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/1_8_J.D.-Slater-Fifth-Buddha-Last-Dance.mp3"
+      },
+      {
+       "s": "",
+       "n": "Mercy",
+       "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/1_9_J.D.-Slater-Mercy.mp3"
       }
      ],
      "d": "2026-12-23",
@@ -214598,7 +214623,25 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-30"
+     "first_seen": "2026-12-30",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Opening Theme"
+      },
+      {
+       "s": "A2",
+       "n": "La Berceuse Des Vieux Amants (Panorama Version)"
+      },
+      {
+       "s": "B1",
+       "n": "Ode To Love (Panorama Version)"
+      },
+      {
+       "s": "B2",
+       "n": "Saint Th?? ?? La Menthe (Panorama Version)"
+      }
+     ]
     },
     {
      "a": "Adey Omotade",
@@ -214613,9 +214656,24 @@
      "st": "in",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/184935.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/184935b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/184935c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/184935d.mp3"
       }
      ],
      "m": "2026-12",
