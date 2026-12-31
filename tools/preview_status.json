@@ -1,10 +1,10 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "total": {
-  "records": 4901,
-  "tracks": 4759,
+  "records": 4947,
+  "tracks": 4801,
   "clip": 17,
-  "none": 125
+  "none": 129
  },
  "shops": {
   "Hardwax": {
@@ -26,22 +26,22 @@
    "none": 6
   },
   "Clone": {
-   "records": 609,
-   "tracks": 608,
+   "records": 612,
+   "tracks": 611,
    "clip": 0,
    "none": 1
   },
   "Redeye Records": {
-   "records": 1036,
-   "tracks": 1005,
+   "records": 1059,
+   "tracks": 1027,
    "clip": 9,
-   "none": 22
+   "none": 23
   },
   "Yoyaku": {
-   "records": 349,
-   "tracks": 348,
+   "records": 355,
+   "tracks": 353,
    "clip": 0,
-   "none": 1
+   "none": 2
   },
   "Kompakt": {
    "records": 124,
@@ -62,8 +62,8 @@
    "none": 37
   },
   "Vinyl Underground": {
-   "records": 479,
-   "tracks": 472,
+   "records": 483,
+   "tracks": 476,
    "clip": 0,
    "none": 7
   },
@@ -86,8 +86,8 @@
    "none": 0
   },
   "Betino's": {
-   "records": 35,
-   "tracks": 35,
+   "records": 38,
+   "tracks": 38,
    "clip": 0,
    "none": 0
   },
@@ -98,8 +98,8 @@
    "none": 3
   },
   "Diggers.fr": {
-   "records": 237,
-   "tracks": 233,
+   "records": 241,
+   "tracks": 237,
    "clip": 0,
    "none": 4
   },
@@ -116,10 +116,10 @@
    "none": 4
   },
   "Side One": {
-   "records": 230,
+   "records": 232,
    "tracks": 222,
    "clip": 0,
-   "none": 8
+   "none": 10
   },
   "SoundGround": {
    "records": 11,
@@ -134,8 +134,8 @@
    "none": 0
   },
   "Ultrasuoni": {
-   "records": 134,
-   "tracks": 134,
+   "records": 135,
+   "tracks": 135,
    "clip": 0,
    "none": 0
   },
@@ -146,11 +146,11 @@
    "none": 3
   }
  },
- "pages_checked": 11,
- "new_from_shop_pages": 1,
- "copied_from_other_shop": 2,
+ "pages_checked": 35,
+ "new_from_shop_pages": 16,
+ "copied_from_other_shop": 3,
  "broken_clips_removed": 3,
- "clips_verified": 17927,
+ "clips_verified": 18084,
  "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
@@ -169,12 +169,12 @@
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 2126,
+   "clips": 2138,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1877,
+   "clips": 1886,
    "failed": 0,
    "sample": []
   },
@@ -184,7 +184,7 @@
    "sample": []
   },
   "diggers.fr": {
-   "clips": 1179,
+   "clips": 1216,
    "failed": 0,
    "sample": []
   },
@@ -221,7 +221,7 @@
    ]
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 3241,
+   "clips": 3319,
    "failed": 1,
    "sample": [
     "https://sounds.redeyerecords.co.uk/190747.mp3"
@@ -233,22 +233,18 @@
    "sample": []
   },
   "www.betinos.com": {
-   "clips": 49,
-   "failed": 43,
+   "clips": 56,
+   "failed": 49,
    "sample": [
-    "https://www.betinos.com/sites/default/files/1_1_C.A.R. - Sunshine.mp3",
-    "https://www.betinos.com/sites/default/files/1_2_C.A.R. - Step Outside.mp3",
-    "https://www.betinos.com/sites/default/files/1_3_C.A.R. - All My Love.mp3"
+    "https://www.betinos.com/sites/default/files/01 I Think About - Fred P  Slikk Tim.mp3",
+    "https://www.betinos.com/sites/default/files/02 Artist Edit 19 CTMFS - Fred P.mp3",
+    "https://www.betinos.com/sites/default/files/03 CEEBEEGEEBEES - Fred P.mp3"
    ]
   },
   "www.divertrecords.sk": {
    "clips": 6,
-   "failed": 6,
-   "sample": [
-    "https://www.divertrecords.sk/wp-content/uploads/2026/11/a-mishell-ivon-andrew-napoleon-a-million-reasons-air2nite-the-sleepers-recordz-tsrzv52-vinyl.mp3",
-    "https://www.divertrecords.sk/wp-content/uploads/2026/11/a1-doc-n-p1ll-rx-prescriptions-vol-2-serenity-now-recordings-s-now006-vinyl.mp3",
-    "https://www.divertrecords.sk/wp-content/uploads/2026/11/a2-doc-n-p1ll-rx-prescriptions-vol-2-serenity-now-recordings-s-now006-vinyl.mp3"
-   ]
+   "failed": 0,
+   "sample": []
   },
   "www.juno.co.uk": {
    "clips": 2722,
@@ -265,12 +261,12 @@
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 665,
+   "clips": 675,
    "failed": 0,
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 835,
+   "clips": 839,
    "failed": 0,
    "sample": []
   },
@@ -282,7 +278,6 @@
  },
  "unverifiable_hosts": [
   "www.betinos.com",
-  "www.divertrecords.sk",
   "www.juno.co.uk"
  ]
 }
