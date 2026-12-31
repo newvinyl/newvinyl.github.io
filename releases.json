@@ -29188,7 +29188,7 @@
      "url": "https://www.decks.de/track/andre_kronert-open_our_eyes/[crk-16]",
      "cover": "https://gfx9.decks.de/decks/gfx/co_mid/front/end_1/[crk-16].jpg",
      "d": "11.12.26",
-     "st": "in",
+     "st": "pre",
      "tr": [
       {
        "s": "",
@@ -158046,7 +158046,7 @@
        "u": "https://sounds.redeyerecords.co.uk/189979c.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "d": "Exp. 20 Nov",
      "g": "House",
      "m": "2026-11",
@@ -163115,7 +163115,7 @@
        "u": "https://clone.nl/platen/mp3/84864/4%20Schmutzig%20Personality.mp3"
       }
      ],
-     "st": "out",
+     "st": "in",
      "g": "Electro",
      "tl": [
       {
@@ -172794,7 +172794,7 @@
        "u": "https://bordelloaparigi.com/wp-content/uploads/2026/11/4-Ohm-Sweet-Crust-ft.-Lou-Savary.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "d": "27 Nov",
      "m": "2026-11",
      "first_seen": "2026-11-05",
@@ -207004,7 +207004,7 @@
      "g": "House",
      "url": "https://www.redeyerecords.co.uk/vinyl/202499-sk004-lazer-man-hidden-mystery-ep/",
      "cover": "https://www.redeyerecords.co.uk/imagery/193250-2.jpg",
-     "st": "in",
+     "st": "out",
      "tr": [],
      "m": "2026-12",
      "first_seen": "2026-12-10",
@@ -207706,7 +207706,7 @@
      "g": "House",
      "url": "https://www.redeyerecords.co.uk/vinyl/201064-rhr05-bliss-inc-monday-ep/",
      "cover": "https://www.redeyerecords.co.uk/imagery/192321-2.jpg",
-     "st": "out",
+     "st": "pre",
      "tr": [
       {
        "s": "1",
@@ -207796,7 +207796,7 @@
      "g": "House",
      "url": "https://www.redeyerecords.co.uk/vinyl/201363-dtr002-brennan-choices/",
      "cover": "https://www.redeyerecords.co.uk/imagery/192515-2.jpg",
-     "st": "in",
+     "st": "out",
      "tr": [
       {
        "s": "A",
@@ -209552,7 +209552,7 @@
        "u": "https://clone.nl/platen/mp3/84988/4%20Opposite%20%28Kurilo%20Remix%29.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-16",
      "tl": [
@@ -215568,7 +215568,7 @@
      "g": "Techno",
      "url": "https://www.redeyerecords.co.uk/vinyl/185073-subl022-clotur-rétro-rêverie/",
      "cover": "https://www.redeyerecords.co.uk/imagery/184225-2.jpg",
-     "st": "in",
+     "st": "out",
      "tr": [
       {
        "s": "",
@@ -239795,7 +239795,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-17",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Alexis Cabrera",
@@ -239862,7 +239862,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-17",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Shkedul, Invisible Euphoria",
@@ -243029,7 +243029,7 @@
      "m": "2026-12",
      "first_seen": "2026-12-24",
      "gk": "deadbeatandpaulsthilaire|theinfinitydubsessions",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Various Artists",
@@ -243143,7 +243143,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-25",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Various Artists",
@@ -243551,7 +243551,7 @@
      "m": "2026-12",
      "first_seen": "2026-12-29",
      "gk": "analogconsciousnessdowndc|picnolypsis001",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Alessandro Gaia",
@@ -243565,7 +243565,8 @@
      "cover": "https://yoyaku.io/wp-content/uploads/2026/12/TL19-400x400.jpg",
      "tr": [],
      "m": "2026-12",
-     "first_seen": "2026-12-31"
+     "first_seen": "2026-12-31",
+     "st": "in"
     },
     {
      "a": "Gabbs",
@@ -243595,7 +243596,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-31"
+     "first_seen": "2026-12-31",
+     "st": "in"
     },
     {
      "a": "Valerio Della Notte",
@@ -243630,7 +243632,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-31"
+     "first_seen": "2026-12-31",
+     "st": "in"
     },
     {
      "a": "Kabaret Maker, Afrika Bambaataa, Donato Dozzy",
@@ -243655,7 +243658,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-31"
+     "first_seen": "2026-12-31",
+     "st": "in"
     },
     {
      "a": "Lost Preset",
@@ -243690,7 +243694,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-31"
+     "first_seen": "2026-12-31",
+     "st": "in"
     },
     {
      "a": "Lexicon Avenue",
@@ -243720,7 +243725,8 @@
       }
      ],
      "m": "2026-12",
-     "first_seen": "2026-12-31"
+     "first_seen": "2026-12-31",
+     "st": "out"
     }
    ],
    "country": "FR"
@@ -370605,7 +370611,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-19",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Connective Zone",
@@ -371796,7 +371802,7 @@
      "m": "2026-12",
      "first_seen": "2026-12-23",
      "gk": "variousartists|fredventurapresentsitalointernationalmoderndiscofromeurope",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Hasenbergsteige",
@@ -372202,7 +372208,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-23",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Kvrk",
@@ -429973,7 +429979,7 @@
        "u": "https://www.ultrasuonirecords.com/wp-content/uploads/2026/12/B2.-Fabrega-Naproxitano-2MI.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-13"
     },
