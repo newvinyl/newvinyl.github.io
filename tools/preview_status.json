@@ -1,71 +1,65 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "total": {
-  "records": 4947,
-  "tracks": 4801,
-  "clip": 17,
-  "none": 129
+  "records": 1762,
+  "tracks": 1697,
+  "clip": 6,
+  "none": 59
  },
  "shops": {
   "Hardwax": {
-   "records": 308,
-   "tracks": 307,
+   "records": 127,
+   "tracks": 126,
    "clip": 0,
    "none": 1
   },
   "Rush Hour": {
-   "records": 29,
-   "tracks": 28,
+   "records": 15,
+   "tracks": 14,
    "clip": 0,
    "none": 1
   },
   "Decks.de": {
-   "records": 27,
-   "tracks": 20,
+   "records": 13,
+   "tracks": 7,
    "clip": 1,
-   "none": 6
+   "none": 5
   },
   "Clone": {
-   "records": 612,
-   "tracks": 611,
+   "records": 288,
+   "tracks": 287,
    "clip": 0,
    "none": 1
   },
   "Redeye Records": {
-   "records": 1059,
-   "tracks": 1027,
-   "clip": 9,
-   "none": 23
+   "records": 245,
+   "tracks": 236,
+   "clip": 4,
+   "none": 5
   },
   "Yoyaku": {
-   "records": 355,
-   "tracks": 353,
+   "records": 204,
+   "tracks": 203,
    "clip": 0,
-   "none": 2
+   "none": 1
   },
   "Kompakt": {
-   "records": 124,
-   "tracks": 122,
+   "records": 49,
+   "tracks": 49,
    "clip": 0,
-   "none": 2
-  },
-  "Juno Records": {
-   "records": 453,
-   "tracks": 444,
-   "clip": 0,
-   "none": 9
+   "none": 0
   },
   "Deejay.de": {
-   "records": 272,
-   "tracks": 228,
-   "clip": 7,
-   "none": 37
+   "records": 84,
+   "tracks": 66,
+   "clip": 1,
+   "none": 17
   },
   "Vinyl Underground": {
-   "records": 483,
-   "tracks": 476,
+   "records": 165,
+   "tracks": 163,
    "clip": 0,
-   "none": 7
+   "none": 2
   },
   "Sound Metaphors": {
    "records": 17,
@@ -75,33 +69,33 @@
   },
   "Discos Paradiso": {
    "records": 71,
-   "tracks": 65,
+   "tracks": 66,
    "clip": 0,
-   "none": 6
+   "none": 5
   },
   "Syncrophone": {
-   "records": 99,
-   "tracks": 99,
+   "records": 22,
+   "tracks": 22,
    "clip": 0,
    "none": 0
   },
   "Betino's": {
-   "records": 38,
-   "tracks": 38,
+   "records": 19,
+   "tracks": 19,
    "clip": 0,
    "none": 0
   },
   "Bordello A Parigi": {
-   "records": 124,
-   "tracks": 121,
+   "records": 32,
+   "tracks": 31,
    "clip": 0,
-   "none": 3
+   "none": 1
   },
   "Diggers.fr": {
-   "records": 241,
-   "tracks": 237,
+   "records": 90,
+   "tracks": 90,
    "clip": 0,
-   "none": 4
+   "none": 0
   },
   "Carpet & Snares": {
    "records": 27,
@@ -110,51 +104,41 @@
    "none": 8
   },
   "KMA60": {
-   "records": 37,
-   "tracks": 33,
+   "records": 36,
+   "tracks": 32,
    "clip": 0,
    "none": 4
   },
   "Side One": {
-   "records": 232,
-   "tracks": 222,
+   "records": 113,
+   "tracks": 107,
    "clip": 0,
-   "none": 10
-  },
-  "SoundGround": {
-   "records": 11,
-   "tracks": 11,
-   "clip": 0,
-   "none": 0
-  },
-  "Divert Records": {
-   "records": 2,
-   "tracks": 2,
-   "clip": 0,
-   "none": 0
+   "none": 6
   },
   "Ultrasuoni": {
-   "records": 135,
-   "tracks": 135,
+   "records": 89,
+   "tracks": 89,
    "clip": 0,
    "none": 0
   },
   "Rubadub": {
-   "records": 191,
-   "tracks": 188,
+   "records": 56,
+   "tracks": 56,
    "clip": 0,
-   "none": 3
+   "none": 0
   }
  },
- "pages_checked": 35,
- "new_from_shop_pages": 16,
+ "pages_checked": 25,
+ "new_from_shop_pages": 11,
  "copied_from_other_shop": 3,
- "broken_clips_removed": 3,
- "clips_verified": 18084,
- "not_reachable": {},
+ "broken_clips_removed": 0,
+ "clips_verified": 6718,
+ "not_reachable": {
+  "Rush Hour: http403": 1
+ },
  "clip_hosts": {
   "DL.dropbox.com": {
-   "clips": 68,
+   "clips": 26,
    "failed": 0,
    "sample": []
   },
@@ -164,68 +148,64 @@
    "sample": []
   },
   "bordelloaparigi.com": {
-   "clips": 682,
+   "clips": 271,
    "failed": 0,
    "sample": []
   },
   "cdn.shopify.com": {
-   "clips": 2138,
+   "clips": 823,
    "failed": 0,
    "sample": []
   },
   "clone.nl": {
-   "clips": 1886,
+   "clips": 965,
    "failed": 0,
    "sample": []
   },
   "creators-audio-snippets-production.fra1.cdn.digitaloceanspaces.com": {
-   "clips": 15,
+   "clips": 3,
    "failed": 0,
    "sample": []
   },
   "diggers.fr": {
-   "clips": 1216,
+   "clips": 549,
    "failed": 0,
    "sample": []
   },
   "dl.dropbox.com": {
-   "clips": 722,
+   "clips": 251,
    "failed": 0,
    "sample": []
   },
   "imvbzrbcpbpwuwjizeyo.supabase.co": {
-   "clips": 91,
+   "clips": 16,
    "failed": 0,
    "sample": []
   },
   "media.hardwax.com": {
-   "clips": 1591,
+   "clips": 753,
    "failed": 0,
    "sample": []
   },
   "objectstore.true.nl": {
-   "clips": 283,
+   "clips": 98,
    "failed": 0,
    "sample": []
   },
   "play.syncrophone.fr": {
-   "clips": 460,
+   "clips": 105,
    "failed": 0,
    "sample": []
   },
   "s3.amazonaws.com": {
-   "clips": 18,
-   "failed": 1,
-   "sample": [
-    "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3short/mop031-blue_hour_fantasy-01-blue_hour_fantasy.mp3"
-   ]
+   "clips": 7,
+   "failed": 0,
+   "sample": []
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 3319,
-   "failed": 1,
-   "sample": [
-    "https://sounds.redeyerecords.co.uk/190747.mp3"
-   ]
+   "clips": 972,
+   "failed": 0,
+   "sample": []
   },
   "srv8.beanet-hosting.eu": {
    "clips": 24,
@@ -233,45 +213,40 @@
    "sample": []
   },
   "www.betinos.com": {
-   "clips": 56,
-   "failed": 49,
+   "clips": 28,
+   "failed": 28,
    "sample": [
-    "https://www.betinos.com/sites/default/files/01 I Think About - Fred P  Slikk Tim.mp3",
-    "https://www.betinos.com/sites/default/files/02 Artist Edit 19 CTMFS - Fred P.mp3",
-    "https://www.betinos.com/sites/default/files/03 CEEBEEGEEBEES - Fred P.mp3"
+    "https://www.betinos.com/sites/default/files/Amindoneffff.mp3",
+    "https://www.betinos.com/sites/default/files/Ancests Call.mp3",
+    "https://www.betinos.com/sites/default/files/Arp Frique remixfffff.mp3"
    ]
   },
-  "www.divertrecords.sk": {
-   "clips": 6,
-   "failed": 0,
-   "sample": []
-  },
   "www.juno.co.uk": {
-   "clips": 2722,
-   "failed": 2722,
+   "clips": 293,
+   "failed": 293,
    "sample": [
-    "https://www.juno.co.uk/MP3/SF1009968-01-01-01.mp3",
-    "https://www.juno.co.uk/MP3/SF1009968-01-01-02.mp3",
-    "https://www.juno.co.uk/MP3/SF1009968-01-02-01.mp3"
+    "https://www.juno.co.uk/MP3/SF1083193-01-01-01.mp3",
+    "https://www.juno.co.uk/MP3/SF1083193-01-01-02.mp3",
+    "https://www.juno.co.uk/MP3/SF1083193-01-01-03.mp3"
    ]
   },
   "www.sideone.pl": {
-   "clips": 1246,
+   "clips": 584,
    "failed": 0,
    "sample": []
   },
   "www.ultrasuonirecords.com": {
-   "clips": 675,
+   "clips": 462,
    "failed": 0,
    "sample": []
   },
   "yydistribution.ams3.cdn.digitaloceanspaces.com": {
-   "clips": 839,
+   "clips": 473,
    "failed": 0,
    "sample": []
   },
   "yydistribution.ams3.digitaloceanspaces.com": {
-   "clips": 18,
+   "clips": 6,
    "failed": 0,
    "sample": []
   }

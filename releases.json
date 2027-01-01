@@ -72075,22 +72075,32 @@
       {
        "s": "",
        "n": "View",
-       "u": "https://clone.nl/platen/mp3/85050/1%20View.mp3"
+       "u": "https://sounds.redeyerecords.co.uk/192433.mp3"
       },
       {
        "s": "",
        "n": "Shallows",
-       "u": "https://clone.nl/platen/mp3/85050/2%20Shallows.mp3"
+       "u": "https://sounds.redeyerecords.co.uk/192433b.mp3"
       },
       {
        "s": "",
        "n": "Keep Turning",
-       "u": "https://clone.nl/platen/mp3/85050/3%20Keep%20Turning.mp3"
+       "u": "https://sounds.redeyerecords.co.uk/192433c.mp3"
       },
       {
        "s": "",
        "n": "Jeanette",
-       "u": "https://clone.nl/platen/mp3/85050/4%20Jeanette.mp3"
+       "u": "https://sounds.redeyerecords.co.uk/192433d.mp3"
+      },
+      {
+       "s": "",
+       "n": "Mode 19",
+       "u": "https://sounds.redeyerecords.co.uk/192433e.mp3"
+      },
+      {
+       "s": "",
+       "n": "Trace",
+       "u": "https://sounds.redeyerecords.co.uk/192433f.mp3"
       }
      ],
      "m": "2027-01",
@@ -72248,24 +72258,49 @@
      "st": "in",
      "tr": [
       {
-       "s": "",
-       "n": "What s Next",
-       "u": "https://clone.nl/platen/mp3/85338/1%20What%20s%20Next.mp3"
+       "s": "A",
+       "n": "Clip A",
+       "u": "https://sounds.redeyerecords.co.uk/192928.mp3"
       },
       {
-       "s": "",
-       "n": "This Is Next",
-       "u": "https://clone.nl/platen/mp3/85338/2%20This%20Is%20Next.mp3"
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/192928b.mp3"
       },
       {
-       "s": "",
-       "n": "I'm Back",
-       "u": "https://clone.nl/platen/mp3/85338/3%20I%27m%20Back.mp3"
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/192928c.mp3"
       },
       {
-       "s": "",
-       "n": "Set You Free",
-       "u": "https://clone.nl/platen/mp3/85338/4%20Set%20You%20Free.mp3"
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/192928d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/192928e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/192928f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/192928g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/192928h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/192928i.mp3"
       }
      ],
      "m": "2027-01",
@@ -216610,7 +216645,25 @@
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "tl": [
+      {
+       "s": "",
+       "n": "Smiling Beaver"
+      },
+      {
+       "s": "",
+       "n": "Honey By The Pound"
+      },
+      {
+       "s": "",
+       "n": "Fur Burger"
+      },
+      {
+       "s": "",
+       "n": "Good Schit"
+      }
+     ]
     },
     {
      "a": "Andrea",
@@ -216626,12 +216679,45 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Sarec",
        "u": "https://sounds.redeyerecords.co.uk/154546.mp3"
+      },
+      {
+       "s": "",
+       "n": "Wired",
+       "u": "https://sounds.redeyerecords.co.uk/154546b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Auxl",
+       "u": "https://sounds.redeyerecords.co.uk/154546c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Kjone",
+       "u": "https://sounds.redeyerecords.co.uk/154546d.mp3"
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "tl": [
+      {
+       "s": "",
+       "n": "Sarec"
+      },
+      {
+       "s": "",
+       "n": "Wired"
+      },
+      {
+       "s": "",
+       "n": "Auxl"
+      },
+      {
+       "s": "",
+       "n": "Kjone"
+      }
+     ]
     },
     {
      "a": "DJ Rum Vs. Struction",
@@ -216647,12 +216733,36 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Untitled 9",
        "u": "https://sounds.redeyerecords.co.uk/109368.mp3"
+      },
+      {
+       "s": "",
+       "n": "Don’t Blame",
+       "u": "https://sounds.redeyerecords.co.uk/109368b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Struktur",
+       "u": "https://sounds.redeyerecords.co.uk/109368c.mp3"
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "tl": [
+      {
+       "s": "",
+       "n": "Untitled 9"
+      },
+      {
+       "s": "",
+       "n": "Don’t Blame"
+      },
+      {
+       "s": "",
+       "n": "Struktur"
+      }
+     ]
     },
     {
      "a": "Lara Lynne",
@@ -216667,13 +216777,62 @@
      "st": "in",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/193864.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/193864b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/193864c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/193864d.mp3"
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "tl": [
+      {
+       "s": "",
+       "n": "Anjum Mash'oura"
+      },
+      {
+       "s": "",
+       "n": "???? ??????"
+      },
+      {
+       "s": "",
+       "n": "Daddy"
+      },
+      {
+       "s": "",
+       "n": "????"
+      },
+      {
+       "s": "",
+       "n": "Beni U Beinak"
+      },
+      {
+       "s": "",
+       "n": "???? ?????"
+      },
+      {
+       "s": "",
+       "n": "Beit"
+      },
+      {
+       "s": "",
+       "n": "???"
+      }
+     ]
     },
     {
      "a": "O.M.Theorem",
@@ -216709,7 +216868,29 @@
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "tl": [
+      {
+       "s": "",
+       "n": "Aradena Offset Feat. Cinna Peyghamy"
+      },
+      {
+       "s": "",
+       "n": "Heraklion 6.0 Feat. Cinna Peyghamy & Jaf Ge Nos"
+      },
+      {
+       "s": "",
+       "n": "Looking For The Bridge Feat. Cinna Peyghamy"
+      },
+      {
+       "s": "",
+       "n": "Found The Grid Feat. K'boko"
+      },
+      {
+       "s": "",
+       "n": "Looking For The Bridge Feat. K'boko"
+      }
+     ]
     },
     {
      "a": "Operator",
@@ -216745,7 +216926,25 @@
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "tl": [
+      {
+       "s": "",
+       "n": "Starkly"
+      },
+      {
+       "s": "",
+       "n": "Electrode Potential"
+      },
+      {
+       "s": "",
+       "n": "Full Moon Jam"
+      },
+      {
+       "s": "",
+       "n": "Tortoise"
+      }
+     ]
     },
     {
      "a": "Re:ni & BiggaBush",
@@ -216761,12 +216960,45 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Bass Is The Space",
        "u": "https://sounds.redeyerecords.co.uk/3201268.mp3"
+      },
+      {
+       "s": "",
+       "n": "Mae Uprising",
+       "u": "https://sounds.redeyerecords.co.uk/3201268b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Death By Dubplate (Ft. Farda P)",
+       "u": "https://sounds.redeyerecords.co.uk/3201268c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Bigloztek",
+       "u": "https://sounds.redeyerecords.co.uk/3201268d.mp3"
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "tl": [
+      {
+       "s": "",
+       "n": "Bass Is The Space"
+      },
+      {
+       "s": "",
+       "n": "Mae Uprising"
+      },
+      {
+       "s": "",
+       "n": "Death By Dubplate (Ft. Farda P)"
+      },
+      {
+       "s": "",
+       "n": "Bigloztek"
+      }
+     ]
     },
     {
      "a": "Skee Mask",
@@ -216782,12 +217014,81 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Daytime Gamer (Version)",
        "u": "https://sounds.redeyerecords.co.uk/161012.mp3"
+      },
+      {
+       "s": "",
+       "n": "Mdp93",
+       "u": "https://sounds.redeyerecords.co.uk/161012b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Farm",
+       "u": "https://sounds.redeyerecords.co.uk/161012c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Past Present",
+       "u": "https://sounds.redeyerecords.co.uk/161012d.mp3"
+      },
+      {
+       "s": "",
+       "n": "Hachures",
+       "u": "https://sounds.redeyerecords.co.uk/161012e.mp3"
+      },
+      {
+       "s": "",
+       "n": "Verdigris",
+       "u": "https://sounds.redeyerecords.co.uk/161012f.mp3"
+      },
+      {
+       "s": "",
+       "n": "Untitled 2014",
+       "u": "https://sounds.redeyerecords.co.uk/161012g.mp3"
+      },
+      {
+       "s": "",
+       "n": "Space Drill Dub",
+       "u": "https://sounds.redeyerecords.co.uk/161012h.mp3"
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "tl": [
+      {
+       "s": "",
+       "n": "Daytime Gamer (Version)"
+      },
+      {
+       "s": "",
+       "n": "Mdp93"
+      },
+      {
+       "s": "",
+       "n": "Farm"
+      },
+      {
+       "s": "",
+       "n": "Past Present"
+      },
+      {
+       "s": "",
+       "n": "Hachures"
+      },
+      {
+       "s": "",
+       "n": "Verdigris"
+      },
+      {
+       "s": "",
+       "n": "Untitled 2014"
+      },
+      {
+       "s": "",
+       "n": "Space Drill Dub"
+      }
+     ]
     },
     {
      "a": "Skee Mask",
@@ -216802,13 +217103,41 @@
      "st": "out",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/103452.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/103452b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/103452c.mp3"
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "tl": [
+      {
+       "s": "",
+       "n": "Junt"
+      },
+      {
+       "s": "",
+       "n": "Hover"
+      },
+      {
+       "s": "",
+       "n": "Larus Canus"
+      },
+      {
+       "s": "",
+       "n": "Start Up Trak (Edit)"
+      }
+     ]
     },
     {
      "a": "Skee Mask",
@@ -216823,13 +217152,103 @@
      "st": "in",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A",
+       "n": "Clip A",
        "u": "https://sounds.redeyerecords.co.uk/108502.mp3"
+      },
+      {
+       "s": "B",
+       "n": "Clip B",
+       "u": "https://sounds.redeyerecords.co.uk/108502b.mp3"
+      },
+      {
+       "s": "C",
+       "n": "Clip C",
+       "u": "https://sounds.redeyerecords.co.uk/108502c.mp3"
+      },
+      {
+       "s": "D",
+       "n": "Clip D",
+       "u": "https://sounds.redeyerecords.co.uk/108502d.mp3"
+      },
+      {
+       "s": "E",
+       "n": "Clip E",
+       "u": "https://sounds.redeyerecords.co.uk/108502e.mp3"
+      },
+      {
+       "s": "F",
+       "n": "Clip F",
+       "u": "https://sounds.redeyerecords.co.uk/108502f.mp3"
+      },
+      {
+       "s": "G",
+       "n": "Clip G",
+       "u": "https://sounds.redeyerecords.co.uk/108502g.mp3"
+      },
+      {
+       "s": "H",
+       "n": "Clip H",
+       "u": "https://sounds.redeyerecords.co.uk/108502h.mp3"
+      },
+      {
+       "s": "I",
+       "n": "Clip I",
+       "u": "https://sounds.redeyerecords.co.uk/108502i.mp3"
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "tl": [
+      {
+       "s": "",
+       "n": "Everest"
+      },
+      {
+       "s": "",
+       "n": "Hal Conv."
+      },
+      {
+       "s": "",
+       "n": "Autotuned"
+      },
+      {
+       "s": "",
+       "n": "Shred 08"
+      },
+      {
+       "s": "",
+       "n": "Backcountry"
+      },
+      {
+       "s": "",
+       "n": "Melczop 2"
+      },
+      {
+       "s": "",
+       "n": "Zenker Haze Trak"
+      },
+      {
+       "s": "",
+       "n": "Reshape"
+      },
+      {
+       "s": "",
+       "n": "Japan Air"
+      },
+      {
+       "s": "",
+       "n": "Shady Jibbin’"
+      },
+      {
+       "s": "",
+       "n": "Panorama"
+      },
+      {
+       "s": "",
+       "n": "South Mathematikz"
+      }
+     ]
     },
     {
      "a": "DJ Sotofett & Osaruxo",
@@ -216845,12 +217264,45 @@
      "tr": [
       {
        "s": "",
-       "n": "Preview",
+       "n": "Hebi",
        "u": "https://sounds.redeyerecords.co.uk/142455.mp3"
+      },
+      {
+       "s": "",
+       "n": "Haru",
+       "u": "https://sounds.redeyerecords.co.uk/142455b.mp3"
+      },
+      {
+       "s": "",
+       "n": "Haru (Part 2)",
+       "u": "https://sounds.redeyerecords.co.uk/142455c.mp3"
+      },
+      {
+       "s": "",
+       "n": "Hebi (Reprise)",
+       "u": "https://sounds.redeyerecords.co.uk/142455d.mp3"
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "tl": [
+      {
+       "s": "",
+       "n": "Hebi"
+      },
+      {
+       "s": "",
+       "n": "Haru"
+      },
+      {
+       "s": "",
+       "n": "Haru (Part 2)"
+      },
+      {
+       "s": "",
+       "n": "Hebi (Reprise)"
+      }
+     ]
     }
    ],
    "country": "UK"
@@ -244306,8 +244758,58 @@
      "tr": [
       {
        "s": "",
-       "n": "North & South Redux Continuous Mix",
-       "yt": "_8nYltdJ7Qc"
+       "n": "E1 – Wave Dub",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/97914e86a27cfbf075af1d84edc9e7a0b30bf1d23f69a88c7805e3e407a9da6a/ALNLP80SX_1.mp3"
+      },
+      {
+       "s": "",
+       "n": "E2 – Soundsystem (Underworld Mix)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/b02bdef5d0ec81010852d6160301aa2ac111ac2eca11f563f8ac66014936d643/ALNLP80SX_2.mp3"
+      },
+      {
+       "s": "",
+       "n": "E3 – The Gloom",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/e550e52b464104a94ac842db223cb434b61b376a372afc7a556ec8f058cc8040/ALNLP80SX_3.mp3"
+      },
+      {
+       "s": "",
+       "n": "F4 – Wave Speech (NE Edit)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/8e0d2943e87b1187d8187ca64cad79507f0ad084a92cfa347a30635699f4bf95/ALNLP80SX_4.mp3"
+      },
+      {
+       "s": "",
+       "n": "F5 – Phoenix",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/e87b300c8c43ce64348671972ffc8f301919977ccf5e6d2656242443b87c21ac/ALNLP80SX_5.mp3"
+      },
+      {
+       "s": "",
+       "n": "F6 – Dusk",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/7b6f5bd8c7c0b5d995218b4bce4907c09cbabe53a393eb3c636b4b5cb36ae8cc/ALNLP80SX_6.mp3"
+      },
+      {
+       "s": "",
+       "n": "G7 – Plan '94 (The Voyage)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/78fd1e3da456cf38a654074be2c0f67e1a1481f901fc6ba8999c1b09749f873b/ALNLP80SX_7.mp3"
+      },
+      {
+       "s": "",
+       "n": "G8 – I Can't Stop (Parrot Trance)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/0723a0583ca41ebcb0d2e4ceea2fb2ddd83e33763066254bd6f40044c0e993fc/ALNLP80SX_8.mp3"
+      },
+      {
+       "s": "",
+       "n": "G9 – Heliopolis (Eedupolis Dog Mix)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/6a98fa4e9abbf99f60892d3b2d7917783b2a1d73a81e290ed2a38d0fc1cf1b6c/ALNLP80SX_9.mp3"
+      },
+      {
+       "s": "",
+       "n": "H10 – East (Opium Den Remix)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/01d85dae3e2d38d228facf66ef25d8201f74c13c051db45025d1e821a090b8ef/ALNLP80SX_10.mp3"
+      },
+      {
+       "s": "",
+       "n": "H11 – Dark And Long (Dark Train)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/85a5c3ff08245156c77de9660b90448192bac95f76ac76363da0606e9bd4bcb8/ALNLP80SX_11.mp3"
       }
      ],
      "m": "2027-01",
@@ -244326,8 +244828,58 @@
      "tr": [
       {
        "s": "",
-       "n": "Northern Exposure Redux (North) Continuous Mix",
-       "yt": "5bLM0PRVgY8"
+       "n": "A1 – Keiichi Suzuki – Satellite Serenade (Transasianexpress Mix)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/dea2ca798ac97b41274cebdf5a2603ceaa513c588766d11e3b05b1f054a5d7f5/ALNLP80NX_1.mp3"
+      },
+      {
+       "s": "",
+       "n": "A2 – The Future Sound Of London – Cascade (Part 1)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/3e40231da7aa6dc78577c90dcb12b6a19cd831e303bba9aec57d89810a72271c/ALNLP80NX_2.mp3"
+      },
+      {
+       "s": "",
+       "n": "A3 – Young American Primitive – These Waves",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/8ed9eb7733108faaba85bef081fd157480ca7110aa09d41b01d08fe8fdf732cf/ALNLP80NX_3.mp3"
+      },
+      {
+       "s": "",
+       "n": "B1 – God Within – Raincry (Submerged)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/b74a882b4aff9da035e2a1eb16be04e651670a628350f8535d537488693a85ba/ALNLP80NX_4.mp3"
+      },
+      {
+       "s": "",
+       "n": "B2 – Rabbit In The Moon – Out Of BodyExperience",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/7f8edb05af18e928e7af9d6185014c303a75914397ff4f8a02d0caa9a309c604/ALNLP80NX_5.mp3"
+      },
+      {
+       "s": "",
+       "n": "B3 – William Orbit - Water From A Vine Leaf (Spooky’s Xylem Flow Mix)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/2b8bfcf8f373ad3039fa0e0f038287162458a902d621712065a8832257902ad4/ALNLP80NX_6.mp3"
+      },
+      {
+       "s": "",
+       "n": "C1 – Morgan King – I’m Free (The Full Length La Serrena Mix)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/6b3b76ebef78c0aad4521030c68875223a802e128c0c02f0fff866120ce1dc1c/ALNLP80NX_7.mp3"
+      },
+      {
+       "s": "",
+       "n": "C2 – Aether feat. Maria Nayler – Kites",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/5ac86d50b60cf0b1d965b922a3bfd2cf7afb0987406a6765b1da5c24f3f13bef/ALNLP80NX_8.mp3"
+      },
+      {
+       "s": "",
+       "n": "C3 – Fuzzy Logic x Erire – Obsession (Quantum Loop Mix)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/23153fac5d77ec71c2764b8ca6c8b0515e716f3d17ddbb920f02d7cf7a8b8013/ALNLP80NX_9.mp3"
+      },
+      {
+       "s": "",
+       "n": "D1 – Apollo 440 - Liquid Cool (Deep Forest Ice Cold @ The Equator Mix)",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/5a3bb98f9fbea1ed14828e48d5b410fcaaaebaa18fec556dbe1aee8d921065e3/ALNLP80NX_10.mp3"
+      },
+      {
+       "s": "",
+       "n": "D2 – Banco de Gaia – Last Train To Lhasa",
+       "u": "https://yydistribution.ams3.cdn.digitaloceanspaces.com/yyplayer/mp3/repair/a264df8dbba55e76bc196a33bc39f3aba9e2c815cff7567a1c9497ac3e7f78df/ALNLP80NX_11.mp3"
       }
      ],
      "m": "2027-01",
@@ -255228,7 +255780,7 @@
       {
        "s": "",
        "n": "Manrira Dei Inferni",
-       "yt": "6NZCBv10EHY"
+       "u": "https://s3.amazonaws.com/media.kompakt.fm/01/assets/tracks/mp3temp/6adf5b6ff3641-6adf623126d69-mp3-temp.mp3"
       }
      ],
      "st": "in",
@@ -371192,9 +371744,24 @@
      "cover": "https://creators-images-production.fra1.cdn.digitaloceanspaces.com/releases/9042082704/img-o3764736386.jpg",
      "tr": [
       {
-       "s": "",
+       "s": "A1",
+       "n": "What Would You Do",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239670_48658_7cfd0a24a5da93e1dd3855468c678cc0"
+      },
+      {
+       "s": "A2",
+       "n": "Where Is The Love",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239671_48658_25313b138c7035bb56481d332f3809d1"
+      },
+      {
+       "s": "B1",
        "n": "Free",
-       "yt": "b5lwKeP2n-k"
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239672_48658_9d9555f2f316565528baae3cdf57a6e3"
+      },
+      {
+       "s": "B2",
+       "n": "Sweetheart",
+       "u": "https://www.sideone.pl/settings.php?getAttachmentp=239673_48658_f36e41a7296d1aed8f12a6a65c67763e"
       }
      ],
      "m": "2026-12",
