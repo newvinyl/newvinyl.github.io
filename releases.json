@@ -155212,7 +155212,7 @@
        "u": "https://sounds.redeyerecords.co.uk/189829f.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "d": "20 Nov",
      "m": "2026-11",
      "first_seen": "2026-11-05",
@@ -168393,7 +168393,7 @@
        "u": "https://cdn.shopify.com/s/files/1/0525/7435/5631/files/TREMREC003_B2.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "tl": [
       {
        "s": "",
@@ -189061,7 +189061,7 @@
      "url": "https://www.redeyerecords.co.uk/vinyl/197552-vstr002-jake-childs-then-and-now/",
      "cover": "https://www.redeyerecords.co.uk/imagery/190099-2.jpg",
      "g": "House",
-     "st": "out",
+     "st": "pre",
      "tr": [
       {
        "s": "A1",
@@ -197447,7 +197447,7 @@
        "u": "https://media.hardwax.com/audio/89977_D3.mp3"
       }
      ],
-     "st": "out",
+     "st": "pre",
      "g": "Techno",
      "tl": [
       {
@@ -213378,7 +213378,7 @@
        "u": "https://sounds.redeyerecords.co.uk/188319i.mp3"
       }
      ],
-     "st": "in",
+     "st": "out",
      "m": "2026-12",
      "first_seen": "2026-12-22",
      "tl": [
@@ -243138,7 +243138,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-24",
-     "st": "in"
+     "st": "pre"
     },
     {
      "a": "Lawrence",
@@ -244813,7 +244813,8 @@
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "st": "in"
     },
     {
      "a": "Sasha & John Digweed",
@@ -244884,7 +244885,8 @@
      ],
      "m": "2027-01",
      "first_seen": "2027-01-01",
-     "gk": "sashajohndigweed|northernexposurereduxnorth2lp140gmidnightbluevinyl"
+     "gk": "sashajohndigweed|northernexposurereduxnorth2lp140gmidnightbluevinyl",
+     "st": "in"
     },
     {
      "a": "Dav",
@@ -244919,7 +244921,8 @@
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-01"
+     "first_seen": "2027-01-01",
+     "st": "in"
     }
    ],
    "country": "FR"
@@ -373051,7 +373054,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-23",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Dandolo",
@@ -405640,7 +405643,7 @@
      ],
      "m": "2026-12",
      "first_seen": "2026-12-23",
-     "st": "in"
+     "st": "out"
     },
     {
      "a": "Havantepe",
