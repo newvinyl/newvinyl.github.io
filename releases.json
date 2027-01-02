@@ -217411,7 +217411,25 @@
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-02"
+     "first_seen": "2027-01-02",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "Worstis"
+      },
+      {
+       "s": "A2",
+       "n": "Shackout"
+      },
+      {
+       "s": "B1",
+       "n": "Stomping Ground"
+      },
+      {
+       "s": "B2",
+       "n": "Burn & Heal"
+      }
+     ]
     },
     {
      "a": "Pessimist",
@@ -217426,13 +217444,46 @@
      "st": "in",
      "tr": [
       {
-       "s": "",
-       "n": "Preview",
+       "s": "A1",
+       "n": "E-Style",
        "u": "https://sounds.redeyerecords.co.uk/186744.mp3"
+      },
+      {
+       "s": "A2",
+       "n": "The Crawlers Type 2",
+       "u": "https://sounds.redeyerecords.co.uk/186744b.mp3"
+      },
+      {
+       "s": "B1",
+       "n": "Dvla",
+       "u": "https://sounds.redeyerecords.co.uk/186744c.mp3"
+      },
+      {
+       "s": "B2",
+       "n": "That Sound",
+       "u": "https://sounds.redeyerecords.co.uk/186744d.mp3"
       }
      ],
      "m": "2027-01",
-     "first_seen": "2027-01-02"
+     "first_seen": "2027-01-02",
+     "tl": [
+      {
+       "s": "A1",
+       "n": "E-Style"
+      },
+      {
+       "s": "A2",
+       "n": "The Crawlers Type 2"
+      },
+      {
+       "s": "B1",
+       "n": "Dvla"
+      },
+      {
+       "s": "B2",
+       "n": "That Sound"
+      }
+     ]
     }
    ],
    "country": "UK"

@@ -1,8 +1,8 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "total": {
-  "records": 1762,
-  "tracks": 1697,
+  "records": 1766,
+  "tracks": 1701,
   "clip": 6,
   "none": 59
  },
@@ -20,8 +20,8 @@
    "none": 1
   },
   "Decks.de": {
-   "records": 13,
-   "tracks": 7,
+   "records": 14,
+   "tracks": 8,
    "clip": 1,
    "none": 5
   },
@@ -32,8 +32,8 @@
    "none": 1
   },
   "Redeye Records": {
-   "records": 245,
-   "tracks": 236,
+   "records": 247,
+   "tracks": 238,
    "clip": 4,
    "none": 5
   },
@@ -110,8 +110,8 @@
    "none": 4
   },
   "Side One": {
-   "records": 113,
-   "tracks": 107,
+   "records": 114,
+   "tracks": 108,
    "clip": 0,
    "none": 6
   },
@@ -128,14 +128,12 @@
    "none": 0
   }
  },
- "pages_checked": 25,
- "new_from_shop_pages": 11,
- "copied_from_other_shop": 3,
+ "pages_checked": 13,
+ "new_from_shop_pages": 1,
+ "copied_from_other_shop": 0,
  "broken_clips_removed": 0,
- "clips_verified": 6718,
- "not_reachable": {
-  "Rush Hour: http403": 1
- },
+ "clips_verified": 6716,
+ "not_reachable": {},
  "clip_hosts": {
   "DL.dropbox.com": {
    "clips": 26,
@@ -158,7 +156,7 @@
    "sample": []
   },
   "clone.nl": {
-   "clips": 965,
+   "clips": 957,
    "failed": 0,
    "sample": []
   },
@@ -203,7 +201,7 @@
    "sample": []
   },
   "sounds.redeyerecords.co.uk": {
-   "clips": 972,
+   "clips": 976,
    "failed": 0,
    "sample": []
   },
@@ -214,11 +212,11 @@
   },
   "www.betinos.com": {
    "clips": 28,
-   "failed": 28,
+   "failed": 22,
    "sample": [
-    "https://www.betinos.com/sites/default/files/Amindoneffff.mp3",
     "https://www.betinos.com/sites/default/files/Ancests Call.mp3",
-    "https://www.betinos.com/sites/default/files/Arp Frique remixfffff.mp3"
+    "https://www.betinos.com/sites/default/files/Arp Frique remixfffff.mp3",
+    "https://www.betinos.com/sites/default/files/Backside 50iuuuycxcv.mp3"
    ]
   },
   "www.juno.co.uk": {
@@ -231,7 +229,7 @@
    ]
   },
   "www.sideone.pl": {
-   "clips": 584,
+   "clips": 586,
    "failed": 0,
    "sample": []
   },
